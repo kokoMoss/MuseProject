@@ -30,7 +30,7 @@ Raspberry Pi 5「suyapi-pi」の設定一式バックアップ。毎週自動更
    governor schedutil＋最大2.0GHz（cpufreq-schedutil）、
    パイプライン側 num_thread=2 / think=false。高負荷で落ちた実績あり。
 7. **プロジェクト配置**: tarball内 `projects/` のコードを
-   `/home/Muse/projects/` 配下へ戻し、out/ を作る。
+   `/home/Muse/suyapi/projects/` 配下へ戻し、out/ を作る。
    suyapi-agentが書けるようACL/権限を付ける。
 8. **GitHubデプロイキー再発行**: Pi上で新しい鍵ペアを作り
    （`/srv/suyapi/state/ssh/id_ed25519_github`、suyapi-agent所有・600）、
