@@ -1,0 +1,21 @@
+collected_at: 2026-12-20T02:22:44+09:00
+hostname: suyapi-pi
+os: Debian GNU/Linux 13 (trixie)
+kernel: 6.18.65+rpt-rpi-2712
+ollama: {"version":"0.40.24"}
+python: Python 3.13.5
+pip: annotated-types==0.8.0
+pip: anyio==4.16.0
+pip: beautifulsoup4==4.15.0
+pip: certifi==2026.11.20
+pip: feedparser==6.0.14
+pip: feedparser-sgmllib==2.1.0
+pip: h11==0.16.0
+pip: httpcore==1.0.9
+pip: httpx==0.29.0
+pip: idna==3.22
+pip: pydantic==2.14.4
+pip: pydantic_core==2.50.5
+pip: soupsieve==4.1.5
+pip: typing-inspection==0.4.5
+pip: typing_extensions==4.16.0
