@@ -1,9 +1,9 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T02:23:30.349064+09:00",
+  "generated_at": "2026-12-20T04:13:19.073075+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 7,
-  "elapsed_sec": 837.3,
+  "elapsed_sec": 788.9,
   "sources": [
     {
       "name": "ITmedia AI+",
@@ -14,7 +14,7 @@
     {
       "name": "Google News (生成AI)",
       "ok": true,
-      "fetched": 102,
+      "fetched": 106,
       "kept": 55
     },
     {
@@ -26,8 +26,8 @@
     {
       "name": "Google News (初音ミク)",
       "ok": true,
-      "fetched": 101,
-      "kept": 16
+      "fetched": 102,
+      "kept": 19
     },
     {
       "name": "Google News (ボーカロイド)",
@@ -44,8 +44,58 @@
       "genre": "ai",
       "published_at": "2026-12-20T00:25:00+09:00",
       "age_days": 0,
+      "score": 9.0,
+      "summary": "画像・動画対応のGLM 5.4がAWS Bedrockで提供されデータ閲覧不可"
+    },
+    {
+      "title": "村上水軍 対 海上自衛隊【生成AI】",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2SUFVcmNYME5kM1RaMi0wc3g5OG9FdFJGTk5PN0k2QkpBRkJRRDYxcU93elJxUmJMOFAw?oc=5",
+      "source": "Howl.link",
+      "genre": "ai",
+      "published_at": "2026-12-20T02:51:56+09:00",
+      "age_days": 0,
       "score": 8.0,
-      "summary": "AWSが画像・動画対応のGLM 5.4をBedrockで提供し、Z.aiはデータ閲覧不可。"
+      "summary": "生成AIを用いた村上水軍と海上自衛隊の対決シミュレーション"
+    },
+    {
+      "title": "30人でも300人でも基本料は年24万円。法人向け生成AIサービス「AceDo Workspace」が無料トライアルを受付中",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IT1gzb2ZmN2ZlSlo5Ym1DbG1ka2ZXRV9sT18tTzFraHcxOGhHeXNKUHB5anRxamZqNVdLTTU4SWQ0b0p0Ykd4X3BiVWFnZVdHM2kteXA0VkFrQWc3aW9HMENNUUZqR0NxWElyYWVndjN1TXM?oc=5",
+      "source": "Excite エキサイト",
+      "genre": "ai",
+      "published_at": "2026-12-20T02:40:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "規模に関わらず年24万円で利用可能な法人向け生成AIサービス"
+    },
+    {
+      "title": "AIコスト増 悩む企業 予算管理が経営課題に 利用制限乗り出す例も",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xY09GZlczcVh6UW9kWHJ3eVZvWUMtWlI5NXA4T0hYM2dfUk14VWdSMmlGMlNPZ1drbXlPeVJiZGtOYURvaDdZdkdtNVBjWUs3VTd6bEJEQXFQcVhlQWc?oc=5",
+      "source": "沖縄タイムス社",
+      "genre": "ai",
+      "published_at": "2026-12-20T04:00:00+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "企業がAI利用コスト増に悩み、予算管理や制限強化が進む現状"
+    },
+    {
+      "title": "OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成 性能上限の97％に",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHNTcWQ0cXZhdTF4RzQ1dnNOekZJYzJ0eUl0WHZ2NXdDZkNmalNMU1hDQ19FcmE4enpEd1MxWnFhY1l6Z2FtMUxhYUY4VDhnWTdn?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-19T10:45:00+09:00",
+      "age_days": 1,
+      "score": 10.0,
+      "summary": "AIが未学習チップ向け推論ソフトを28時間で作成し、性能上限の97％に達したと発表。"
+    },
+    {
+      "title": "2026年の贈答用りんご「初音ミク」コラボパッケージデザイン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyYndVSkpmb3g2SmZsY0pWeVlpYTBQeU96cHBLX1FxLVV5TzVRVDBrdEMwZzJIWUFmUkVTV3hRRFBDdUctYXhfcTZYRnVtaHF0OTBzWFpPVQ?oc=5",
+      "source": "弘前経済新聞",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T20:26:35+09:00",
+      "age_days": 1,
+      "score": 10.0,
+      "summary": "2026年の贈答用りんごに初音ミクコラボパッケージが登場し、地域とVTuberの連携が深まる。"
     },
     {
       "title": "弘前生まれの「林檎華憐歌」、初音ミクが歌い継ぐ JAつがる弘前とコラボ",
@@ -55,67 +105,7 @@
       "published_at": "2026-12-19T20:36:35+09:00",
       "age_days": 1,
       "score": 10.0,
-      "summary": "弘前生まれの「林檎華憐歌」を初音ミクが歌い継ぎ、リンゴ化粧箱に登場。"
-    },
-    {
-      "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166268.html",
-      "source": "Impress Watch",
-      "genre": "ai",
-      "published_at": "2026-12-19T09:58:12+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "Google、軽量高速なAIモデル「Gemini ヘリウム」の無料版展開開始。"
-    },
-    {
-      "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWjVNa3JTV0dpUDFscHYzcnBWTWctOVk0YlQ4Yl9UZHpSRk5ieTV5MEpXZ1hjZ3l6azZkMGRPTmc2NkFpLWQ4QkZxeFVYdXNYaUVzLVJvTkhMNjk0eGo1UEpic1Q0Q21v?oc=5",
-      "source": "窓の杜",
-      "genre": "ai",
-      "published_at": "2026-12-19T13:06:45+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "スマホカメラ越しに周囲を見ながら助言する「GPT-Live-1.2」が登場。"
-    },
-    {
-      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166314.html",
-      "source": "Impress Watch",
-      "genre": "ai",
-      "published_at": "2026-12-19T18:30:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "Windows 版 ChatGPT デスクトップアプリに音声操作新 UI「Skydive」が対応開始。"
-    },
-    {
-      "title": "Liquid AI、並列テスト時学習レイヤー「ParaTTT」の詳細を公開",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSnNQREthY0h4NlZsa05LUmlpdlJEVnlHMm5fT1g2aWxQbnJWSFFUSFZySkF2bkFab3Exd19hWGdGR0ZSaThtdFBrNC1obHhfUDlKNHpZVEJnNTNqclU1WWR4cUFSSTJBUEJXQzNUZS0yVGtQVVE5T2tnVC1sN2lkS01ESEJVT3ZrQ0pEOW04MnhuSFE?oc=5",
-      "source": "Unite.AI",
-      "genre": "ai",
-      "published_at": "2026-12-19T18:50:05+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "並列テスト学習レイヤー「ParaTTT」の詳細を公開した Liquid AI の最新技術発表。"
-    },
-    {
-      "title": "千本桜の「全ての物語」集結 19日開幕 楽曲発売15周年記念展示会",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2taMnNUeVVtS2duRVFhMmN3VVZ2QTdtWkd4amVqaS0zV2stTk1DNWFmMVhZc3daLUV5QlRFajVXZ3owUjV0OTRRZDhKWHYtVldfMWo3aHVXRVI4UWVmTHJzY1BFa1FaemFEcFVqaDAxXzZ3OEY1UVh6OUFab0FXeWZXVjZYQjJqdVVsTDZ3dFFHR1ZMc1E?oc=5",
-      "source": "スポニチ Sponichi Annex",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T11:30:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "千本桜15周年記念展示会開幕、楽曲「全ての物語」集結。"
-    },
-    {
-      "title": "レーシングミク2027Ver.は『Fate/EXTRA』のワダアルコが担当！ 鈴鹿1000kmに小林可夢偉が参戦！（アスキー）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRN0FlSi1DV0gtVjJJeFZzTmxpWE1sWS1QYzVpcXBYSzROckxnYWVSUUY1VXRlNjc3VG13T2lLR1NkRVNiQkxfcld6dkw4a2k3RnRXVDdFd09hRkRlbnRaRm1TbFJPYkdPS1d2bWpZM192eUthc0hyNUIwV3B6MEU?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T15:00:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "レーシングミク 2027Ver.担当はワダアルコ、小林可夢偉も参戦。"
+      "summary": "弘前市と初音ミクがコラボし、同市の楽曲をミクが歌い継ぐ新たな取り組みが始まった。"
     },
     {
       "title": "ワダアルコが描く「レーシングミク 2027Ver.」！GOODSMILE RACING 2027年参戦体制",
@@ -125,7 +115,7 @@
       "published_at": "2026-12-19T15:03:39+09:00",
       "age_days": 1,
       "score": 9.0,
-      "summary": "ワダアルコが描くレーシングミク 2027Ver.参戦体制発表。"
+      "summary": "レーシングミク2027Ver.の描画とGOODSMILE RACING参戦体制が発表された。"
     },
     {
       "title": "〈Aoide〉、初音ミクをフィーチャーしたコンピALリリース",
@@ -135,7 +125,27 @@
       "published_at": "2026-12-19T20:00:00+09:00",
       "age_days": 1,
       "score": 9.0,
-      "summary": "ボーカルユニット〈Aoide〉が初音ミクをフィーチャーしたコンピALをリリース。"
+      "summary": "初音ミクをフィーチャーしたコンピALリリースが発表されました。"
+    },
+    {
+      "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166268.html",
+      "source": "Impress Watch",
+      "genre": "ai",
+      "published_at": "2026-12-19T09:58:12+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "Googleが軽量で高速なGemini Heliumモデルを無料版にも展開し、全ユーザー向けに提供を開始。"
+    },
+    {
+      "title": "AIパーソナルトレーナー「エアトレ」運営のDo&Do. 株式会社、生成AIの睡眠・疲労・ストレス相談120件を実測検証。先出し処方100%・服薬確認0.8%・受診必須でも手順併記60%",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEcGV2cnhfZTBiUnJsYU43TVA2M3BmdDhmT3ZiOUpHanRMZ2lOOVRSMGFpQ2R5NGhqNzBKb3diWE82SHhIcjB5UGZYTkFZaHJ6RHVOOF9lY19mYVJxc0Y2enBnbWRsV25HOVVN?oc=5",
+      "source": "時事ドットコム",
+      "genre": "ai",
+      "published_at": "2026-12-19T16:10:00+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "生成AIで睡眠相談検証、処方率100％。"
     },
     {
       "title": "国内の生成AI／AIエージェント市場、2026年は1,790億円 前年比175.9%増 2030年に3,869億円へ 矢野経済研究所",
@@ -145,47 +155,17 @@
       "published_at": "2026-12-19T21:31:12+09:00",
       "age_days": 1,
       "score": 9.0,
-      "summary": "国内生成AI・エージェント市場は2026年に175.9%増で2030年には3869億円へ拡大。"
+      "summary": "国内生成AI・エージェント市場は2030年に3兆8千億円規模に拡大すると予測される。"
     },
     {
-      "title": "贈答用りんご「初音ミク」パッケージデザイン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyYndVSkpmb3g2SmZsY0pWeVlpYTBQeU96cHBLX1FxLVV5TzVRVDBrdEMwZzJIWUFmUkVTV3hRRFBDdUctYXhfcTZYRnVtaHF0OTBzWFpPVQ?oc=5",
-      "source": "弘前経済新聞",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T20:26:35+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "贈答用りんごのパッケージに初音ミクが描かれ、ファンから好評を得ている。"
-    },
-    {
-      "title": "Node.js 26に「致命的」な脆弱性 プロジェクトが異例の即時更新を要求",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news005.html",
-      "source": "ITmedia AI+",
+      "title": "「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWjVNa3JTV0dpUDFscHYzcnBWTWctOVk0YlQ4Yl9UZHpSRk5ieTV5MEpXZ1hjZ3l6azZkMGRPTmc2NkFpLWQ4QkZxeFVYdXNYaUVzLVJvTkhMNjk0eGo1UEpic1Q0Q21v?oc=5",
+      "source": "窓の杜",
       "genre": "ai",
-      "published_at": "2026-12-19T09:00:00+09:00",
+      "published_at": "2026-12-19T13:06:45+09:00",
       "age_days": 1,
       "score": 8.0,
-      "summary": "Node.js 26 の JSON.parse() に致命的脆弱性あり、即時更新必須"
-    },
-    {
-      "title": "OpenAI、未学習のEtched製チップ向け推論ソフトをAIが28時間で作成 性能上限の97％に",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8teHNTcWQ0cXZhdTF4RzQ1dnNOekZJYzJ0eUl0WHZ2NXdDZkNmalNMU1hDQ19FcmE4enpEd1MxWnFhY1l6Z2FtMUxhYUY4VDhnWTdn?oc=5",
-      "source": "ビジネス+IT",
-      "genre": "ai",
-      "published_at": "2026-12-19T10:45:00+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "AIが未学習チップ向け推論ソフトを28時間で作成し性能97％達成。"
-    },
-    {
-      "title": "【画像まとめ】シュレッダー細断文書を最新AIが20分で復元 米大学生が実験動画を公開",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mZWd1cEQwcmoxR0VnaXNQN3FicGZmdm44emFHcVIwOG5fUlQ1dktGcE5uaEp6QXlMMmRPZUROV3JIdUNJYWV2d3hSeW1VV0ZJZXdKUEpGSndNcUx1SExCMS1ZQUNVY1YyQ3NLU0JGd04wVmFJRmlXMHNwYw?oc=5",
-      "source": "テレ朝NEWS",
-      "genre": "ai",
-      "published_at": "2026-12-19T12:52:00+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "最新AIがシュレッダー細断文書を20分で復元した実験動画公開。"
+      "summary": "スマホカメラ越しに周囲を見て助言するGPT-Live-1.2が登場。"
     },
     {
       "title": "どうなる！？2027年の画像生成AI｜msqrd",
@@ -195,7 +175,7 @@
       "published_at": "2026-12-19T14:36:11+09:00",
       "age_days": 1,
       "score": 8.0,
-      "summary": "2027 年の画像生成 AI の未来と課題について解説。"
+      "summary": "画像生成AIの2027年展望について解説する記事。"
     },
     {
       "title": "【Ippu Senkin✖️観音寺信用金庫】閉域環境のオンプレミス型生成AI「Local-Chat AI」を導入 2027年1月より運用開始",
@@ -205,17 +185,17 @@
       "published_at": "2026-12-19T17:02:08+09:00",
       "age_days": 1,
       "score": 8.0,
-      "summary": "閉域環境向けオンプレミス型生成 AI「Local-Chat AI」導入の事例発表。"
+      "summary": "銀行がオンプレミス型生成AI導入。"
     },
     {
-      "title": "AI利用料が増大 企業の悩みの種に",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iWkdPdjV2blhkUExmVTAtNGhCWmFQNnJBejJVVmVIMFZxVXQzTmxzNjBfX0s3aEU1UUt6RGw0WXQ4NDZyNjlzT25Pbm9JbVlM?oc=5",
+      "title": "ソフトバンクの生成AI関連特許（登録済）の内容を解説する（9）（栗原潔） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3RtcVI3SE5TTFpMTkFHc2pfOTFhRnpuU09uTGdQd3I1dkZqVnFpdGR3R3RISGNHSWVoMWgyZlMxRndDb3NFc3Yweno2cFlidmpuenpPd0wtZ1ZiT1RBS0cycldVZGl4aFZoQVhfUWU0a29KSGRyRGhoU0RGM0diMTJicTZQRXdR?oc=5",
       "source": "Yahoo!ニュース",
       "genre": "ai",
-      "published_at": "2026-12-19T20:22:58+09:00",
+      "published_at": "2026-12-19T13:59:58+09:00",
       "age_days": 1,
-      "score": 8.0,
-      "summary": "AI利用料の高騰が企業の経営課題となり、コスト削減の必要性が高まっている。"
+      "score": 7.0,
+      "summary": "ソフトバンクの生成AI関連特許内容が解説された。"
     },
     {
       "title": "AIコスト増大に悩む企業 月90万円、利用制限も（共同通信）",
@@ -225,17 +205,37 @@
       "published_at": "2026-12-19T18:25:51+09:00",
       "age_days": 1,
       "score": 7.0,
-      "summary": "AI コスト増大と利用制限に悩む企業の実態を共同通信が報じる記事。"
+      "summary": "AI利用料月90万円、制限あり。"
     },
     {
-      "title": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83REFKalhZeVo2NnpXMHVYaERIR1c4Mm1SZEY0Wlp4ajY2WklTZmJRS3VkVC1hUnYzeXdIRDJYT2swM2ZhYW9OdFRfTVAzX3N4elVhT2dCSUsyaGVwcWk0?oc=5",
-      "source": "NHKニュース",
+      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166314.html",
+      "source": "Impress Watch",
       "genre": "ai",
-      "published_at": "2026-12-19T19:36:28+09:00",
+      "published_at": "2026-12-19T18:30:00+09:00",
       "age_days": 1,
       "score": 7.0,
-      "summary": "脱税事件で容疑者が生成AIを使って証拠を捏造し、検察庁の捜査が本格化。"
+      "summary": "ChatGPTの新UI「Skydive」がWindowsに対応し、パソコン操作が可能に。"
+    },
+    {
+      "title": "2027年の都市AI：土地購入前に住宅開発の実現可能性を検証",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzBNS3ZTQzlKRlBnLU55UmxfY3ZCOWozMGpFa0RjMVFWZFlURkk1dE5DSHJNc1YxNExBWUVRUE9VRV9Bdl9hTjBUeExPdldkYzNOcUNHei1leWNZd3U0T0tTdDFqVEpMWXpVM2lnZG1pS1VsOVNLY0dsaWZQNE9hTDFhQ0JoSUtvRGppc0RkN0llOWwwSUk2dmNDQmJpNnc?oc=5",
+      "source": "Unite.AI",
+      "genre": "ai",
+      "published_at": "2026-12-19T23:00:00+09:00",
+      "age_days": 1,
+      "score": 7.0,
+      "summary": "2027年、AIが土地購入前に住宅開発の実現可能性を検証する"
+    },
+    {
+      "title": "千本桜の「全ての物語」集結 19日開幕 楽曲発売15周年記念展示会",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2taMnNUeVVtS2duRVFhMmN3VVZ2QTdtWkd4amVqaS0zV2stTk1DNWFmMVhZc3daLUV5QlRFajVXZ3owUjV0OTRRZDhKWHYtVldfMWo3aHVXRVI4UWVmTHJzY1BFa1FaemFEcFVqaDAxXzZ3OEY1UVh6OUFab0FXeWZXVjZYQjJqdVVsTDZ3dFFHR1ZMc1E?oc=5",
+      "source": "スポニチ Sponichi Annex",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T11:30:00+09:00",
+      "age_days": 1,
+      "score": 6.0,
+      "summary": "千本桜楽曲集結展示会が開幕し、発売15周年を祝う。"
     }
   ]
 }
