@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:50:51.186286+09:00",
+  "model": "qwen3.5:4b",
+  "llm_calls": 4,
+  "elapsed_sec": 501.8,
+  "sources": [
+    {
+      "name": "ITmedia AI+",
+      "ok": true,
+      "fetched": 30,
+      "kept": 18
+    },
+    {
+      "name": "Google News (生成AI)",
+      "ok": true,
+      "fetched": 102,
+      "kept": 56
+    },
+    {
+      "name": "Impress Watch",
+      "ok": true,
+      "fetched": 20,
+      "kept": 7
+    },
+    {
+      "name": "Google News (初音ミク)",
+      "ok": true,
+      "fetched": 102,
+      "kept": 18
+    },
+    {
+      "name": "Google News (ボーカロイド)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "AWS、Z.aiの「GLM 5.4」をBedrockで提供 画像・動画に対応、Z.aiはデータ閲覧不可",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWdTVNWlVVckRKUmw4WU5yQ0Z4WUpCV1lqV0hhb1A2OWV3Zlpyd2hzT3VHSjZ3WU1hWnBxZGsteUJac29GSTN4YUIxaGlCekFrZG44?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-20T00:25:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "AWSがZ.aiのGLM 5.4をBedrockで提供し、画像・動画生成に対応する。"
+    },
+    {
+      "title": "AWS、Z.aiの「GLM 5.4」をBedrockで提供 画像・動画に対応、Z.aiはデータ閲覧不可（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfd0hXbXROaFZGRW5faXN3SjFCbGJwODBlRTBJN2RVbkhNdDZCZF95X2cyLWxDWVN6RmdjM2k0b0xHX25PTDJtaDBjeWttVDdJaU4yeERKbTV2NlVTeDljb1hyMmo1c0Zrd3BhRG9aUXRDbFJhRmkydjMtRExqMGM?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-20T00:50:49+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "AWSがZ.aiのGLM 5.4をBedrockで提供し、画像・動画生成に対応する。"
+    },
+    {
+      "title": "レーシングミク2027Ver.は『Fate/EXTRA』のワダアルコが担当！ 鈴鹿1000kmに小林可夢偉が参戦！（アスキー）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRN0FlSi1DV0gtVjJJeFZzTmxpWE1sWS1QYzVpcXBYSzROckxnYWVSUUY1VXRlNjc3VG13T2lLR1NkRVNiQkxfcld6dkw4a2k3RnRXVDdFd09hRkRlbnRaRm1TbFJPYkdPS1d2bWpZM192eUthc0hyNUIwV3B6MEU?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T15:00:00+09:00",
+      "age_days": 1,
+      "score": 10.0,
+      "summary": "レーシングミク2027Ver.に小林可夢偉が参戦する。"
+    },
+    {
+      "title": "ワダアルコが描く「レーシングミク 2027Ver.」！GOODSMILE RACING 2027年参戦体制",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yRUdadGg0YWZEbHlpaFVFVXBPVzdIZUdUMDY4dm9NTTF3WXF5R2NUdU5KcWJORHcxdndXLW9BR0hJWmttSVJQSWhDN1gxM0M0bEpXVVdDQVJQOVczZEh3QTZB?oc=5",
+      "source": "Dtimes",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T15:03:39+09:00",
+      "age_days": 1,
+      "score": 10.0,
+      "summary": "ワダアルコによるレーシングミク2027Ver.の発表。"
+    },
+    {
+      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
+      "url": "https://www.watch.impress.co.jp/docs/news/2166314.html",
+      "source": "Impress Watch",
+      "genre": "ai",
+      "published_at": "2026-12-19T18:30:00+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "OpenAIの音声操作UI「Skydive」がWindows版にも対応。"
+    },
+    {
+      "title": "千本桜の「全ての物語」集結 19日開幕 楽曲発売15周年記念展示会",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2taMnNUeVVtS2duRVFhMmN3VVZ2QTdtWkd4amVqaS0zV2stTk1DNWFmMVhZc3daLUV5QlRFajVXZ3owUjV0OTRRZDhKWHYtVldfMWo3aHVXRVI4UWVmTHJzY1BFa1FaemFEcFVqaDAxXzZ3OEY1UVh6OUFab0FXeWZXVjZYQjJqdVVsTDZ3dFFHR1ZMc1E?oc=5",
+      "source": "スポニチ Sponichi Annex",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T11:30:00+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "千本桜楽曲発売15周年記念展示会が19日開幕し、全ての物語が集結する。"
+    },
+    {
+      "title": "Liquid AI、並列テスト時学習レイヤー「ParaTTT」の詳細を公開",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSnNQREthY0h4NlZsa05LUmlpdlJEVnlHMm5fT1g2aWxQbnJWSFFUSFZySkF2bkFab3Exd19hWGdGR0ZSaThtdFBrNC1obHhfUDlKNHpZVEJnNTNqclU1WWR4cUFSSTJBUEJXQzNUZS0yVGtQVVE5T2tnVC1sN2lkS01ESEJVT3ZrQ0pEOW04MnhuSFE?oc=5",
+      "source": "Unite.AI",
+      "genre": "ai",
+      "published_at": "2026-12-19T18:50:05+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "Liquid AIが並列テスト用学習レイヤーの詳細を公開。"
+    },
+    {
+      "title": "〈Aoide〉、初音ミクをフィーチャーしたコンピALリリース",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5oaE1DcjhIZFBabGM2bjhTZnIzOVp2aEZ2dXA2NlNZZUdEOGx4X1ByX2N4SDRCbXFXUXpWdFRVQ2xrYjQ?oc=5",
+      "source": "OTOTOY",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T20:00:00+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "ボーカルユニット〈Aoide〉が初音ミクをフィーチャーしたコンピALをリリース"
+    },
+    {
+      "title": "贈答用りんご「初音ミク」パッケージデザイン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyYndVSkpmb3g2SmZsY0pWeVlpYTBQeU96cHBLX1FxLVV5TzVRVDBrdEMwZzJIWUFmUkVTV3hRRFBDdUctYXhfcTZYRnVtaHF0OTBzWFpPVQ?oc=5",
+      "source": "弘前経済新聞",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T20:26:35+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "贈答用りんごの包装に初音ミクデザインが採用されたことが判明"
+    },
+    {
+      "title": "弘前生まれの「林檎華憐歌」、初音ミクが歌い継ぐ JAつがる弘前とコラボ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KZHJLNTcwWVdzVllVVC1IcTE2YV90Rm1FUHJaY3E5UW02RVloOVVJV1Z1NHYwVm5jOFRGWi1qdk5WWXBJekZEMW9xXy1UYXYxNERULQ?oc=5",
+      "source": "弘前経済新聞",
+      "genre": "vocaloid",
+      "published_at": "2026-12-19T20:36:35+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "弘前農協と初音ミクコラボ、リンゴ箱にミクデザインが採用される"
+    }
+  ]
+}
