@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T02:22:28.202454+09:00",
+  "generated_at": "2026-12-20T04:12:55.765810+09:00",
   "model": null,
-  "elapsed_sec": 1.7,
+  "elapsed_sec": 3.7,
   "sources": [
     {
       "name": "Google News (初音ミク イベント)",
@@ -26,13 +26,13 @@
       "name": "Google News (マジカルミライ)",
       "ok": true,
       "fetched": 100,
-      "kept": 7
+      "kept": 6
     },
     {
       "name": "Google News (初音ミク 展覧会)",
       "ok": true,
       "fetched": 100,
-      "kept": 7
+      "kept": 6
     },
     {
       "name": "Google News (初音ミク コラボ)",
@@ -72,24 +72,6 @@
       "source": "財経新聞",
       "published_at": "2026-12-17T12:27:32+09:00",
       "age_days": 3,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "TVアニメ 『ゴールデンカムイ』× 雪ミクコラボ 開催決定ッ!!",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BamwwZ0RVbEpPVnNwRjBUaWdUQ0l5TEp1U0tFOHVYbXpsQnlaaWFkM3FvR1JfUGFCWXJMdzNkeEQ1TzNMb3lpUTlvZU8zdDhLakU1ektZcVBCWlg3VGU3TQ?oc=5",
-      "source": "https://kamuy-anime.com/",
-      "published_at": "2026-12-17T12:03:52+09:00",
-      "age_days": 3,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "初音ミクたちの創作文化を体感できるイベント「マジカルミライ」、3都市で9万人以上を動員！ 2027年は広島で開催決定！",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hOUVqZi1DQjgyTmtpUXlRTC1Kc1JJUTZHaThqSG9oMTJ0dnBic1ppcmRIN09kR2NFaWRYTm5yQ1kwQTJwRnI1a0pNaUFMV21mYmNHdXRMcmEzbnF4Wk1Edw?oc=5",
-      "source": "Koubo",
-      "published_at": "2026-12-16T10:10:47+09:00",
-      "age_days": 4,
       "date_range": null,
       "location": null
     },
@@ -171,15 +153,6 @@
       "source": "レッツエンジョイ東京",
       "published_at": "2026-11-21T17:00:00+09:00",
       "age_days": 29,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "『初音ミク「マジカルミライ 2026」』映像作品、発売記念上映会が開催",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54U0FGYlBaTWhJdVVVTGxxQTdpY0JjMkpaQlYxbVRIeTRNZGV4VHVtclN5Y1ZsZjdsVU1JUFZ1VzBJbGp1NG1VVTFGSTMzZ2tJaXRqNm1PNXE3b2ZSM0daanBpTDlYeVJJMnNwa1BKaFdFQTlKcUhmNUpHSy1tdkU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published_at": "2026-11-20T17:00:00+09:00",
-      "age_days": 30,
       "date_range": null,
       "location": null
     }
