@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T02:22:16.865300+09:00",
+  "model": null,
+  "elapsed_sec": 2.5,
+  "sources": [
+    {
+      "name": "Google News (初音ミク イベント)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 4
+    },
+    {
+      "name": "Google News (初音ミク ライブ)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 2
+    },
+    {
+      "name": "Google News (ボーカロイド イベント)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 4
+    },
+    {
+      "name": "Google News (マジカルミライ)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 11
+    },
+    {
+      "name": "Google News (初音ミク 展覧会)",
+      "ok": true,
+      "fetched": 100,
+      "kept": 4
+    }
+  ],
+  "items": [
+    {
+      "title": "2026年12月18日(金)26:29～「フラッシュ天気（初音ミク「マジカルミライ」ｖｅｒ．）」",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kbGhuOFJOc1BmTU5sMG1ER3ZyblUxTHVZa19zaVp2dFRKOGdRWm1MV2ZlT293TXVyUG50YnhZWTJlaldvU01sNjlxdlJ4ekJoSUxsZTdFUld3eTNkWkZXYjJlNnNmMEZOakRSTzlVaXB0aEU?oc=5",
+      "source": "TOKYO MX",
+      "published_at": "2026-12-19T00:04:44+09:00",
+      "age_days": 1,
+      "date_range": "2026-12-18",
+      "location": null
+    },
+    {
+      "title": "＜画像1 / 20＞初音ミク増殖中!? 日本最大級のコスプレイベントに潜入取材【女性キャラ編】",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wZF9OTElwZG5tclg5bjJYczU2RXVxdmlpREUwa1lnaTNQYnppRzd5aDlCTmdPRnBPMEtsTHhpU1RyanV5WDY2QjlKUmY0MFo1bEZucnEzeWdyeHhaOVJXS1E2SWJTOWc?oc=5",
+      "source": "ウォーカープラス",
+      "published_at": "2026-12-19T14:44:44+09:00",
+      "age_days": 1,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "【重要なお知らせ】『初音ミク「マジカルミライ 2027」楽曲コンテスト』募集方法変更に伴うお詫びとご案内",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sa3VxQ29zdlE0YXNKdWlWemhUNnhFeUFQbFdkazc1Z1hjTENBZ1pGV1gxQWpSSVliYl9JSHY3dURLREphQk5mVHE0WkpzMVRmeVE5Rg?oc=5",
+      "source": "財経新聞",
+      "published_at": "2026-12-17T12:27:32+09:00",
+      "age_days": 3,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "初音ミクたちの創作文化を体感できるイベント「マジカルミライ」、3都市で9万人以上を動員！ 2027年は広島で開催決定！",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hOUVqZi1DQjgyTmtpUXlRTC1Kc1JJUTZHaThqSG9oMTJ0dnBic1ppcmRIN09kR2NFaWRYTm5yQ1kwQTJwRnI1a0pNaUFMV21mYmNHdXRMcmEzbnF4Wk1Edw?oc=5",
+      "source": "Koubo",
+      "published_at": "2026-12-16T10:10:47+09:00",
+      "age_days": 4,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "初音ミクの人気楽曲『千本桜』のアート展、ところざわサクラタウンにて3月26日より開催",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51dlJOR0VFOFVPOFVLUTRhcWJ6RGhFYVRpYWNiMXF1aEpLcW04MkZQd1QtSWxSWWctUzNuZVpXYzFLV2VqU1dDSHV3T2RFNFRlZ085TFZR0gFbQVVfeXFMTmhmQ3dLSHVRMjl1MURJU2FIbEhETXpQWm13TWtTdzlkZTFpeHhid0Q2d2kxSnBsME1ROXdYUzAxTTRtWmpVS2VNWHZ0MlVpYVE4aGdlLUpzMnJQYw?oc=5",
+      "source": "ウォーカープラス",
+      "published_at": "2026-12-08T17:00:00+09:00",
+      "age_days": 12,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "「ソニックレーシング クロスワールド」，コラボイベント「復刻 初音ミクフェスタ」を開催",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnVYS25JNXFRUWlvOHFzRENYZUdGVVJac2QyMzFtblBiXzZYOGlqdDZSSk1haUtTM25TYzNnbXNpUU5fc0xfUlpzZEpfNUFtYkwxb2UxZVUzUzZRQk9fS3I2Um9vZDFDLW5vXzV6b1I3VWFEdXFkUG1mR3p5cWs3eURB?oc=5",
+      "source": "4Gamer.net",
+      "published_at": "2026-12-04T20:32:55+09:00",
+      "age_days": 16,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』ゲーム内イベント「Spark the Pulse」、「Back to Backガチャ」開催！",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SkNLR3hOUVppNV9LVjFJNENDblpyZThwMGVPczB5MFVVdmF2amMxdDY4blVCMjM4VVhGZG55QWwyc19NR3NKenA1MU9tSnF6cTYzdUJQNW1nZjRWcHdSYnB5ZmR3RjM1enc?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-11-30T17:00:00+09:00",
+      "age_days": 20,
+      "date_range": null,
+      "location": null
+    }
+  ]
+}
