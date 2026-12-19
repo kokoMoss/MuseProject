@@ -1,0 +1,89 @@
+{
+  "updated_at": "2026-12-20T02:44:44.506873+09:00",
+  "hostname": "suyapi-pi",
+  "status": "warn",
+  "temp_c": 56.5,
+  "throttled": {
+    "raw": "0x0",
+    "undervoltage_now": false,
+    "throttled_now": false,
+    "undervoltage_history": false,
+    "throttled_history": false
+  },
+  "uptime_sec": 4253,
+  "load": [
+    0.04,
+    0.46,
+    0.86
+  ],
+  "mem": {
+    "used_mb": 357,
+    "total_mb": 8058
+  },
+  "disk": {
+    "used_pct": 5,
+    "free_gb": 223.7
+  },
+  "freq_mhz": 1900,
+  "governor": "schedutil",
+  "services": {
+    "ssh": "active",
+    "tailscaled": "active",
+    "ollama": "active",
+    "firewall": "active"
+  },
+  "jobs": [
+    {
+      "name": "news",
+      "last_result": "ok",
+      "last_run": "2026-12-20T02:37:27.601596+09:00",
+      "next_run": "2026-12-20T07:31:11+09:00"
+    },
+    {
+      "name": "events",
+      "last_result": "ok",
+      "last_run": "2026-12-20T02:22:29.876286+09:00",
+      "next_run": "2026-12-21T07:35:42+09:00"
+    },
+    {
+      "name": "health",
+      "last_result": "ok",
+      "last_run": "2026-12-20T02:39:26+09:00",
+      "next_run": "2026-12-20T02:45:53+09:00"
+    },
+    {
+      "name": "backup",
+      "last_result": "ok",
+      "last_run": "2026-12-20T02:39:16+09:00",
+      "next_run": "2026-12-20T04:30:28+09:00"
+    }
+  ],
+  "alerts": [
+    {
+      "ts": "2026-12-20T01:44:59+09:00",
+      "level": "warn",
+      "message": "high-temp temp=76.3C throttled=0x0"
+    },
+    {
+      "ts": "2026-12-20T01:56:46+09:00",
+      "level": "warn",
+      "message": "high-temp temp=75.2C throttled=0x0"
+    }
+  ],
+  "backup": {
+    "last_run": "2026-12-20T02:39:16+09:00",
+    "result": "ok"
+  },
+  "agents": [
+    {
+      "name": "suyapi",
+      "connected": true,
+      "last_seen": "2026-12-20T02:44:44.506873+09:00"
+    },
+    {
+      "name": "ciel",
+      "connected": false,
+      "last_seen": null
+    }
+  ]
+}
