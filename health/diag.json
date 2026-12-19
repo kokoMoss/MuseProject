@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T02:47:14.632508+09:00",
+  "updated_at": "2026-12-20T02:58:39.318152+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 57.1,
+  "temp_c": 54.9,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,22 +10,23 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 4403,
+  "uptime_sec": 5088,
   "load": [
-    0.01,
-    0.28,
-    0.73
+    0.08,
+    0.06,
+    0.35
   ],
   "mem": {
-    "used_mb": 346,
+    "used_mb": 361,
     "total_mb": 8058
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 223.7
   },
-  "freq_mhz": 2000,
+  "freq_mhz": 1500,
   "governor": "schedutil",
+  "power_mode": "normal",
   "services": {
     "ssh": "active",
     "tailscaled": "active",
@@ -37,13 +38,13 @@
       "name": "news",
       "last_result": "ok",
       "last_run": "2026-12-20T02:37:27.601596+09:00",
-      "next_run": "2026-12-20T07:30:53+09:00"
+      "next_run": "2026-12-20T07:30:02+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2026-12-20T02:22:29.876286+09:00",
-      "next_run": "2026-12-21T07:36:57+09:00"
+      "next_run": "2026-12-21T07:35:05+09:00"
     },
     {
       "name": "health",
@@ -55,7 +56,7 @@
       "name": "backup",
       "last_result": "ok",
       "last_run": "2026-12-20T02:39:16+09:00",
-      "next_run": "2026-12-20T04:31:07+09:00"
+      "next_run": "2026-12-20T04:32:11+09:00"
     }
   ],
   "alerts": [
@@ -77,8 +78,8 @@
   "agents": [
     {
       "name": "suyapi",
-      "connected": false,
-      "last_seen": null
+      "connected": true,
+      "last_seen": "2026-12-20T02:58:39.318152+09:00"
     },
     {
       "name": "ciel",
