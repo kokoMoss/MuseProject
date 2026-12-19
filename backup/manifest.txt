@@ -1,4 +1,4 @@
-collected_at: 2026-12-20T02:39:16+09:00
+collected_at: 2026-12-20T04:13:04+09:00
 hostname: suyapi-pi
 os: Debian GNU/Linux 13 (trixie)
 kernel: 6.18.65+rpt-rpi-2712
