@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T11:36:34.489266+09:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:50:51.860000+09:00",
   "model": null,
-  "elapsed_sec": 5.0,
+  "elapsed_sec": 4.8,
   "sources": [
     {
       "name": "Google News (初音ミク イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 8
+      "kept": 12
     },
     {
       "name": "Google News (初音ミク ライブ)",
       "ok": true,
       "fetched": 100,
-      "kept": 5
+      "kept": 8
     },
     {
       "name": "Google News (ボーカロイド イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 4
+      "kept": 5
     },
     {
       "name": "Google News (マジカルミライ)",
       "ok": true,
       "fetched": 100,
-      "kept": 7
+      "kept": 6
     },
     {
       "name": "Google News (初音ミク 展覧会)",
       "ok": true,
       "fetched": 100,
-      "kept": 6
+      "kept": 4
     },
     {
       "name": "Google News (初音ミク コラボ)",
@@ -42,9 +42,10 @@
     },
     {
       "name": "Google News (雪ミク イベント)",
-      "ok": true,
-      "fetched": 100,
-      "kept": 1
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=%E9%9B%AA%E3%83%9F%E3%82%AF%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&hl=ja&gl=JP&ceid=JP:ja'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "items": [
@@ -53,7 +54,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjR1g2SzBGVlFGVDR5ZDJFckswSVhuMjZMRnFodDZBMFZDMDR3T0NDV0dkQVVwejc2VjBIUTlqS1hCdEkzdGNvRElqY3RWNFZnYnRNbmk2ZVdOOWgzYzZSWll5XzRSZw?oc=5",
       "source": "SHIBUYA TSUTAYA",
       "published_at": "2026-12-11T17:11:54+09:00",
-      "age_days": 9,
+      "age_days": 10,
       "date_range": "2026-12-29",
       "location": null
     },
@@ -62,8 +63,44 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMVjQ2djBRRk1zd3lDNlQ5SHNVYlNrS1Q5azc5RnRacDJzTHZOQndjUUVZTUVUTVRMNEV6d0xxcHAwUm1iT1hUbDVLNzhqYk5UUmFIWkZIVUd5eHJiWkgxV3Naa0hlQTc3OWNQT3BnMlhleEkybGFzSXZB?oc=5",
       "source": "USENの音楽情報サイト",
       "published_at": "2026-11-24T17:17:53+09:00",
-      "age_days": 26,
+      "age_days": 27,
       "date_range": "2027-01-23",
+      "location": null
+    },
+    {
+      "title": "【プロセカ】フィナーレは『劇場版プロジェクトセカイ』のED主題歌『Worlders』に！ 巡音ルカ＆KAITOによる『カンタレラ』の情熱的なダンスも注目の「コネクトライブ FEEL Pure Harmony」DAY1第1公演レポート",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCY1lKUjNBMlEwTk1VWXNKQXJWQXJYN1M5eDRSZEFxVGNyX2VxVllVaWdjU2RwcDNFT1U4cHpZWXBnMHdTMWVZOGRZOUFoQlcwc1RJeWZtbzlYOHk0bWo1cTlGRFZUR2NuOEYxSw?oc=5",
+      "source": "Excite エキサイト",
+      "published_at": "2026-12-20T22:22:40+09:00",
+      "age_days": 1,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "「雪ミク（初音ミク）」が北海道を応援するフェスティバル『SNOW MIKU 2023』詳細発表！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qRXAzVFR0Mm10bjZLbjVZcVRTNzlIbkVkQzFfaC1RNnRWVE5sdWhJeG5fTUNjcGNXX3paaDhWSU5rcjFKSTFxeWhSX0pCeGdqM2FQd0JhNnZNUC1VOTVWT0xvam0yakpLekdB?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-20T20:35:24+09:00",
+      "age_days": 1,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』楽曲「いちにのさんで」を追加！ゲーム内イベント「絶叫！？オオカミの森へようこそ！」、「Spooky Forestガチャ」開催！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsUnZsdDFxaTRtZGxqbG5JZnBac25HdjBBRlV1RV9Qb2lFbG9BQmM5eEFzMGlYYUllTXhIc2lhRWR5eXhJV0RWVHFBYmdIMXQtd3RRTURRcldtZGFhUlQyTXNaUVpHRTJ3Y3Zr?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-20T20:03:32+09:00",
+      "age_days": 1,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "グランプリ作品はライブで披露！ 初音ミクたちのイベント「マジカルミライ」で演奏する楽曲を募集！",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRUJuVEpaNG53MVZvdkdsWENCLWtjMl9wNEYwSFlKOWZQTzBqajhHN0tqMXJNekFYV25FeEV5NlktZzBzYkMwSFN3YVJtRDM1VkE?oc=5",
+      "source": "山陽新聞",
+      "published_at": "2026-12-20T17:47:50+09:00",
+      "age_days": 1,
+      "date_range": null,
       "location": null
     },
     {
@@ -71,16 +108,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXZCS2hzcFZyTHY0ZkdwaUg5VGptQmV0aTFCWi1PaGhseUxLQnpROGFLOEsxdlVjN0tPYTdveDV0Sk15UnhCMEp1VU1nNlpYVlpXQklGaVZVUG4yTWh2djNxeWhqYzFhV3ZtS1kzdWlQdEo3WWptUnRmeXRvTDctNW5WVWJ5ZXU5RUhVMEdITzA1Zw?oc=5",
       "source": "コラボカフェ",
       "published_at": "2026-12-17T22:04:30+09:00",
-      "age_days": 3,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "【重要なお知らせ】『初音ミク「マジカルミライ 2027」楽曲コンテスト』募集方法変更に伴うお詫びとご案内",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sa3VxQ29zdlE0YXNKdWlWemhUNnhFeUFQbFdkazc1Z1hjTENBZ1pGV1gxQWpSSVliYl9JSHY3dURLREphQk5mVHE0WkpzMVRmeVE5Rg?oc=5",
-      "source": "財経新聞",
-      "published_at": "2026-12-17T12:27:32+09:00",
-      "age_days": 3,
+      "age_days": 4,
       "date_range": null,
       "location": null
     },
@@ -89,7 +117,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsS3I1dHlTZVNtRE1VMzQ2THEwSnBUX1lZZzBlazRCSHVfM2N3VEdNSjlBaVNUeFFIYndRNzhwbEdyZlNtT3NUQkpxeTVzTzdZU1M2bklaaWtncUtQbFpz?oc=5",
       "source": "Koubo",
       "published_at": "2026-12-10T17:00:00+09:00",
-      "age_days": 10,
+      "age_days": 11,
       "date_range": null,
       "location": null
     },
@@ -98,34 +126,25 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51dlJOR0VFOFVPOFVLUTRhcWJ6RGhFYVRpYWNiMXF1aEpLcW04MkZQd1QtSWxSWWctUzNuZVpXYzFLV2VqU1dDSHV3T2RFNFRlZ085TFZR0gFbQVVfeXFMTmhmQ3dLSHVRMjl1MURJU2FIbEhETXpQWm13TWtTdzlkZTFpeHhid0Q2d2kxSnBsME1ROXdYUzAxTTRtWmpVS2VNWHZ0MlVpYVE4aGdlLUpzMnJQYw?oc=5",
       "source": "ウォーカープラス",
       "published_at": "2026-12-08T17:00:00+09:00",
-      "age_days": 12,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "『ソニックレーシング クロスワールド』 「復刻 初音ミクフェスタ」を開催！｜セガ SEGA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WMFJJalJCRHViV1FqU3dHTmRoWHpJNzlPLWE2ZFFWR1ctZUFsdEVYUXF3Q0NMc3BHbXhqSkdKNjU4dWtXQ2RkM3I2RE00U0VhNjl3UHFn?oc=5",
-      "source": "SEGA",
-      "published_at": "2026-12-07T17:00:00+09:00",
       "age_days": 13,
       "date_range": null,
       "location": null
     },
     {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』ゲーム内イベント「Spark the Pulse」、「Back to Backガチャ」開催！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQVIwWDJsTFZKZkh2Q3haUngzeXZ5Y1R0ekZaLTkwNFMxNFF2dlNDaEE2cnVuZWkxdUVORElqZTl0TEJVQ1l3Zk9tMHRqaXZaR3dWLUtsMy1xSW85Rm1ES2w1dkNTRTZvRlE4?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-11-30T17:00:00+09:00",
-      "age_days": 20,
+      "title": "【重要なお知らせ】『初音ミク「マジカルミライ 2027」楽曲コンテスト』募集方法変更に伴うお詫びとご案内",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LaTNvMmJKVm1wWTNzQ1BYM1lseTUzaFhsQWZaUEdsNll5WUw4STYyLVJ6YkNHelZta2VYdFg0Yk8zdU0wZEdoWExXbXFOZVU?oc=5",
+      "source": "AGARA 紀伊民報",
+      "published_at": "2026-12-06T02:23:26+09:00",
+      "age_days": 15,
       "date_range": null,
       "location": null
     },
     {
-      "title": "ドワンゴ主催ボカロイベント、権利侵害リスクのある応募作品は褒賞対象外に 前回ニンテンドー3DSをモチーフにしたMVがランキング除外で波紋（KAI-YOU）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QX0xVcWtUdkFRV1owcmlEbVNWOTJNTmRyT1BTTGNraEZfRGxlLWVUcE9xZi1LWmtUWXhoWktDd0JFcGdjSkNmbjlsU1NmdEhDTFNSUHA2QjlBazYxN1FmRkYwZlh2V2xfWHVvZk5qaTZlUmQ1NkdGcjNHWDNoNEU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published_at": "2026-11-25T17:00:00+09:00",
-      "age_days": 25,
+      "title": "「ソニックレーシング クロスワールド」，コラボイベント「復刻 初音ミクフェスタ」を開催",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnVYS25JNXFRUWlvOHFzRENYZUdGVVJac2QyMzFtblBiXzZYOGlqdDZSSk1haUtTM25TYzNnbXNpUU5fc0xfUlpzZEpfNUFtYkwxb2UxZVUzUzZRQk9fS3I2Um9vZDFDLW5vXzV6b1I3VWFEdXFkUG1mR3p5cWs3eURB?oc=5",
+      "source": "4Gamer.net",
+      "published_at": "2026-12-04T20:32:55+09:00",
+      "age_days": 17,
       "date_range": null,
       "location": null
     },
@@ -134,7 +153,16 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzhIU2F5d2psaVlPVU5ELTFHWGx2TmVEdFRJQWRFRG5YaS04UzhrRWJVQm9TT0QzUEV5cU5PejJTRjdzN3pUMFVRaFMtMVFhSktoS0ZPOFcxSDh1SUJTRWV4cThaN3VLVTNlSWNqSUl5ajVXR1JOUjktdmdNUC1ZSllBMA?oc=5",
       "source": "コラボカフェ",
       "published_at": "2026-11-25T17:00:00+09:00",
-      "age_days": 25,
+      "age_days": 26,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "ドワンゴ主催ボカロイベント、権利侵害リスクのある応募作品は褒賞対象外に 前回ニンテンドー3DSをモチーフにしたMVがランキング除外で波紋（KAI-YOU）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QX0xVcWtUdkFRV1owcmlEbVNWOTJNTmRyT1BTTGNraEZfRGxlLWVUcE9xZi1LWmtUWXhoWktDd0JFcGdjSkNmbjlsU1NmdEhDTFNSUHA2QjlBazYxN1FmRkYwZlh2V2xfWHVvZk5qaTZlUmQ1NkdGcjNHWDNoNEU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published_at": "2026-11-25T17:00:00+09:00",
+      "age_days": 26,
       "date_range": null,
       "location": null
     },
@@ -143,7 +171,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUa253cXNWSlA0QVpvU1VrenlYdDdTTEx2NERILUtkYnd3ZDR0SXJJcW8wQmhRUGxwVlJyOWJMcXZpVkpOUGFWOG9oWHkzYklacjRyaUJINUFITEVsUHJhVjROdVo5X0FkZkE?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-11-24T17:00:00+09:00",
-      "age_days": 26,
+      "age_days": 27,
       "date_range": null,
       "location": null
     },
@@ -152,7 +180,7 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45UWFRT1VLSTdrTHNYT1gyOXJ1R1BkcEFJaGRkYk55dXF2V1BIaGZoRkJFZUF1ekI4WTZXZzhxQjRLd1VKR0ttZWh3QQ?oc=5",
       "source": "TVer",
       "published_at": "2026-11-21T20:18:06+09:00",
-      "age_days": 29,
+      "age_days": 30,
       "date_range": null,
       "location": null
     },
@@ -161,7 +189,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtODZIWnhmNGVlRm84Z0VhSmppa0hqUFFnbURDclVNMzdKeXdlSmJYdjNqY0JlcHhReWtJUmNFN0ZoSkdXaGZleTJYMVdlUXRRcWc?oc=5",
       "source": "レッツエンジョイ東京",
       "published_at": "2026-11-21T17:00:00+09:00",
-      "age_days": 29,
+      "age_days": 30,
       "date_range": null,
       "location": null
     }
