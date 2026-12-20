@@ -1,5 +1,67 @@
 {
-  "status": "ok",
+  "status": "abnormal",
   "hostname": "suyapi-pi",
-  "updated_at": "2026-12-20T02:22:36.979419+09:00"
+  "updated_at": "2026-12-20T13:15:46.602426+09:00",
+  "problems": [
+    {
+      "type": "throttled",
+      "detail": "0x50000",
+      "temp_c": 53.2
+    }
+  ],
+  "recent_events": [
+    {
+      "at": "2026-12-20T13:05:53+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    },
+    {
+      "at": "2026-12-20T13:06:56+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    },
+    {
+      "at": "2026-12-20T13:08:06+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    },
+    {
+      "at": "2026-12-20T13:09:16+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    },
+    {
+      "at": "2026-12-20T13:10:16+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.7C"
+    },
+    {
+      "at": "2026-12-20T13:11:21+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=51.6C"
+    },
+    {
+      "at": "2026-12-20T13:12:31+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    },
+    {
+      "at": "2026-12-20T13:13:31+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.7C"
+    },
+    {
+      "at": "2026-12-20T13:14:40+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.7C"
+    },
+    {
+      "at": "2026-12-20T13:15:46+09:00",
+      "type": "throttled=0x50000",
+      "detail": "temp=52.1C"
+    }
+  ],
+  "temp_c": 53.2,
+  "throttled": "0x50000",
+  "disk_used_pct": 5
 }
