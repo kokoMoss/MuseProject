@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:32:21.599385+09:00",
+  "updated_at": "2026-12-20T15:47:14.426576+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
   "temp_c": 47.7,
@@ -10,14 +10,14 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 50310,
+  "uptime_sec": 51203,
   "load": [
-    0.0,
-    0.0,
-    0.0
+    0.02,
+    0.05,
+    0.01
   ],
   "mem": {
-    "used_mb": 331,
+    "used_mb": 333,
     "total_mb": 8058
   },
   "disk": {
@@ -49,8 +49,8 @@
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-20T15:31:06+09:00",
-      "next_run": "2026-12-20T15:45:03+09:00"
+      "last_run": "2026-12-20T15:45:06+09:00",
+      "next_run": "2026-12-20T16:00:51+09:00"
     },
     {
       "name": "backup",
@@ -61,52 +61,52 @@
   ],
   "alerts": [
     {
-      "ts": "2026-12-20T15:21:35+09:00",
+      "ts": "2026-12-20T15:36:36+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=46.6C"
+      "message": "throttled=0x50000 temp=49.9C"
     },
     {
-      "ts": "2026-12-20T15:22:35+09:00",
+      "ts": "2026-12-20T15:37:51+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=46.6C"
+      "message": "throttled=0x50000 temp=48.3C"
     },
     {
-      "ts": "2026-12-20T15:23:46+09:00",
+      "ts": "2026-12-20T15:39:06+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=47.7C"
+      "message": "throttled=0x50000 temp=48.3C"
     },
     {
-      "ts": "2026-12-20T15:24:56+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=46.1C"
-    },
-    {
-      "ts": "2026-12-20T15:26:06+09:00",
+      "ts": "2026-12-20T15:40:15+09:00",
       "level": "warn",
       "message": "throttled=0x50000 temp=47.7C"
     },
     {
-      "ts": "2026-12-20T15:27:16+09:00",
+      "ts": "2026-12-20T15:41:15+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=46.6C"
+      "message": "throttled=0x50000 temp=48.3C"
     },
     {
-      "ts": "2026-12-20T15:28:16+09:00",
+      "ts": "2026-12-20T15:42:15+09:00",
       "level": "warn",
       "message": "throttled=0x50000 temp=47.7C"
     },
     {
-      "ts": "2026-12-20T15:29:21+09:00",
+      "ts": "2026-12-20T15:43:26+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=46.6C"
+      "message": "throttled=0x50000 temp=47.7C"
     },
     {
-      "ts": "2026-12-20T15:30:36+09:00",
+      "ts": "2026-12-20T15:44:36+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=46.6C"
+      "message": "throttled=0x50000 temp=47.7C"
     },
     {
-      "ts": "2026-12-20T15:31:51+09:00",
+      "ts": "2026-12-20T15:45:44+09:00",
+      "level": "warn",
+      "message": "throttled=0x50000 temp=47.7C"
+    },
+    {
+      "ts": "2026-12-20T15:46:44+09:00",
       "level": "warn",
       "message": "throttled=0x50000 temp=47.7C"
     }
