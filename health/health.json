@@ -1,67 +1,67 @@
 {
   "status": "abnormal",
   "hostname": "suyapi-pi",
-  "updated_at": "2026-12-20T18:45:24.316839+09:00",
+  "updated_at": "2026-12-20T19:00:31.669430+09:00",
   "problems": [
     {
       "type": "throttled",
       "detail": "0x50000",
-      "temp_c": 73.0
+      "temp_c": 50.5
     }
   ],
   "recent_events": [
     {
-      "at": "2026-12-20T18:35:23+09:00",
+      "at": "2026-12-20T18:50:46+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=67.0C"
+      "detail": "temp=53.2C"
     },
     {
-      "at": "2026-12-20T18:36:23+09:00",
+      "at": "2026-12-20T18:51:54+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=68.1C"
+      "detail": "temp=53.2C"
     },
     {
-      "at": "2026-12-20T18:37:23+09:00",
+      "at": "2026-12-20T18:53:06+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=68.1C"
+      "detail": "temp=52.7C"
     },
     {
-      "at": "2026-12-20T18:38:23+09:00",
+      "at": "2026-12-20T18:54:06+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=69.2C"
+      "detail": "temp=52.1C"
     },
     {
-      "at": "2026-12-20T18:39:24+09:00",
+      "at": "2026-12-20T18:55:06+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=69.2C"
+      "detail": "temp=51.0C"
     },
     {
-      "at": "2026-12-20T18:40:24+09:00",
+      "at": "2026-12-20T18:56:06+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=69.2C"
+      "detail": "temp=51.0C"
     },
     {
-      "at": "2026-12-20T18:41:24+09:00",
+      "at": "2026-12-20T18:57:06+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=68.1C"
+      "detail": "temp=50.5C"
     },
     {
-      "at": "2026-12-20T18:42:24+09:00",
+      "at": "2026-12-20T18:58:21+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=70.3C"
+      "detail": "temp=49.9C"
     },
     {
-      "at": "2026-12-20T18:43:25+09:00",
+      "at": "2026-12-20T18:59:31+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=71.4C"
+      "detail": "temp=49.4C"
     },
     {
-      "at": "2026-12-20T18:44:25+09:00",
+      "at": "2026-12-20T19:00:31+09:00",
       "type": "throttled=0x50000",
-      "detail": "temp=71.4C"
+      "detail": "temp=49.4C"
     }
   ],
-  "temp_c": 73.0,
+  "temp_c": 50.5,
   "throttled": "0x50000",
   "disk_used_pct": 5
 }
