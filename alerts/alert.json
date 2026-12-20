@@ -1,0 +1,11 @@
+{
+  "status": "abnormal",
+  "at": "2026-12-20T13:15:46.602426+09:00",
+  "problems": [
+    {
+      "type": "throttled",
+      "detail": "0x50000",
+      "temp_c": 53.2
+    }
+  ]
+}
