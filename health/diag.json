@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T00:20:15.782986+09:00",
+  "updated_at": "2026-12-21T00:20:35.247155+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 49.9,
+  "temp_c": 48.8,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,21 +10,21 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 81985,
+  "uptime_sec": 82004,
   "load": [
-    0.02,
-    0.04,
-    0.0
+    0.08,
+    0.05,
+    0.01
   ],
   "mem": {
-    "used_mb": 333,
+    "used_mb": 325,
     "total_mb": 8058
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 223.7
   },
-  "freq_mhz": 2000,
+  "freq_mhz": 1700,
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
@@ -48,9 +48,9 @@
     },
     {
       "name": "health",
-      "last_result": "running",
+      "last_result": "ok",
       "last_run": "2026-12-21T00:20:15+09:00",
-      "next_run": "2026-12-21T00:30:08+09:00"
+      "next_run": "2026-12-21T00:30:48+09:00"
     },
     {
       "name": "backup",
@@ -61,49 +61,9 @@
   ],
   "alerts": [
     {
-      "ts": "2026-12-21T00:00:51+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.8C"
-    },
-    {
-      "ts": "2026-12-21T00:01:59+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.3C"
-    },
-    {
-      "ts": "2026-12-21T00:02:59+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=47.7C"
-    },
-    {
-      "ts": "2026-12-21T00:06:36+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.3C"
-    },
-    {
-      "ts": "2026-12-21T00:07:46+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.8C"
-    },
-    {
-      "ts": "2026-12-21T00:11:47+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.3C"
-    },
-    {
-      "ts": "2026-12-21T00:12:57+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=47.7C"
-    },
-    {
-      "ts": "2026-12-21T00:14:06+09:00",
-      "level": "warn",
-      "message": "throttled=0x50000 temp=48.3C"
-    },
-    {
       "ts": "2026-12-21T00:16:17+09:00",
       "level": "warn",
-      "message": "throttled=0x50000 temp=48.8C"
+      "message": "throttled=0x50000 temp=47.2C"
     },
     {
       "ts": "2026-12-21T00:17:19+09:00",
@@ -119,7 +79,7 @@
     {
       "name": "suyapi",
       "connected": true,
-      "last_seen": "2026-12-21T00:20:15.782986+09:00"
+      "last_seen": "2026-12-21T00:20:35.247155+09:00"
     },
     {
       "name": "ciel",
