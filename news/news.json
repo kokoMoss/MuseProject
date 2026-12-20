@@ -1,52 +1,211 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T18:31:51.976190+09:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:30:31.959130+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 7,
-  "elapsed_sec": 853.4,
+  "elapsed_sec": 824.5,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 19
+      "kept": 8
     },
     {
       "name": "Google News (生成AI)",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=%E7%94%9F%E6%88%90AI&hl=ja&gl=JP&ceid=JP:ja'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "ok": true,
+      "fetched": 102,
+      "kept": 55
     },
     {
       "name": "Impress Watch",
       "ok": true,
       "fetched": 20,
-      "kept": 8
+      "kept": 4
     },
     {
       "name": "Google News (初音ミク)",
       "ok": true,
-      "fetched": 100,
-      "kept": 23
+      "fetched": 102,
+      "kept": 16
     },
     {
       "name": "Google News (ボーカロイド)",
       "ok": true,
       "fetched": 100,
-      "kept": 2
+      "kept": 3
     }
   ],
   "items": [
     {
-      "title": "ChatGPTが「聞く・話す・見る」を同時に対応 新音声モデル「GPT‑Live‑1.2」",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166316.html",
-      "source": "Impress Watch",
+      "title": "「このルールでは生成AIが使えない」から、社員の93％が利用するまで。サイボウズは何を変えたのか",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81R1BaOVhfTUo5WVJVRXhtS0tOZno2N1FtaDJMcDcwbGlNakVGT0JkZ084U2ZIX2U3R3RLUmNNbER0dHlUdDFHeDZlU2tqZFlWLTJXX1ZZcEpJOVk?oc=5",
+      "source": "ビジネスジャーナル",
       "genre": "ai",
-      "published_at": "2026-12-20T08:30:00+09:00",
+      "published_at": "2026-12-21T06:00:07+09:00",
+      "age_days": 0,
+      "score": 10.0,
+      "summary": "生成AI利用を阻むルール変更により、サイボウズで社員93％が利用に至った。"
+    },
+    {
+      "title": "Hi3D AI、GameBusiness.jpと共催でゲーム開発者向けセミナー「AIと作る、次のゲーム制作現場」を開催 ドリコム・アイディスと「AI 3Dをゲーム制作の現場でどう使うか」を議論 | OCEANO HK HOLDING LIMITEDのプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pMWVwVjYyZmx1RjBuanJvS1FNWTgyWkczckk0ZnozNjN3TERoT21KZ3RFOUZTdW12Y0xxUUlwM3BtWEZqUXdFMXpEN29HZzBnNTJlWkJWdlVXVkhGTEFBNmxGV29ybUpkYUZ3?oc=5",
+      "source": "PR TIMES",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:01+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "OpenAI、同時対応可能な新音声モデル「GPT-Live-1.2」を有料プランで提供開始"
+      "summary": "Hi3D AIがゲーム開発者向けにAI活用セミナーを開催し、業界で議論を呼んでいます。"
+    },
+    {
+      "title": "2027年、米国経済に忍び寄る「静かな景気減速」、若者の採用減が消費に逆風、日本では「消えた経験」が課題に 【生成AI事件簿】若者の仕事が2つ減ると別の仕事が1つ減るとの試算、AI時代の米国に潜む雇用と消費の連鎖",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iZUg3WGJnQzZqb2EteTM4RmNyV3JLdlVXLTJLZGhuNnRGWU5naWFSOTkxOTJIZFFfdVI2LUJEX1c1cnRXLWNtMWFfc1BUZ3ZoT0plT0R3?oc=5",
+      "source": "JBpress",
+      "genre": "ai",
+      "published_at": "2026-12-21T06:00:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "2027年の米国景気減速と若者の雇用減少が消費に与える影響について試算。"
+    },
+    {
+      "title": "生成AI（人工知能）を活用したシステムのイメージ - 検察の不適切発言検出にAI導入へ 取り調べの適正化図る - 写真・画像(1/2)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41TzhUY05tZktxZUJWblp1LUhGX3pleHBWOW41Uzg1Y1NYUzZqeWFoZ1BlazhIbGktT3JueENidnczeEpTOHpZNGpXQzdTSFRhT1NKWVI2TQ?oc=5",
+      "source": "西日本新聞me",
+      "genre": "ai",
+      "published_at": "2026-12-21T06:06:39+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "検察が不適切発言を検出するシステムとして生成AIの導入を検討している。"
+    },
+    {
+      "title": "最新画像生成AI「Nano Banana 3」が自動レイヤー分割&透明背景対応に?!【akutaji Vol.410】",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fVy12SkVHWWFHQXZXQ3R0YXZtRlpjdjlrU0NGV1JyQmRiMjlGam5PdzFJbzdWeUxXNDQtU0xKUFZONkR3YmJ1eGpodG9WZnVBLXUyclM5NFZMUG5hRjI4SlNhUnluLXlpOXo4Y1pISWFpdDlHTXR4TzJB?oc=5",
+      "source": "Jetstream",
+      "genre": "ai",
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "画像生成AI「Nano Banana 3」の自動レイヤー分割・透明背景対応機能。"
+    },
+    {
+      "title": "『レーシングミク 2027Ver.』新商品発売!!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDbVRiNkdZeVF1TVU1aEROUk4wNEFVcUItYkpRb3A5NThvLVlmSkhlVkhfZER6d1cteV9MYjRSTGJxTW1jNDFrQ201ZkhhTzlHSWxod01hRGhiTjZnbmdlY19JVHVWR0FIUXdz?oc=5",
+      "source": "PR TIMES",
+      "genre": "vocaloid",
+      "published_at": "2026-12-21T00:00:01+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "『レーシングミク 2027Ver.』が発売され、初音ミクの世界観をさらに深めた新商品となった。"
+    },
+    {
+      "title": "「初音ミクと結婚」した近藤顕彦さん、札幌市に500万39円を寄付し紺綬褒章 使途はさっぽろ雪まつり「この愛は本当に尊敬」",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tTHJabUQ5UHFMYzhBdUJ6SnYyV0ctTzMyMm1sZnFUX3BjZXpIcGFqYTBiLWlyVUt1emxEV25ZemRhUnhxbV95d2x4VWVBM0V3?oc=5",
+      "source": "玩具人 TOY PEOPLE",
+      "genre": "vocaloid",
+      "published_at": "2026-12-21T06:34:17+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "初音ミクを妻にした男性が札幌雪まつりに寄付し、紺綬褒章を受賞したニュース。"
+    },
+    {
+      "title": "「自社で動かせば安全」は大間違い？ オープンウエートAIに潜む5つの落とし穴",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news006.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "学習済みモデルの自社環境での運用には隠れたリスクがあり、注意が必要です。"
+    },
+    {
+      "title": "OpenAI「1強」変化、競争激化 生成AIの業界地図",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52TjlMZE4zX01pU2diU28zZjU4YkVOY2xZZEV4Q0dnQ1NtNEFYb002anRxS0ZLUjJwSGtYbnFTUzV6Vzk0T29NQjdNU0p3VmxBYUc0bzNNRktVRmtwc1RWZWNTQ2x4c2U5bGZ6bg?oc=5",
+      "source": "日経クロステック",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "OpenAIの優位性が揺らぎ、生成AI業界は激しい競争と新たな勢力図へと変化している。"
+    },
+    {
+      "title": "生成AIイラストでイケオジになった「鬼日向」水野勝成のモデルは… 愛知県刈谷市で謎解きイベントに登場",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uX1Qta19hNDhsZHBVQzQwemhCRndEcXpiTkg2OWdpcVVULUFFd0cxWDhDNWx0T0dzb2JadmlnQ1h4QkdKNlhTdTY0bw?oc=5",
+      "source": "47NEWS",
+      "genre": "ai",
+      "published_at": "2026-12-21T06:15:49+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "謎解きイベントで生成AIイラストのイケオジ「鬼日向」が登場したと報じられた。"
+    },
+    {
+      "title": "動いている業務システムの「デジタルツイン」を作る――“仕様書では見えない現実”を捉える方法",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news010.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "業務システムに「デジタルツイン」を適用し、稼働データを可視化する手法が紹介されています。"
+    },
+    {
+      "title": "AI音楽を識別するラベル表示が必要、消費者の意識調査で多くが支持。IFPIスウェーデンが調査を実施",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNkUFVOS3NEcjZFelVaOHdQaW5HOU5DR3FoSWZwVi1CQ1NhcVFnWTVMUzhub1NGZWZPcmphSl9UZkpNQUJaYktkOVZhalF2ZVRDMTcwaDFTdjlsWHRuSkVWTTRUaUFOUmNoc1RocVEyX1RJcGdUZFBRNDRNbFNDNFhwbW5xTkxnd0JlZXFyR3JEcWtDQ1pHNzdrbXZ4M1lDQU1zZjE3OXJEZ1E?oc=5",
+      "source": "Music Ally Japan",
+      "genre": "ai",
+      "published_at": "2026-12-21T07:04:55+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "AI音楽識別ラベル表示が必要と消費者が支持する調査結果。"
+    },
+    {
+      "title": "Microsoft 365でも起きた長時間障害、クラウドPBXのバックアップは「クラウドPBX」で",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news008.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "Microsoft 365の障害事例から、クラウドPBXのバックアップ対策について考えます。"
+    },
+    {
+      "title": "ブラウザーゲーム、生成AIで誰でも作り手に 未経験発のヒット続々",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyaDlJWkdJbDIwazlfV0tqVWdHNUt3Wl81d0tzMVZheVJDLW5VUGhRRFBWTGhXZGN5WjF0NzBfbUpIN2JBUlI4Ti1pUjl4Wlp6QTNUdWc1WHJtS0VVcERNMExTcGwwaVFFYmlNWQ?oc=5",
+      "source": "日本経済新聞",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "生成AIでブラウザゲーム制作が簡単になり、未経験者もヒット作を連発する新時代到来。"
+    },
+    {
+      "title": "AIでニュースレター作成、作業時間が半分に ネクスト今小路真弓店（奈良県生駒市）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVZklURS1DV2g4NlZUMElGeGs0ZTdmMVZiM2NPVF9hcTl2a2wyaFg3M1IxSVBLSnZwV2tIQjRxTkthbXR2VHJ6Qk1oU2tINllrRHc?oc=5",
+      "source": "電波新聞デジタル",
+      "genre": "ai",
+      "published_at": "2026-12-21T06:58:19+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "AIを活用しニュースレター作成の作業時間を半分に短縮。"
+    },
+    {
+      "title": "エムケー精工、洗車コース選択 生成AIが提案",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56bHl4NzlhUW1iRkFfRDZ0WDBNdEZSVUlGWmhmOEpIT2hTQmkwSW56WjdETlRETjA3SWhLZWx2d0R4OW5nQnVwVUxNTEc3UUszOTJyXzZ6OXM?oc=5",
+      "source": "日刊工業新聞",
+      "genre": "ai",
+      "published_at": "2026-12-21T05:00:00+09:00",
+      "age_days": 0,
+      "score": 5.0,
+      "summary": "自動洗車場で生成AIが最適なコースを提案し、顧客体験の個別最適化を実現した。"
+    },
+    {
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QRHEwQlIwR0xVN3lRbmpXMWR2WEhSRzJmVkhWbVA0NDlXRk1XdXNqSTlGcVYzS2o3RjJsdkh0Zy1QQ3o3bm1iNjZtWjk3WS13c0Z2Y3lQVlV5b1E5ZEJNWWhsQkNrQQ?oc=5",
+      "source": "キーマンズネット",
+      "genre": "ai",
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "age_days": 0,
+      "score": 5.0,
+      "summary": "待ち時間や設定が改善した情シス注目のAIアップデートまとめ。"
     },
     {
       "title": "「林檎華憐歌」を熱唱するビートまりお母さん",
@@ -54,189 +213,29 @@
       "source": "弘前経済新聞",
       "genre": "vocaloid",
       "published_at": "2026-12-20T01:54:44+09:00",
-      "age_days": 0,
+      "age_days": 1,
       "score": 9.0,
-      "summary": "ビートまりお母さんが弘前生まれの「林檎華憐歌」を熱唱する動画が公開"
+      "summary": "ビートまりお母さんが「林檎華憐歌」を熱唱する動画が公開された。"
     },
     {
-      "title": "AIでホスティングがまさかの復活？ 「AIインフラ」から考えるITインフラ“次の一手”",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/20/news003.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-20T08:00:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "AIインフラの課題と企業への向き合い方について、3つの調査結果から探る"
-    },
-    {
-      "title": "ヤマハ、「THE CREATE feat. VOCALOID」の告知動画巡り謝罪「動画の編集が適切でなかった」公開動画＆告知投稿を削除",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZXN0NlpLTjBocjdTZjlYNzI2emdkeTJQVDBHZ0N5QnFReGEtc01fczhJT0RsUmcwdzNVWkFuQVNmd2lla3BhdHhNVnNZLVc5RHZhN2NUYzlwSzZ5M1JHVG5HNk9feGZBb08xRy1tNlpIV1JvZFFWWWt2NElDcGl4eFJuc3pvUQ?oc=5",
-      "source": "山陽新聞",
+      "title": "2026年ボカロ名曲まとめ 人気曲「ループザルーム」「ブレインロット」ほか15選",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qeUVtOFVPUjBSOEVmd0d2ekxGczRNSi10UVpJTVZmV2lTYVZBMjh2Mkl6RmQydEJiR0NUb0dCZ2pxaDVKSU1LMA?oc=5",
+      "source": "KAI-YOU",
       "genre": "vocaloid",
-      "published_at": "2026-12-20T01:31:56+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "ヤマハ、VOCALOID告知動画編集不適切と謝罪し動画を削除した"
-    },
-    {
-      "title": "Node.js 26に「致命的」な脆弱性 プロジェクトが異例の即時更新を要求",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news005.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-19T09:00:00+09:00",
+      "published_at": "2026-12-20T19:01:00+09:00",
       "age_days": 1,
       "score": 9.0,
-      "summary": "Node.js 26に致命的脆弱性発見で即時更新が必須と発表"
+      "summary": "2026年のボカロ名曲ランキングでループザルームやブレインロットが人気。"
     },
     {
-      "title": "ChatGPTがパソコン操作する新UI「Skydive」がWindowsに対応",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166314.html",
-      "source": "Impress Watch",
-      "genre": "ai",
-      "published_at": "2026-12-19T18:30:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "OpenAIがWindows版ChatGPTに音声操作UI「Skydive」を追加。"
-    },
-    {
-      "title": "千本桜の「全ての物語」集結 19日開幕 楽曲発売15周年記念展示会",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2taMnNUeVVtS2duRVFhMmN3VVZ2QTdtWkd4amVqaS0zV2stTk1DNWFmMVhZc3daLUV5QlRFajVXZ3owUjV0OTRRZDhKWHYtVldfMWo3aHVXRVI4UWVmTHJzY1BFa1FaemFEcFVqaDAxXzZ3OEY1UVh6OUFab0FXeWZXVjZYQjJqdVVsTDZ3dFFHR1ZMc1E?oc=5",
-      "source": "スポニチ Sponichi Annex",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T11:30:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "初音ミクの代表作「千本桜」発売15周年記念展示会が開幕"
-    },
-    {
-      "title": "〈Aoide〉、初音ミクをフィーチャーしたコンピALリリース",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5oaE1DcjhIZFBabGM2bjhTZnIzOVp2aEZ2dXA2NlNZZUdEOGx4X1ByX2N4SDRCbXFXUXpWdFRVQ2xrYjQ?oc=5",
-      "source": "OTOTOY",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T20:00:00+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "〈Aoide〉が初音ミクをフィーチャーしたコンピALをリリース。"
-    },
-    {
-      "title": "弘前生まれの「林檎華憐歌」、初音ミクが歌い継ぐ JAつがる弘前とコラボ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KZHJLNTcwWVdzVllVVC1IcTE2YV90Rm1FUHJaY3E5UW02RVloOVVJV1Z1NHYwVm5jOFRGWi1qdk5WWXBJekZEMW9xXy1UYXYxNERULQ?oc=5",
-      "source": "弘前経済新聞",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T20:36:35+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "初音ミクが弘前経済新聞の「林檎華憐歌」を歌い継ぐコラボ動画公開"
-    },
-    {
-      "title": "「絶対に押さえたい3つの確認事項」 NCOとIPAが年末年始に向けたセキュリティ注意喚起を公開",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news004.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-19T07:00:00+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "年末年始に向けたセキュリティ対策として、NCOとIPAが公開した3つの確認事項を解説する記事。"
-    },
-    {
-      "title": "グーグル、軽量で高速なAIモデル「Gemini ヘリウム」 無料版にも展開",
-      "url": "https://www.watch.impress.co.jp/docs/news/2166268.html",
-      "source": "Impress Watch",
-      "genre": "ai",
-      "published_at": "2026-12-19T09:58:12+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "Google、軽量高速なAIモデル「Gemini ヘリウム」を無料公開"
-    },
-    {
-      "title": "この時代錯誤な願いを、回帰円環に乗せて / x-x (feat. 初音ミク,彩澄りりせ,花隈千冬,月音,ルウル,可不)",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4RllaREl5SmhUUmItQjRGM0R1cF91aFBQTFFuTmRFT21EZ1dzdjRzVkxqSnRsUGN6NnpR?oc=5",
+      "title": "【初音ミク】Now -BPM50も上げるってどんだけぇ!RMX-【オリジナル】",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uR0VyQ2M0ZHV1U3VQR29FbEpMSkVLd2lkZGliNkZRcC1TM2lOS0FKdTRTb2xNdkhLTFJ3?oc=5",
       "source": "Howl.link",
       "genre": "vocaloid",
-      "published_at": "2026-12-19T20:00:00+09:00",
+      "published_at": "2026-12-20T21:51:08+09:00",
       "age_days": 1,
-      "score": 8.0,
-      "summary": "x-xの楽曲に初音ミクらが参加し、回帰円環に乗せて歌う。"
-    },
-    {
-      "title": "AIがアプリとデバイスの壁を超えていく 音声操作と「スマホ以降」の世界",
-      "url": "https://www.watch.impress.co.jp/docs/topic/watchplus/2165985.html",
-      "source": "Impress Watch",
-      "genre": "ai",
-      "published_at": "2026-12-19T09:00:00+09:00",
-      "age_days": 1,
-      "score": 7.0,
-      "summary": "AIがアプリ・デバイスの壁を超え、音声操作の世界へ"
-    },
-    {
-      "title": "レーシングミク2027Ver.は『Fate/EXTRA』のワダアルコが担当！ 鈴鹿1000kmに小林可夢偉が参戦！",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPS1ZOREFQM1RNMkhPRGJ6cThwVV9qZEFqLVFoSjEzSWswZ19KX3hRQ2dkS25YVjJnZkVKVHB1ZFJrcWFrdERZY20zZ2VaUXo0bEU0ag?oc=5",
-      "source": "ASCII.jp",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T15:00:00+09:00",
-      "age_days": 1,
-      "score": 7.0,
-      "summary": "レーシングミク2027Ver.でワダアルコが担当、小林可夢偉参戦。"
-    },
-    {
-      "title": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news009.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-19T08:00:00+09:00",
-      "age_days": 1,
-      "score": 6.0,
-      "summary": "AI時代でルーター不要やエンジニア不要のIT現場常識変化"
-    },
-    {
-      "title": "2026年の贈答用りんご「初音ミク」コラボパッケージデザイン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyYndVSkpmb3g2SmZsY0pWeVlpYTBQeU96cHBLX1FxLVV5TzVRVDBrdEMwZzJIWUFmUkVTV3hRRFBDdUctYXhfcTZYRnVtaHF0OTBzWFpPVQ?oc=5",
-      "source": "弘前経済新聞",
-      "genre": "vocaloid",
-      "published_at": "2026-12-19T20:26:35+09:00",
-      "age_days": 1,
-      "score": 6.0,
-      "summary": "2026年贈答用りんごに初音ミクコラボパッケージが登場。"
-    },
-    {
-      "title": "タイムズ「PPCの行政指導、認識違う」 どう違うのか言い分を直接聞いてみた",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/19/news007.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-19T07:15:00+09:00",
-      "age_days": 1,
-      "score": 2.0,
-      "summary": "セキュリティ行政指導の認識違いを巡るタイムズカー不正アクセス事案の企業見解が報じられた。"
-    },
-    {
-      "title": "歴代「レーシングミク」勢揃いのタイトーくじが壮観！「初音ミク GTプロジェクト」フィギュアや雑貨などファン必見のラインナップ 3枚目の写真・画像",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOTVVzbnpMLXMxaDI1NW16ajZiQlZTcXNlVnhIU0ZXZVVtQ3JJRWF3a1QyVDZiSG13MFpiRS1RWHpsX3lXcmRpRWN4UWJndGdZd19GWEFjcGxwVHRwMW9ramtKeWlTUnUyV1pUQkxfb05PWkVjdUNB?oc=5",
-      "source": "インサイド",
-      "genre": "vocaloid",
-      "published_at": "2026-12-18T08:15:03+09:00",
-      "age_days": 2,
-      "score": 10.0,
-      "summary": "歴代レーシングミクフィギュアやグッズが揃うタイトーくじ、ファン必見！"
-    },
-    {
-      "title": "初音ミク 今年も贈答用リンゴ箱に登場｜青森ニュース｜Web東奥",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qSlhTOV9GZG11aUtBUERyZUZZOHNDaXYwUW0zUTBjaHZIQlFzM3d3MFBzVFE5QXZNRVJJSGxzZEJfOGFCWmQ3NHVRLUp5NHRvZ1VWNXMyMWw?oc=5",
-      "source": "東奥日報社",
-      "genre": "vocaloid",
-      "published_at": "2026-12-18T09:00:00+09:00",
-      "age_days": 2,
-      "score": 10.0,
-      "summary": "初音ミクが今年も贈答用リンゴ箱に登場し、地域での人気をさらに高めている。"
-    },
-    {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』ワンダーランズ×ショウタイムからアクロバットが得意な元気少女・鳳えむが「ねんどろいど」に登場！2027年6月発売予定！",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bmxGamlVeDkxZWxVZXh6bVhPckN1Wkhwci1xbzA3WTA5MnNsTnA1UEoxTHRyN2ZjbVJZWEYzNUlPbkFFNVY2c1M4Y0k2Nldt?oc=5",
-      "source": "電撃ホビーウェブ",
-      "genre": "vocaloid",
-      "published_at": "2026-12-18T12:03:12+09:00",
-      "age_days": 2,
-      "score": 10.0,
-      "summary": "初音ミクが所属するプロジェクトセカイのキャラクター、鳳えむがねんどろいどに登場！"
+      "score": 9.0,
+      "summary": "BPM50の曲を上げるなんて、初音ミクファンはもう限界だ！"
     }
   ]
 }
