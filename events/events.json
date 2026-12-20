@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T04:12:55.765810+09:00",
+  "generated_at": "2026-12-20T11:36:34.489266+09:00",
   "model": null,
-  "elapsed_sec": 3.7,
+  "elapsed_sec": 5.0,
   "sources": [
     {
       "name": "Google News (初音ミク イベント)",
@@ -26,7 +26,7 @@
       "name": "Google News (マジカルミライ)",
       "ok": true,
       "fetched": 100,
-      "kept": 6
+      "kept": 7
     },
     {
       "name": "Google News (初音ミク 展覧会)",
@@ -48,6 +48,15 @@
     }
   ],
   "items": [
+    {
+      "title": "2026年12月29日(火)より京都 IP書店 にて、『初音ミク「マジカルミライ 2026」』のPOP UP SHOPが開催決定！ SHIBUYA TSUTAYA IP書店での開催時にご好評いただいたイラストグッズの発売やノベルティ配布など盛り沢山！ 「湖のソナーレ」をテーマとした幻想的な世界ととも",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjR1g2SzBGVlFGVDR5ZDJFckswSVhuMjZMRnFodDZBMFZDMDR3T0NDV0dkQVVwejc2VjBIUTlqS1hCdEkzdGNvRElqY3RWNFZnYnRNbmk2ZVdOOWgzYzZSWll5XzRSZw?oc=5",
+      "source": "SHIBUYA TSUTAYA",
+      "published_at": "2026-12-11T17:11:54+09:00",
+      "age_days": 9,
+      "date_range": "2026-12-29",
+      "location": null
+    },
     {
       "title": "初音ミク「マジカルミライ 2026」 Blu-ray＆DVDの発売を記念した5.1ch応援上映会を 2027年1月23日（土）・24日（日）に開催決定！ 早期予約キャンペーン〆切間近！",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMVjQ2djBRRk1zd3lDNlQ5SHNVYlNrS1Q5azc5RnRacDJzTHZOQndjUUVZTUVUTVRMNEV6d0xxcHAwUm1iT1hUbDVLNzhqYk5UUmFIWkZIVUd5eHJiWkgxV3Naa0hlQTc3OWNQT3BnMlhleEkybGFzSXZB?oc=5",
@@ -79,7 +88,7 @@
       "title": "開催中！まだ間に合う【奏の森リゾート×初音ミク】コラボ第3弾",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsS3I1dHlTZVNtRE1VMzQ2THEwSnBUX1lZZzBlazRCSHVfM2N3VEdNSjlBaVNUeFFIYndRNzhwbEdyZlNtT3NUQkpxeTVzTzdZU1M2bklaaWtncUtQbFpz?oc=5",
       "source": "Koubo",
-      "published_at": "2026-12-10T11:10:00+09:00",
+      "published_at": "2026-12-10T17:00:00+09:00",
       "age_days": 10,
       "date_range": null,
       "location": null
@@ -104,7 +113,7 @@
     },
     {
       "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』ゲーム内イベント「Spark the Pulse」、「Back to Backガチャ」開催！",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54SkNLR3hOUVppNV9LVjFJNENDblpyZThwMGVPczB5MFVVdmF2amMxdDY4blVCMjM4VVhGZG55QWwyc19NR3NKenA1MU9tSnF6cTYzdUJQNW1nZjRWcHdSYnB5ZmR3RjM1enc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQVIwWDJsTFZKZkh2Q3haUngzeXZ5Y1R0ekZaLTkwNFMxNFF2dlNDaEE2cnVuZWkxdUVORElqZTl0TEJVQ1l3Zk9tMHRqaXZaR3dWLUtsMy1xSW85Rm1ES2w1dkNTRTZvRlE4?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-11-30T17:00:00+09:00",
       "age_days": 20,
