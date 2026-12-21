@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21T17:47:36.611414+09:00",
+  "updated_at": "2026-12-21T18:02:36.614113+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 48.3,
+  "temp_c": 47.7,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,14 +10,14 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 144825,
+  "uptime_sec": 145725,
   "load": [
-    0.08,
-    0.02,
-    0.01
+    0.0,
+    0.0,
+    0.0
   ],
   "mem": {
-    "used_mb": 318,
+    "used_mb": 320,
     "total_mb": 8058
   },
   "disk": {
@@ -49,8 +49,8 @@
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-21T17:45:21+09:00",
-      "next_run": "2026-12-21T18:00:40+09:00"
+      "last_run": "2026-12-21T18:00:51+09:00",
+      "next_run": "2026-12-21T18:15:45+09:00"
     },
     {
       "name": "backup",
