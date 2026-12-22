@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-23T01:12:17.055608+09:00",
+  "updated_at": "2026-12-23T01:17:47.553905+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 37.8,
+  "temp_c": 44.4,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,23 +10,23 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 34,
+  "uptime_sec": 365,
   "load": [
-    0.1,
-    0.03,
+    0.08,
+    0.02,
     0.01
   ],
   "mem": {
-    "used_mb": 331,
+    "used_mb": 297,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 223.7
   },
-  "freq_mhz": 2000,
-  "governor": "schedutil",
-  "power_mode": "normal",
+  "freq_mhz": 1500,
+  "governor": "powersave",
+  "power_mode": "eco",
   "services": {
     "ssh": "active",
     "tailscaled": "active",
@@ -48,9 +48,9 @@
     },
     {
       "name": "health",
-      "last_result": null,
-      "last_run": null,
-      "next_run": "2026-12-23T01:12:18+09:00"
+      "last_result": "ok",
+      "last_run": "2026-12-23T01:15:44+09:00",
+      "next_run": "2026-12-23T01:30:49+09:00"
     },
     {
       "name": "backup",
