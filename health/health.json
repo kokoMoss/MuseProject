@@ -1,15 +1,5 @@
 {
-  "status": "abnormal",
+  "status": "ok",
   "hostname": "suyapi-pi",
-  "updated_at": "2026-12-22T22:52:31.730380+09:00",
-  "problems": [
-    {
-      "type": "service-down",
-      "detail": "ssh"
-    }
-  ],
-  "recent_events": [],
-  "temp_c": 28.5,
-  "throttled": "0x50000",
-  "disk_used_pct": 5
+  "updated_at": "2026-12-22T23:00:44.387189+09:00"
 }
