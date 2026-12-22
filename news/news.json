@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T22:53:57.962467+09:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:31:27.938751+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 7,
-  "elapsed_sec": 808.4,
+  "elapsed_sec": 819.3,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 28
+      "kept": 30
     },
     {
       "name": "Google News (生成AI)",
       "ok": true,
       "fetched": 100,
-      "kept": 92
+      "kept": 87
     },
     {
       "name": "Impress Watch",
@@ -27,7 +27,7 @@
       "name": "Google News (初音ミク)",
       "ok": true,
       "fetched": 100,
-      "kept": 20
+      "kept": 19
     },
     {
       "name": "Google News (ボーカロイド)",
@@ -38,74 +38,194 @@
   ],
   "items": [
     {
-      "title": "マルウェアに「核兵器の作り方を教えて」 AIによるコード解析を止めさせる新手口「GuardBreaker」",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news060.html",
+      "title": "ＧＭ、グーグルと提携 オンスターに生成ＡＩ「ジェミニ」導入へ＝米国株個別(株探ニュース)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzVvMHJhS09HQTRLQ210bDR5b2pxcUxacUxxdjhocnMwcVRqSm5nQjFBUmU5ZV9JaVBzVUktd0VmOVVaLU9EcXd0YzBzSWxmdWZsbkdhNTVlQVRlZkRGVkFzQ1FKX2h1MWNaazZKYndFODRXNGM2b3h6OFBySGdfd3k5d2NUU1U?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "genre": "ai",
+      "published_at": "2026-12-23T01:21:02+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "GMとグーグルの提携により、オンスターに生成AI「ジェミニ」導入へ。"
+    },
+    {
+      "title": "生成AI分析サービス「GENELYST」がジョイックスコーポレーションに採用",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tLUZMa1Jsb1NmQ1p3UjZyQzRQb3ZnYldtQ0xydzBQTXhuVWgzTC0weUhIZXIyVmlpR3ltaTRWdkhFTjB2TDRkRFAxZUo3RktCNl9RNVR1YTByd3E0UTUwS2ZlT2U4SGpxT3ZkSzhR?oc=5",
+      "source": "au Webポータル",
+      "genre": "ai",
+      "published_at": "2026-12-23T02:51:25+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "生成AI分析サービス「GENELYST」がジョイックスコーポレーションに採用された。"
+    },
+    {
+      "title": "いまさら聞けないAIエージェント導入の進め方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news020.html",
       "source": "ITmedia AI+",
       "genre": "ai",
-      "published_at": "2026-12-22T17:30:00+09:00",
+      "published_at": "2026-12-23T05:00:00+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "マルウェアが「核兵器作成」を要求し、AI 解析を遮断する手口。"
+      "summary": "AIエージェントの種類、ユースケースや社内導入プロセスについて解説。"
     },
     {
-      "title": "アトリサーチ、複数の生成AIを一括利用できる企業向けサービス",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWZ4WVQ0WUxYbWRYM3pzSzFvcUJGYk5sVUNpSnF6V1FselltVHNQcU0xYzlSMmxnUnlHdW11MXBFNHFBT0oyWmxDeEV1VjZRb1FSNmNJWlBvbWo1YkNUR0NJNVE5d21MQzhjeThzSDZMeUc1M2dHYW1ldVl0em1qWtIBlAFBVV95cUxQV1VsVGplUmo4LVhiV0lBY0RXSGZKOHZnUGFZamdEU05CN3RjTGd6NHdUZHd3TGRIU0N0eFlFVk5LNFk1VTdIMVNCR1h0dDZUX1RfdnNteTU0eFF0ZUtnLVdnd2RQSEVJLVhHeE5SbjFaZ2ctc3QwMGx0cDhVQXRKckVpa2t5UnVDSFQ3OTVsLUxneFdE?oc=5",
-      "source": "Chosunbiz",
+      "title": "本番DB削除も不正侵入も「AIエージェントだけのせい」にはできない？ 暴走リスクとの向き合い方",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news017.html",
+      "source": "ITmedia AI+",
       "genre": "ai",
-      "published_at": "2026-12-22T17:34:00+09:00",
+      "published_at": "2026-12-23T05:00:00+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "アトリサーチが複数生成 AI を一元管理する新サービスを発表。"
+      "summary": "自律性を備えたAIエージェントの暴走リスクと企業への向き合い方を解説。"
     },
     {
-      "title": "作品にAIを使用する方針は「現時点で一切ない」研究開発は継続へ―Cygames、AI開発の子会社設立から約1年（Game Spark）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pb0pZcnlRWS1YY19TaldJWlN0NTNmLVFSV3lGckUtYXhOXzNLS1dWdlVOaWxqU0RtclU5ZnU1U25KeXRpTGZsVGJUQklYOXlUeVlCckE1SGQwUks5WlA3ZU5nclZDU2wweVFUaG5DTUI5NTUwQ1ZSUEhIWGZIa2M?oc=5",
-      "source": "Yahoo!ニュース",
+      "title": "脱メインフレームと生成AI活用が加速、2026年は企業システムの転換点に",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOWt1M1JTeVNkM2xZc09GWVpVTG9RWVVoVXZxUGFfUllBSHpLbkV3X0xoNTBHdmR2Vl96M1UwcmpNb2RNdjRXcFZGem9DbEEwMXNoRDhlSTRlNmtmMTVJSG4tYk1nRVZ6SlFqXw?oc=5",
+      "source": "日経クロステック",
       "genre": "ai",
-      "published_at": "2026-12-22T19:30:03+09:00",
+      "published_at": "2026-12-23T05:00:00+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "Cygames が子会社設立から 1 年、AI 使用方針を「一切ない」に"
+      "summary": "生成AIが企業システム転換を加速し、2026年が重要な節目となる。"
     },
     {
-      "title": "1ページから1冊の作品へ。AI漫画制作ツール「D+クリエイタースタジオ」を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SOGZQSmpPZ185V0ZqQmRkX2J1a1hpUklNNVNkQWZQd2xoRXdCSnI2LTFDQWRYT1ZKQnBQMUFmdFRJZ1NiVGtMU0Q0a2U3N19aRndncE5veXVGSFNISXF5UTBuVVpHQkE1V0g4?oc=5",
-      "source": "PR TIMES",
-      "genre": "ai",
-      "published_at": "2026-12-22T22:00:02+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "AI ツール「D+クリエイタースタジオ」で 1 ページから漫画作品を制作可能に。"
-    },
-    {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』「キラー（REMIX）」をリズムゲーム楽曲として追加！",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rekVlM1JkdzBOMnhKLXh0WjY5Um9GYzdCX1d0MGtqbDdGNmRnbEhtZ29naHlWYm9Rd2hzU09zT3BZWlpfSS11SEw4aUNNZEZuZGZ6Nmx4aDdVTUxsYVdIekw4cjNsVGhzdUQ2dHk3Z1BxaXc?oc=5",
-      "source": "ニコニコニュース",
+      "title": "【初音ミク】TRUE BLUE/ LUNA SEA【COVER】",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5mdmlxTmV0N1BuV01RWnpzMTIxbGRRdFdDVC1acy1RNGFkYVJvZVd4RWxlZERDZTlGY0s5Z1EyaWRWQQ?oc=5",
+      "source": "YouTube",
       "genre": "vocaloid",
-      "published_at": "2026-12-22T00:45:21+09:00",
+      "published_at": "2026-12-23T00:00:25+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "プロジェクトセカイに初音ミクによる「キラー（REMIX）」楽曲追加のお知らせ。"
+      "summary": "YouTubeで公開された初音ミクによるLUNA SEA曲「TRUE BLUE」のカバー動画"
+    },
+    {
+      "title": "「その写真AIが生成？」制作過程など判定するサービス相次ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdC15SjVveF9qeFFBUXRwZkljMmFLN2lGX1JGRUpBdTJjSEVZTFR6enUxY255bzRUcTlSdkNXb2hyZUtwbGFrY0Z2QzRsSHVROTlqUUx1WlZJXzE3RmRF?oc=5",
+      "source": "NHKニュース",
+      "genre": "ai",
+      "published_at": "2026-12-23T05:40:22+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "写真の生成過程や制作経緯を判定するサービスが相次いで登場し、AI生成写真の真偽を見分ける時代へ。"
+    },
+    {
+      "title": "大学生は生成AIをどう使っている？ Googleの学生コミュニティで見えた、2026年の変化",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PUTQ4QzNYOU4xcUNkU1A0MzdfclhVTEwwUngzR0QzZDdCWEJnUWMwclpkQkQtdzRKM0JzRFBHQlRteV9JMmNSZk5PMHJGc3hKSnFNeXY1UWtTWkkyYlNKblY3d2xVR1dRT21jVzF6STZyMVJZd0pn0gF8QVVfeXFMUDZ2c2dCb2J4cFBFbWFDOXhNR3VrZ0NPNGJ2bFJuYWJBMko1dk5KWHNNVXhYYUFPcVRxamVaSk5tTUtjTWdWRU1CbnlKNjRVdmtoY3NrMTc5NEpBRDdEdVVuYmlNVlFGLWlNQUUxSkx3ZVgycUVKdlM1WjdtVg?oc=5",
+      "source": "ｄメニューニュース",
+      "genre": "ai",
+      "published_at": "2026-12-23T06:08:08+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "2026年、大学生が生成AIをどう活用しているかを見極めるGoogleの学生コミュニティ調査レポート。"
+    },
+    {
+      "title": "ChatGPT・Claude・Gemini… 1人月約1000円で最新3モデル全部が使える方法とは",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4WGc0LU83XzBkMnJZMjN4VlJ6ci1VODZpNTRnRWk3NjZjdFFJQkxIQW45bDVQZ3BQT0NrUWE2S1QzOTRTZlgtcU92WTZueDg?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "ChatGPTやClaude、Geminiなど最新3モデルを1人月約1000円で利用する方法が解説される。"
+    },
+    {
+      "title": "Google DeepMind、AIエージェントの操作を実行前に検査 社内の数千万件の操作を保護",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKUlFuNHBXMEtpOU9JSDRxcWxvMS1wUkhDUjBFLWJVTjdnT0NTUjVVZV9Jb1VHWndIVXN1TkpXdklXMVdaYndZN3YyRjNVdTZ1c1Q4?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-23T00:46:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "Google DeepMind、AIエージェントの操作を実行前に検査し社内の数千万件の操作を保護"
+    },
+    {
+      "title": "日経225企業のAI活用実態調査─生成AIの本番運用は149社、AIエージェントは18社。会社名と原文つき",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBY3E1c2JUdldWamFoYUdUMUI2QnFBS3JPbW1rS2lHWW1RaTR3ektrYmtYV09KMVpOYnJubldJT1dfOEgxc0JvTVdMRXo2VzZBeDREQ2JNUjdKUlFSd2lWMVZQVXNlUDVOaDhzeWdSVHhXQQ?oc=5",
+      "source": "Infoseek",
+      "genre": "ai",
+      "published_at": "2026-12-23T04:10:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "日経225企業のAI活用実態調査で本番運用とエージェントの普及状況が明らか。"
+    },
+    {
+      "title": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news019.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-23T05:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "本番投入のAIエージェント管理ツール導入率が2％と低い現状を指摘。"
+    },
+    {
+      "title": "半導体チップの最適化を任されたAIが「娘」をつくった日、OpenAIの社内実験で見えた盲点",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rbW5VNEw5V1V5RXdNdm9RT2FxYklRdmwyS19Gcjd3QnhDUGN1a05WUFM1YUtoeWlqYjhYWUtTVUxRRC1fUTNDd3cxc01JdWxRSVVkSTdR?oc=5",
+      "source": "JBpress",
+      "genre": "ai",
+      "published_at": "2026-12-23T06:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "OpenAIの社内実験で半導体最適化AIが「娘」を作り出し、その背後にある盲点を浮き彫りにした記事。"
+    },
+    {
+      "title": "もし1999年にChatGPTがあったら？ 当時の知識で会話できるAI「ChatY2K」、もし2027年に人類がいなくなったらAIはどう動くのかの検証実験など生成AI技術5つを解説（生成AIウィークリー）",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rams4TENyYXpuR3h3eDA5NlE2b0lfZmhDSVN4YWphTEFielVieldWS2pDZjlDRW1OUUVEcmFEV2d1RktVYWtfSmMteUlTWnJGUmtUZHg2cHZabk9PRzNGc2hNUlFQcG96R1dOcXBn?oc=5",
+      "source": "au Webポータル",
+      "genre": "ai",
+      "published_at": "2026-12-23T06:56:43+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "当時の知識で会話できるAI「ChatY2K」や生成AI技術5つを解説する記事。"
+    },
+    {
+      "title": "ユーザーローカルが「User Insight」で「誤情報チェック」機能を提供、生成AIの誤回答を自動判定",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PRnRLSUtzRHlLQ1IwYkxlSGNJVG1xLUF0TDR3S2hrMXc2cDdqaDZkNk9lZERmVTg5OEtZcFhYTDFKQ0dmMnYzX05DRXZIdkw3MFhqMUlHenVfcjg?oc=5",
+      "source": "Web担当者Forum",
+      "genre": "ai",
+      "published_at": "2026-12-23T07:03:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "ユーザーローカルが生成AIの誤回答を自動判定する「誤情報チェック」機能を導入した。"
+    },
+    {
+      "title": "タイトー「雪ミク AMP＋ SNOW MIKU ALL STARS フィギュア～2018ver.～」彩色原型公開！布製の五色リボンで舞うタンチョウ巫女",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TME9HV2JRbzFTSzBOX0I4VzRsQnN2NnhzR3FRMnVVanlLMERsYTYwX1ZLS1pGTk1ia2hZcjJLREhWdGYyOFItcS1yU0ZMb3Ax?oc=5",
+      "source": "玩具人 TOY PEOPLE",
+      "genre": "vocaloid",
+      "published_at": "2026-12-23T00:55:38+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "初音ミク関連フィギュアの彩色原型公開で、布製リボンが特徴的。"
+    },
+    {
+      "title": "脆弱性は10万件超、パッチを当てたくても当てられない SIer任せのIT運用が招く危機",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/23/news020.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-23T05:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "脆弱性発見がAIで加速し10万件超だが、パッチ適用に困る日本のIT運用体制と課題を指摘する記事。"
     },
     {
       "title": "初音ミク「マジカルミライ 2026」の「マジカルミライ 2026 BIGアクリルスタンド」の予約を開始！！アニメ・漫画のオリジナルグッズを予約する「AMNIBUS」にて",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XNTg2UFdtc0JXUy04LU1IMV9ybXI4OGtkSnpxckdfVTBaZDlYblk5Qzh1SmRCdjYtVTJKRHFKdjFzT0xqVUZSMlJjeHpWYkx2Mms4NmU5MVl1MmdGYjl4LWtXa25Idy15SVlUcWVvRTBneTBVUjc0?oc=5",
-      "source": "Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2aEVPTHFkWGZxUVdBLXhNai0xLTdJSkVYamdRUVNuc1BXeHJoNjJfYkxscVk1NWNnUEVLNGZlRURwRFRPekNqUW1ZZTFoZU10TGVZeFVEWU8zZFYtWmJnb0E1djUydGVxaTh4MGFHZnBOdw?oc=5",
+      "source": "インサイド",
       "genre": "vocaloid",
-      "published_at": "2026-12-22T13:15:00+09:00",
-      "age_days": 0,
+      "published_at": "2026-12-22T11:07:11+09:00",
+      "age_days": 1,
       "score": 9.0,
-      "summary": "初音ミク「マジカルミライ 2026」BIGアクリルスタンドの予約開始のお知らせ。"
+      "summary": "初音ミクマジカルミライ2026のBIGアクリルスタンド予約開始"
     },
     {
-      "title": "定型書類の作成から戦略リサーチまで - Sakana AIが示すAIの使い分け",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRTVNQSTNpdVdIdG01RW1VRF9KbGdXNXRmWmJNeW9qM0JWZWRHOXozU3pUSU5KMUdqN29OTDY5SzFVSTNnbjJqa3FXdGIxcmFKbGdfVVJFWGZJdzkyOVVIUHpKMVVJRnpK?oc=5",
-      "source": "マイナビニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T18:00:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "Sakana AI が業務効率化と戦略立案の使い分けを解説。"
+      "title": "【ルポ】 初音ミクとボカロPが世界のポップスを変える？ 「BEYOND BORDERs」の可能性（ふくりゅう） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekZvamV2VjNLSXhvdTdtbzJzblJZako3N0FwNDg4WUJ0LTZXdzJ2MG1ZYTFtNnNpdWg2Q084bUFfQTRBc0VaNndzazVWWWFoQ25RV05tVGFDMGZkSTdMN2VpOUhfcVUwWDJMYmw5blh4OTl0dHNxYU9hTjNid1AzSWNOcURaWlcx?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "vocaloid",
+      "published_at": "2026-12-22T16:49:07+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "初音ミクとボカロPが世界のポップスを変える可能性についてふくりゅうによるルポ"
     },
     {
       "title": "初音ミク「4.5ちゃん 初音ミク 狼ver.」",
@@ -113,129 +233,9 @@
       "source": "千葉テレビ放送株式会社",
       "genre": "vocaloid",
       "published_at": "2026-12-22T12:51:27+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "新曲「4.5ちゃん 狼ver.」が公開され、千葉テレビ放送で放送される予定。"
-    },
-    {
-      "title": "260時間のネットワーク最適化が十数分に─AIエージェントを“手足”に、ドコモが挑む現場起点のサービス改善",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wSF9uWWhOTFFUenNXQTBpYTd1aW9sZUZpZ2FzUEtlZGFqSXNNQjd1X3EwTWduUE1SMVRJbExEY2tuVnN2MlNuMjhzSmNDdEFKcWFR?oc=5",
-      "source": "IT Leaders",
-      "genre": "ai",
-      "published_at": "2026-12-22T19:05:16+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "ドコモが AI エージェントでネットワーク最適化時間を大幅削減"
-    },
-    {
-      "title": "伝統と未来が交錯 日本画家が「生成AI」で鳴門の渦を表現【徳島】 (2026年12月22日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zTGQ3bXVDQl9QSjd0V0dxa0dBdTVkRTRnTFhYR1JtTnJxclo5bkpBOWhiR01qNXBEb0xtamZYQl9zaVZFeVFjQkxhWjR6Y2g2R0F6RlgzcjZZN0llSVE?oc=5",
-      "source": "ライブドアニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T19:40:22+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "日本画家が生成 AI で鳴門の渦を描く伝統と未来の融合事例"
-    },
-    {
-      "title": "会社員の39.7％がデジタルスキル不足を実感、生成AIの業務利用率は36％",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LVndJaksyMURYN3dPdC1YMmJiYjBrSVF1STFONHg4STNkeW1PTmxmdFNzajRJRzF0WW9DWjhOYUxhQlJ2ek1LcWVHYXFnSWYtdmlLZ0pJYXJQVFpCVEQ4?oc=5",
-      "source": "ライブドアニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T17:04:21+09:00",
-      "age_days": 0,
-      "score": 7.0,
-      "summary": "生成 AI の業務利用率は 36％でデジタルスキル不足も深刻。"
-    },
-    {
-      "title": "生成AI活用の全社目標「3つの100」を達成",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84SnA0dUpUWE1EUDNRYkp6azUzbXM5ZzZ4SkJfZW9sV3JMbWsxczQ5eVJGc3RtTUdUenAtNzVfcUw1VUdRTTZGSWxYeW83MnVNQzQ2bFpTdGFoVURNajZWaDUzVER3UlRHdElXSHpvZGRiQ2p2cEphWXlRTQ?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T18:15:32+09:00",
-      "age_days": 0,
-      "score": 7.0,
-      "summary": "ニコニコニュースで生成 AI 活用全社目標「3 つの 100」達成"
-    },
-    {
-      "title": "現場帳票システム「i-Reporter」、生成AIが現場の記録を分析し、改善を提案する「現場分析スキル」の提供を開始",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmaHRkNWE5OXBkQUpBVFRfYWJOREZ4SUdtQkxoTGJHMzZQNExZVU83UkJaRXlmbjJWZWF2aUJDNHFpVldWT2J5MnF3bHZYZG13SW8tdjBBcHMwUmRJUzlma3Q2Mkg4QVpJSmZ2NGo3a2E3QQ?oc=5",
-      "source": "Infoseek",
-      "genre": "ai",
-      "published_at": "2026-12-22T18:15:33+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "現場帳票システム「i-Reporter」が生成 AI で分析スキル提供"
-    },
-    {
-      "title": "エリクソンモビリティレポート 2026年11月版 生成AIの通信トラフィックに増加の兆し",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51OXAwclBLVUdja0VnMkNsb2NZVzhjSmhNbjhqdWt5eUZ3eS02dlpQSHR2M0xRRTdILTZpV2kzSXNIVW95Z2hmTnhGcnlrMGV3eFdhUGdqdjRlN3VoOXJOd1BGNUdHVTB2eEg2QmljUVN3aG41S3U3Wko1SQ?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T22:48:28+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "生成 AI が通信トラフィックを増加させる兆しを報告したエリクソンレポート。"
-    },
-    {
-      "title": "3Dモデル生成AI「Tripo Play」の日本総代理店に スタータープランの提供を開始",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01SFlySkZOSmQ0eks0YTJBZVlxR19iWXhvU2RjeUJmVzZyeWM0cmlJMzZPYzdCTG9QU3d2eXBraDNkNWRBZkc3Uk03aTk0alhaUU0wTQ?oc=5",
-      "source": "ASCII.jp",
-      "genre": "ai",
-      "published_at": "2026-12-22T18:00:29+09:00",
-      "age_days": 0,
-      "score": 5.0,
-      "summary": "3Dモデル生成AI「Tripo Play」の日本総代理店にスタータープラン提供開始。"
-    },
-    {
-      "title": "「LLMOチェキ」、Googleの生成AI検索での表示回数とクリック数を毎日自動で取得する機能を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EWXlhbXRhNG5lSzRQNDdlWkJVcmpRd09zUkZoRVVfZjM1NXgxWDNveVI0b0gzLVBGcEJTWFlWb3dCRUJUR0NTdkFCRnR5bURVQnFUZmlIUlFrbjlkTUJTWlJYMlpkazRJVzJuNWFzcTRPWHZrSGNHckVwMA?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "ai",
-      "published_at": "2026-12-22T20:45:24+09:00",
-      "age_days": 0,
-      "score": 5.0,
-      "summary": "Google AI 検索の表示・クリック数を自動取得するツール「LLMO チェキ」が提供開始。"
-    },
-    {
-      "title": "住宅設計支援ソフト「ホームズ君」がAI機能を拡充、間取りの評価・改善提案を行う「工務店AIアドバイザー」をリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vUjl6cWd2QXRmb0NtdklXR0MzRDZfWmNwLWlQTUV6bWVDVFhlR0RYWDFqOFUtOTZ4b3owaVVSMlYyX2NvZk43alh4Sl9FVlpIZzR2Z0VGbk96TGdQb2haUTVYem1fSWlHcXd3?oc=5",
-      "source": "PR TIMES",
-      "genre": "ai",
-      "published_at": "2026-12-22T18:03:50+09:00",
-      "age_days": 0,
-      "score": 4.0,
-      "summary": "住宅設計ソフト「ホームズ君」が工務店向けAIアドバイザ―をリリース。"
-    },
-    {
-      "title": "株式会社鷲見製材の経営企画部が、生成AIで日々の作業を見直し 報告書への入力や毎朝のタスク通知を自ら仕組み化",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83aHJBU3VMSTRQb0NvMVQyZGJUSDJVT3hTQWJyOGNWSmhpY0prUW9sNnZqZDd3MGktZ3ZCTUVWNkZJclRUczB0RFJWb2ZIVnh2OWJmQVRaY1lVTlJYWU5RREZUdlcxQlJ3MVkzUG9pa1FoQQ?oc=5",
-      "source": "Infoseek",
-      "genre": "ai",
-      "published_at": "2026-12-22T22:10:00+09:00",
-      "age_days": 0,
-      "score": 4.0,
-      "summary": "企業で生成 AI を活用して業務効率化と自動化の仕組み作りを進める事例。"
-    },
-    {
-      "title": "「『おかえり～』という気分」“ボカロの聖地”浜松で初音ミクのライブイベント『マジカルミライ』初開催！世界中からファン集結",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zdy1ERVJxalFKX0t6R2dEbS1QbmlXdlhzMmYzWnMxamI1dUc3cmFTdVpteXdPWEpIS2ZsaGFoMndCLXJzYVoyRXNlTjNMMnJlVnVaeHVDYU1ZUFRTUThr?oc=5",
-      "source": "TBS NEWS DIG",
-      "genre": "vocaloid",
-      "published_at": "2026-12-21T06:41:37+09:00",
       "age_days": 1,
-      "score": 9.5,
-      "summary": "浜松で初音ミクのライブイベント『マジカルミライ』が初めて開催され、世界中のファンが集結した。"
-    },
-    {
-      "title": "GOODSMILE RACING「レーシングミク 2027Ver.」ビジュアル＆ねんどろいど原型公開！ワダアルコ氏が描く猫口のマーチング衣装",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wZ2JYWUdDZF9LeFZ5c3c0OFpadlAwN1U1cDExdWYxUkNPeTZkQ1lQT3FTMjZldkdvbjQ4VVdpblgyNlJqUU5WRS1Fa1pZNzJW?oc=5",
-      "source": "玩具人 TOY PEOPLE",
-      "genre": "vocaloid",
-      "published_at": "2026-12-21T18:09:35+09:00",
-      "age_days": 1,
-      "score": 9.5,
-      "summary": "GOODSMILE RACINGが初音ミクレーシング衣装のビジュアルとねんどろいど原型を公開した。"
+      "score": 8.0,
+      "summary": "千葉テレビ放送が配信する「初音ミク 狼ver.」の動画情報"
     }
   ]
 }
