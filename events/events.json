@@ -1,50 +1,50 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T07:50:32.820994+09:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:51:01.495225+09:00",
   "model": null,
-  "elapsed_sec": 4.5,
+  "elapsed_sec": 4.1,
   "sources": [
     {
       "name": "Google News (初音ミク イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 9
+      "kept": 15
     },
     {
       "name": "Google News (初音ミク ライブ)",
       "ok": true,
       "fetched": 100,
-      "kept": 13
+      "kept": 11
     },
     {
       "name": "Google News (ボーカロイド イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 5
+      "kept": 3
     },
     {
       "name": "Google News (マジカルミライ)",
       "ok": true,
       "fetched": 100,
-      "kept": 9
+      "kept": 16
     },
     {
       "name": "Google News (初音ミク 展覧会)",
       "ok": true,
       "fetched": 100,
-      "kept": 6
+      "kept": 8
     },
     {
       "name": "Google News (初音ミク コラボ)",
       "ok": true,
       "fetched": 100,
-      "kept": 3
+      "kept": 7
     },
     {
       "name": "Google News (雪ミク イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 4
+      "kept": 5
     }
   ],
   "items": [
@@ -53,17 +53,80 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOdkNxajFkNGNkVXl6a1VEamtjaXlCMG5TRWNPVzRpZE1QMGpSbEhTN1JIRWFmRDRRN1FHNTB5d3B3UDdFR0NOR0QyaFd5SExnTTJFN0ZBN3Y3ZzJ6WEE?oc=5",
       "source": "SHIBUYA TSUTAYA",
       "published_at": "2026-12-18T17:00:00+09:00",
-      "age_days": 6,
+      "age_days": 8,
       "date_range": "2026-11-03",
       "location": null
     },
     {
-      "title": "初音ミク「マジカルミライ 2026」 Blu-ray＆DVDの発売を記念した5.1ch応援上映会を 2027年1月23日（土）・24日（日）に開催決定！ 早期予約キャンペーン〆切間近！",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMVjQ2djBRRk1zd3lDNlQ5SHNVYlNrS1Q5azc5RnRacDJzTHZOQndjUUVZTUVUTVRMNEV6d0xxcHAwUm1iT1hUbDVLNzhqYk5UUmFIWkZIVUd5eHJiWkgxV3Naa0hlQTc3OWNQT3BnMlhleEkybGFzSXZB?oc=5",
-      "source": "USENの音楽情報サイト",
-      "published_at": "2026-11-24T17:17:53+09:00",
-      "age_days": 30,
-      "date_range": "2027-01-23",
+      "title": "ネット最大のボカロイベント【The VOCALOID Collection～2027 Winter～】詳細発表～『プロセカ』とのコラボが実施決定、名曲24曲のStemデータを配布",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94QWNvYlFNajJkd2JZUzlUeG54eE9yMEtPelZ0TE9OODJSTWduTFdNMXItS0ZFbXkySFVWWkdEY2M4QTJFLVBtSEtBOHNvekVENjhLRmhral9wSGZMdjFENV9kdS1RZ00ySW1JNXVVSnE2dHpTNmc?oc=5",
+      "source": "Excite エキサイト",
+      "published_at": "2026-12-26T00:15:00+09:00",
+      "age_days": 0,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "初音ミク × 渋谷エクセルホテル東急 2月5日よりコラボ開催!",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNU05OTNEczlBZjdKU1FKOFR3Sks0dndNZWEtbFFBN056aVBVR0puYndhazRyZzY4NjBEaFJpRE81SThvZDRmR3oyamw5NVduSGFNQXlSdU1LV21NSzV5a1kxNm5uY3JkT0hYQlpFcTBNUTZSU0gzNHgybm92bVJoeHFpenUxYmFnZE1VcXRyYi12VUpwc3ZN?oc=5",
+      "source": "コラボカフェ",
+      "published_at": "2026-12-25T14:49:39+09:00",
+      "age_days": 1,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "雪ミクがAOAO SAPPOROの「特別ナビゲーター」に期間限定就任「SNOW MIKU×AOAO SAPPORO 2027」を開催",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Da2V2eXhoZjlnNEtSRHVhVUtDZmlob1ZNRHVCUTRWam12MFFsUkQ1S045RzVVWEc5d2p2UjVNdGlBZjB2andaMXhYcnFtd2JKU0w3YllwTHFHcXBEbTRuRV9RT0RyZklPMG51UkRJZHFuejJyX1FzWHdGMA?oc=5",
+      "source": "ニコニコニュース",
+      "published_at": "2026-12-24T17:51:14+09:00",
+      "age_days": 2,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "KAITO・初音ミクら『ゴーストサモン』×オバケングッズ一般発売!",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmNaZndjNkNySjAtdWppUFNwVkE0UmFvTldEX2dMRmE0UWx4emkxVnd5bXdvanJRQW1NeGpMcXlNQTA1V21UMUdSTkR0cFI2T19MdE1HSzlvM0lZdXdYLXBITFhwN3NyYTQ3YmhIRTZBX0tQcUFwMUdYU2JMeHpNUjRfVmZ5LXpkdXE2X2w1dGhvRUJ2OGZN?oc=5",
+      "source": "コラボカフェ",
+      "published_at": "2026-12-24T17:04:16+09:00",
+      "age_days": 2,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "『初音ミク「マジカルミライ」10th Anniversary』プログラミング・コンテスト、一般投票を経て決定した受賞作品を発表！",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZkxzUlp6eENKQmExZ3VyNTc4OTdsVzdFeU5rY2hNRFFtQldBenFwa0MzMkpUSTdTTUgzSXB6RlNISldXdTJtMTc1cGNHaDlqLTNkamJhRXhSdTVXSHRtUkFkcjlkSTVHbjVGTFFaOA?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-24T12:54:07+09:00",
+      "age_days": 2,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "初音ミク、8都市を巡る欧州ツアーで約6万人を動員！ロンドンでは公式ライブ史上最多集客数を記録！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ROWNiMUZxTlZGRG15M1JuVnd0UGZlNWJGRzc3Vk1mU1o3NkM0dEdRdXVidzc3RTJzNHZLcXlIYlA4MmdELTZXX1BLaV9jVF9XWjAxSWtsWnVTWjVRMzlEV1NSV2lHV1dtazk4?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-24T11:51:38+09:00",
+      "age_days": 2,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』クリスマスログインキャンペーン開催！",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53UDFES1ZoNlFfYmdiUHlQblFkWVFJVE11eWJIMk9yNV9LNzBXeGYwLUw0ZDRJLVJiRk95ek9iMFI0aUlpUHJoNXFzcWg4Wnp5R3pUMk1jWXgzZw?oc=5",
+      "source": "GameWith",
+      "published_at": "2026-12-24T11:50:25+09:00",
+      "age_days": 2,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "初音ミク「マジカルミライ 2026」BIGアクリルスタンド｜5名の描き下ろし全11種を予約受付",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51MGtlbm9YTVBlTWdRclhNRjQxUVdLU1RoZmNxYm1Ca3NzVVMwYVBwQ3NzaXFOQ3VTWlIwV1JhTE1ZWXo0bUE?oc=5",
+      "source": "Dtimes",
+      "published_at": "2026-12-24T10:48:24+09:00",
+      "age_days": 2,
+      "date_range": null,
       "location": null
     },
     {
@@ -71,34 +134,25 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HaVZNWmVweENoWTJNcC1qNkFrTjB1MXdLZTNKS0c0SUpTdXM5cEdzN0t0UDBxVndnMzN3bS1WXzZENUkydFNxNWFIc1FiNHo1cHB5U1JqNA?oc=5",
       "source": "ファミ通",
       "published_at": "2026-12-23T19:01:00+09:00",
-      "age_days": 1,
+      "age_days": 3,
       "date_range": null,
       "location": null
     },
     {
-      "title": "初音ミク「マジカルミライ 2026」のBIGアクリルスタンド予約開始",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9UM3lmTmlncFFHYmJXcjVmYWJvd2xaS0tfN01qVW1SaXA5NEp4Zlo0MWFVNEZrMHRlUUVORVJRNFoyWHNPQk9R?oc=5",
-      "source": "Dellows News",
-      "published_at": "2026-12-22T16:54:08+09:00",
-      "age_days": 2,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "鼓童×初音ミク「響演」に約5500人 和楽器だけの編成で20曲超、鼓童は2027年6月に浅草公演",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DQ2RvdDFpN3FSOTFDcWdZclU1dnRSYUdraEJ1YV82OVpiMTE5ZjFwNFdjTGJuNVFWYTNpWkN4M3NCSXNvdUJGbnFQaHZPeFBnRzMzdzE0VnVRSldsVG92dmdybllZd2ZDNmc?oc=5",
-      "source": "とれまがニュース",
-      "published_at": "2026-12-22T09:39:19+09:00",
-      "age_days": 2,
+      "title": "どなたでも気軽に楽器体験ができる 「初音ミク『マジカルミライ2020』」ヤマハ楽器体験ブース出展のご案内",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNem9NcmxVbGpkbWJ2b2RRZnZBLVNhMXptbnVlbXB0Y1lmblpVdzM3V1RvTnhkdk5Hb2t6Z0NQOWc5MldTUDhpdXVTTm11R2pvc2FxMk0wc3IwT212VEgzd3FJa21UWXdQaTJ6M1pkOXp6aVdvT1BUNWM2d09DU21vMVpyUmk1eGhOeWl2Z0J1bmwya19pQ1kxSjgtVURPQjNITHVKS3VvRG92WEE0SWVnSEVXRQ?oc=5",
+      "source": "アットプレス",
+      "published_at": "2026-12-23T15:32:33+09:00",
+      "age_days": 3,
       "date_range": null,
       "location": null
     },
     {
       "title": "鼓童×初音ミク！ “ボカロ音楽”を和楽器で!! SPライブ「響演」5千人超！ 写真特集!!!",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNFlKeWtFRi1RZEd1SGtSMHd2dTliNjBBYnlKNWd1TW54N1JRaGp4RlpjNXI0UUEtMkM0ZjNjZ0lCTEpiaHdCNWZsSEhqbWlNRndoUjd0bnNXZ2xBcmNv?oc=5",
-      "source": "千葉テレビ放送株式会社",
-      "published_at": "2026-12-21T21:38:43+09:00",
-      "age_days": 3,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9naWhqYzVVWG1nMG1uZ2JHQ3o1REQxMmdtdURfMkpkdnJyUHRwajlVaXNPQ1BJRGJtRGVjeHhGRjdKSV9uWnFhQVhwVDBiTm9DZUxQdGZ2TTYzZGVnN2xUSXRldlNjNEVETXcxOV9B?oc=5",
+      "source": "au Webポータル",
+      "published_at": "2026-12-21T21:21:27+09:00",
+      "age_days": 5,
       "date_range": null,
       "location": null
     },
@@ -107,16 +161,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zdy1ERVJxalFKX0t6R2dEbS1QbmlXdlhzMmYzWnMxamI1dUc3cmFTdVpteXdPWEpIS2ZsaGFoMndCLXJzYVoyRXNlTjNMMnJlVnVaeHVDYU1ZUFRTUThr?oc=5",
       "source": "TBS NEWS DIG",
       "published_at": "2026-12-21T06:41:37+09:00",
-      "age_days": 3,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "「雪ミク（初音ミク）」が北海道を応援するフェスティバル『SNOW MIKU 2023』詳細発表！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qRXAzVFR0Mm10bjZLbjVZcVRTNzlIbkVkQzFfaC1RNnRWVE5sdWhJeG5fTUNjcGNXX3paaDhWSU5rcjFKSTFxeWhSX0pCeGdqM2FQd0JhNnZNUC1VOTVWT0xvam0yakpLekdB?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-12-20T20:35:24+09:00",
-      "age_days": 4,
+      "age_days": 5,
       "date_range": null,
       "location": null
     },
@@ -125,7 +170,16 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRUJuVEpaNG53MVZvdkdsWENCLWtjMl9wNEYwSFlKOWZQTzBqajhHN0tqMXJNekFYV25FeEV5NlktZzBzYkMwSFN3YVJtRDM1VkE?oc=5",
       "source": "山陽新聞",
       "published_at": "2026-12-20T17:47:50+09:00",
-      "age_days": 4,
+      "age_days": 6,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "雪ミクが北海道を応援するフェスティバルの情報解禁 2027年にはライブも実施へ",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92aGRDLUZQM0E2TUFleFhCSW5LalJ2SGd0SnZUVUY5RlY0RmY0aUZNY0Q1a0dnVFZtUjY1a0pYcHhYZEJZSmc?oc=5",
+      "source": "Dellows News",
+      "published_at": "2026-12-20T01:19:03+09:00",
+      "age_days": 6,
       "date_range": null,
       "location": null
     },
@@ -134,16 +188,16 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXZCS2hzcFZyTHY0ZkdwaUg5VGptQmV0aTFCWi1PaGhseUxLQnpROGFLOEsxdlVjN0tPYTdveDV0Sk15UnhCMEp1VU1nNlpYVlpXQklGaVZVUG4yTWh2djNxeWhqYzFhV3ZtS1kzdWlQdEo3WWptUnRmeXRvTDctNW5WVWJ5ZXU5RUhVMEdITzA1Zw?oc=5",
       "source": "コラボカフェ",
       "published_at": "2026-12-17T22:04:30+09:00",
-      "age_days": 7,
+      "age_days": 9,
       "date_range": null,
       "location": null
     },
     {
       "title": "開催中！まだ間に合う【奏の森リゾート×初音ミク】コラボ第3弾",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qclk3Y2dkaUJ2OUJ4RnB1NUJ1X1VFRUMyVVlvVnZBbUZlUWVDZGFpcDFTRmg1UWYzZVZZUTE2cWtjX2M1dnczVlkwLUtuMkw5UUJhQm5HaWJra2s?oc=5",
-      "source": "朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTl91aHBVQXhwV3RFY3NNd3lRdzlCOHBXbnI5RlRza25CWlNKb1lJWExGc1VVRklwZk1JQWZUSTRlNXBqY3VJc3c5b1p0MDRjM2trQU02MTFHdkhlZTJtT2RxQzgyYzdmQk9j?oc=5",
+      "source": "PR TIMES",
       "published_at": "2026-12-10T17:00:00+09:00",
-      "age_days": 14,
+      "age_days": 16,
       "date_range": null,
       "location": null
     },
@@ -152,61 +206,16 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iWkxuWW0yYmtucUZBcjRFNm45OW9YeW52NW9jemtxbGt2cGZpcVE2MFFUWWZ2NW1CT0lTcVZTWnQza2JmRmM1Y2lha3pRQQ?oc=5",
       "source": "メタカル最前線",
       "published_at": "2026-12-09T17:00:00+09:00",
-      "age_days": 15,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "初音ミクの人気楽曲『千本桜』のアート展、ところざわサクラタウンにて3月26日より開催",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51dlJOR0VFOFVPOFVLUTRhcWJ6RGhFYVRpYWNiMXF1aEpLcW04MkZQd1QtSWxSWWctUzNuZVpXYzFLV2VqU1dDSHV3T2RFNFRlZ085TFZR0gFbQVVfeXFMTmhmQ3dLSHVRMjl1MURJU2FIbEhETXpQWm13TWtTdzlkZTFpeHhid0Q2d2kxSnBsME1ROXdYUzAxTTRtWmpVS2VNWHZ0MlVpYVE4aGdlLUpzMnJQYw?oc=5",
-      "source": "ウォーカープラス",
-      "published_at": "2026-12-08T17:00:00+09:00",
-      "age_days": 16,
+      "age_days": 17,
       "date_range": null,
       "location": null
     },
     {
       "title": "「ソニックレーシング クロスワールド」，コラボイベント「復刻 初音ミクフェスタ」を開催",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnVYS25JNXFRUWlvOHFzRENYZUdGVVJac2QyMzFtblBiXzZYOGlqdDZSSk1haUtTM25TYzNnbXNpUU5fc0xfUlpzZEpfNUFtYkwxb2UxZVUzUzZRQk9fS3I2Um9vZDFDLW5vXzV6b1I3VWFEdXFkUG1mR3p5cWs3eURB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWZGQlZKemtFOFlxcE1LT2M0ZS1BZWhNQWZUVExXMHUxZW5YbEp6MS1PaFNtOW5pQUUzX3NvMjY2S0NGU2NuY2s4R2tHdE1pTHZBLXFwRmpDTlo2TFFBWkdIaVNJUml0UFpmSVN0Sms0Q2ZwVEpHUl8xY2VzQ2o4R3Rn?oc=5",
       "source": "4Gamer.net",
       "published_at": "2026-12-04T20:32:55+09:00",
-      "age_days": 20,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "【重要なお知らせ】『初音ミク「マジカルミライ 2027」楽曲コンテスト』募集方法変更に伴う再案内",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wOFNLLWVDY1lmeEMwVHNWS1doeExrMk81ODdRSVZmZ3AxM2kwdkVhdTgzUkFwNzM1STg1elROMUp6RzlYNjZ5Q2pFT01YZy1LeWM2LVBEeldKYTVfdEU2OUF6M01wbDA?oc=5",
-      "source": "山陽新聞",
-      "published_at": "2026-12-02T03:09:36+09:00",
       "age_days": 22,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』ゲーム内イベント「Spark the Pulse」、「Back to Backガチャ」開催！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OQVIwWDJsTFZKZkh2Q3haUngzeXZ5Y1R0ekZaLTkwNFMxNFF2dlNDaEE2cnVuZWkxdUVORElqZTl0TEJVQ1l3Zk9tMHRqaXZaR3dWLUtsMy1xSW85Rm1ES2w1dkNTRTZvRlE4?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-11-30T17:00:00+09:00",
-      "age_days": 24,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "ドワンゴ主催ボカロイベント、権利侵害リスクのある応募作品は褒賞対象外に 前回ニンテンドー3DSをモチーフにしたMVがランキング除外で波紋（KAI-YOU）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QX0xVcWtUdkFRV1owcmlEbVNWOTJNTmRyT1BTTGNraEZfRGxlLWVUcE9xZi1LWmtUWXhoWktDd0JFcGdjSkNmbjlsU1NmdEhDTFNSUHA2QjlBazYxN1FmRkYwZlh2V2xfWHVvZk5qaTZlUmQ1NkdGcjNHWDNoNEU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published_at": "2026-11-25T17:00:00+09:00",
-      "age_days": 29,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "初音ミク×現代アート「ART OF MIKU」の POP-UP SHOP を「なんば、博多、渋谷」にて開催！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMU2VVZ2d4ZG5TdVFaSVR3RUtIR0FDYVdlQlRZeDIzQUNoR2xJQ0swbm9EcUdVMEh4NWo2NzlqOWl4dFdtTE9sQ3B5WEZyUXJ3NTdEWHZraDBoNS1LUGJiLWhtaEpMMXBDbi04?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-11-24T17:00:00+09:00",
-      "age_days": 30,
       "date_range": null,
       "location": null
     }
