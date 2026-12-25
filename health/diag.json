@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T22:47:17.585731+09:00",
+  "updated_at": "2026-12-26T00:17:42.643372+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 48.8,
+  "temp_c": 47.2,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,21 +10,21 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 164135,
+  "uptime_sec": 255960,
   "load": [
     0.0,
     0.0,
     0.0
   ],
   "mem": {
-    "used_mb": 323,
+    "used_mb": 330,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 223.7
   },
-  "freq_mhz": 1500,
+  "freq_mhz": 1600,
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
@@ -36,27 +36,27 @@
   "jobs": [
     {
       "name": "news",
-      "last_result": "ok",
-      "last_run": "2026-12-24T18:44:44.012713+09:00",
-      "next_run": "2026-12-25T07:31:38+09:00"
+      "last_result": "failed",
+      "last_run": "2026-12-25T18:30:20.602210+09:00",
+      "next_run": "2026-12-26T07:30:22+09:00"
     },
     {
       "name": "events",
-      "last_result": "ok",
-      "last_run": "2026-12-24T07:50:37.306289+09:00",
-      "next_run": "2026-12-25T07:50:06+09:00"
+      "last_result": "failed",
+      "last_run": "2026-12-25T07:51:32.876370+09:00",
+      "next_run": "2026-12-26T07:50:37+09:00"
     },
     {
       "name": "health",
-      "last_result": "ok",
-      "last_run": "2026-12-24T22:45:20+09:00",
-      "next_run": "2026-12-24T23:00:06+09:00"
+      "last_result": "exit-code",
+      "last_run": "2026-12-26T00:15:32+09:00",
+      "next_run": "2026-12-26T00:30:14+09:00"
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2026-12-27T04:33:48+09:00"
+      "next_run": "2026-12-27T04:30:35+09:00"
     }
   ],
   "alerts": [],
