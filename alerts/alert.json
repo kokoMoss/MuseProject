@@ -1,6 +1,6 @@
 {
   "status": "abnormal",
-  "at": "2026-12-26T00:15:32.595466+09:00",
+  "at": "2026-12-26T00:30:19.233125+09:00",
   "problems": [
     {
       "type": "news-pipeline-failed",
