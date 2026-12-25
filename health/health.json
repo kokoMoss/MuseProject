@@ -1,13 +1,8 @@
 {
   "status": "abnormal",
   "hostname": "suyapi-pi",
-  "updated_at": "2026-12-26T00:30:19.233125+09:00",
+  "updated_at": "2026-12-26T07:45:53.178820+09:00",
   "problems": [
-    {
-      "type": "news-pipeline-failed",
-      "detail": "no candidates",
-      "at": "2026-12-25T18:30:20.602210+09:00"
-    },
     {
       "type": "events-pipeline-failed",
       "detail": "no items collected",
@@ -15,7 +10,7 @@
     }
   ],
   "recent_events": [],
-  "temp_c": 48.3,
+  "temp_c": 59.3,
   "throttled": "0x0",
   "disk_used_pct": 5
 }
