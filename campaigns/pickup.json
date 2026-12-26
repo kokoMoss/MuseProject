@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:46:17.616695+09:00",
+  "generated_at": "2026-12-26T10:45:04.501420+09:00",
   "count": 60,
   "excluded_applied": 0,
   "applied_total": 0,
@@ -7,27 +7,27 @@
     {
       "query": "キャンペーン ポイント還元",
       "status": "ok",
-      "found": 33
+      "found": 27
     },
     {
       "query": "ポイント プレゼント キャンペーン",
       "status": "ok",
-      "found": 11
+      "found": 17
     },
     {
       "query": "クーポン 配布 キャンペーン",
       "status": "ok",
-      "found": 7
+      "found": 6
     },
     {
       "query": "全員 クーポン キャンペーン",
       "status": "ok",
-      "found": 2
+      "found": 3
     },
     {
       "query": "還元キャンペーン 開始",
       "status": "ok",
-      "found": 4
+      "found": 5
     },
     {
       "query": "ポイント還元率 キャンペーン",
@@ -37,22 +37,40 @@
   ],
   "items": [
     {
-      "title": "ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBReHh5ZDBOOHg0MkxGME5SWF9fNVBrcDIwUnVpOFZGNnB3Z1hoNjdnRDMxbUhDcWJsZGtoWW9wRkticTJYSDNBU0M4ZEdScVNBdlJnMg?oc=5",
-      "source": "ASCII.jp",
+      "title": "セブン‐イレブン、金曜日のVポイントPay利用で最大20％還元 12月25日から2027年1月29日まで",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fQ1NEQXIwUmFrWHBnaUd4M19DaldVbUUtbjE0ZURacmxSanZlNG9CX3MyWU9USTdsdWJrcVpITFVpYjNwSDA5MU51SHJSTXQ1NnJVNE15MERMRXct?oc=5",
+      "source": "Excite エキサイト",
       "category": "point",
-      "published_at": "2026-12-23T12:00:00+09:00",
-      "deadline": "2026-12-25",
-      "score": 25.05
+      "published_at": "2026-12-24T18:51:00+09:00",
+      "deadline": "2027-01-29",
+      "score": 21.34
     },
     {
-      "title": "秋田市で最大30％還元！d払い「秋田の食を応援」キャンペーンで上限6,000ポイント還元！",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IMUtFb1h6b3cxVVl4bDIxbG81YVRGSGh2UjJoQzNheFFQRTRVLVRTRVVIWVg5dVVzWHZ6X0VuR3hhSkp3U3dtaThjVnc?oc=5",
-      "source": "DXマガジン",
+      "title": "ソニーαcafe「αcafe お年玉プレゼントキャンペーン2027」を2027年1月31日(日)まで開催。投稿するだけで全員にフォトブッククーポン、抽選でJTBトラベルギフト10,000円分。Xperia(1,5シリーズなど)からの投稿も対象。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NSDFvUVVJX2pGSFI1YTAza3ZfUXlpaGpWRlRwVXozZmNjNHQ4YzdPaWIxMXVBRWE1Wkx1cERGZ0R2VUJzeUxwMm9BdzBYeWJDelZxdG93OA?oc=5",
+      "source": "ソニーが基本的に好き。",
+      "category": "coupon",
+      "published_at": "2026-12-18T15:39:08+09:00",
+      "deadline": "2027-01-31",
+      "score": 21.2
+    },
+    {
+      "title": "メメントモリでのau PAY決済でPontaポイント最大15％還元",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NaWN6ZmdHb1oycUF1eW1wdHc3LW1Fb0dSVkNJQlVjWUlLWTBkTS1aS0taQkVZVkJpeUZ2MGRkZGVJWnhLR1ZJWXdwNk1FYUlya3NEVTVIUlVsRFdPV2c?oc=5",
+      "source": "au PAY magazine",
       "category": "point",
-      "published_at": "2026-12-21T17:18:43+09:00",
+      "published_at": "2026-12-25T11:02:26+09:00",
       "deadline": null,
-      "score": 23.27
+      "score": 21.01
+    },
+    {
+      "title": "パスキー登録完了でもれなく全員にFXポイントプレゼント",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LUnRwX3dQRHhPUnN5a2ZVdEZEQXR4YWZvQ1hqcGpMNDJ5SGRzY1FpQk01VThPUDZUZlRfV2xpMzM5S0ZUZWJUWlphcGRVNWFHbUxFY19Pamk?oc=5",
+      "source": "外為どっとコム",
+      "category": "point",
+      "published_at": "2026-12-25T14:06:28+09:00",
+      "deadline": null,
+      "score": 20.14
     },
     {
       "title": "三井住友カード、【Visa Infinite・プラチナプリファード・ゴールド会員限定！】Vトリップでのホテル予約でVポイント最大20％還元！冬のポイント還元キャンペーンを開催",
@@ -61,16 +79,7 @@
       "category": "point",
       "published_at": "2026-12-22T12:00:02+09:00",
       "deadline": null,
-      "score": 22.05
-    },
-    {
-      "title": "コンビニ4社、合計5,000円以上のApple Gift Card購入かApple Accountへのチャージで10％還元するキャンペーンを開始（1月5日まで）",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1WXVlWmVyWl9rQ1AyUlFOZENiZkNNUGdwUHg3Q1hXbktYRnFzc3JvUTM4dDJ1NnpzQXNJTmwydDJ3X1k0ZlZndlh1NlpqMXpYd3o0?oc=5",
-      "source": "気になる、記になる…",
-      "category": "point",
-      "published_at": "2026-12-23T01:44:33+09:00",
-      "deadline": "2027-01-05",
-      "score": 21.62
+      "score": 20.05
     },
     {
       "title": "3カ月間何度でも使える15%OFFクーポンを12月22日～25日に配布、テイクアウト利用者全員に【グラッチェガーデンズ】",
@@ -79,7 +88,7 @@
       "category": "coupon",
       "published_at": "2026-12-21T18:47:04+09:00",
       "deadline": null,
-      "score": 21.33
+      "score": 19.33
     },
     {
       "title": "建退共／退職金ポイント還元キャンペーン展開／ＣＣＵＳ連携工事は最大１０％還元",
@@ -88,16 +97,34 @@
       "category": "point",
       "published_at": "2026-12-23T16:04:01+09:00",
       "deadline": null,
-      "score": 21.22
+      "score": 19.22
     },
     {
-      "title": "松屋の3サービスでau PAY決済、3回目はPontaポイント最大20％還元",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mUHNuS3FoS1NLTHZWTGk1Q1BGcjM0cmtlOXl4dUdSczdjS3d2MWNmNnphSDZCYndMS1V4cVo4ZHgxUTVGQ1BJSGxrTzVfNVhwdmVFTk80NUxfR2lERkE?oc=5",
-      "source": "au PAY magazine",
+      "title": "セブン、ファミマ、ローソンでニンテンドープリペイドカード9,000円を購入すると1,000円分還元！ お得なキャンペーンが12月28日より開始",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9leU9mQ2hvZy1NSkVpMFh5SVh4NjRuQlE2TTRZcDhMeEYwZjdIOHpIUEJvc3FEZWhGdW5Qd2dRb1NmNmdXWDRGZzdOYjVLNS1WX1lzUDJ3Yk9TQV8tc2xZSkVHT2dZQQ?oc=5",
+      "source": "GAME Watch",
       "category": "point",
-      "published_at": "2026-12-21T13:03:49+09:00",
+      "published_at": "2026-12-25T10:52:21+09:00",
       "deadline": null,
-      "score": 20.1
+      "score": 19.01
+    },
+    {
+      "title": "引越し時の電力会社の乗り換えキャンペーンを比較｜特典・ポイント還元・適用条件の見方",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QSE1NRHg1dnRiNlBidE5uS2xyLXk5SlEwQ2YzMmlEZENHRnk2TEhkWU5wTjVrZWQ0YnRoS2lOYS1zWjBPM1pXQUhuazNYblYyb19ablBDOTFOZEpqV3ln?oc=5",
+      "source": "東京ガス",
+      "category": "point",
+      "published_at": "2026-12-24T23:38:58+09:00",
+      "deadline": null,
+      "score": 18.54
+    },
+    {
+      "title": "LINEMO、年末年始は最大2万円相当のPayPayポイント還元＆契約事務手数料0円！1月11日まで",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5aG9wOC1jalVXM21rbjBZeVkyY0I4Q2kydERmQ0JOLXVIU0JkMENTVVdKdXAzQVlwYkNzNGRPQTN6aDRzLUIxOXYxZkl1a0JidC1GUlI5YkpmeTY4TW8xRlA5X28?oc=5",
+      "source": "OREFOLDER",
+      "category": "point",
+      "published_at": "2026-12-25T15:56:55+09:00",
+      "deadline": "2027-01-11",
+      "score": 18.22
     },
     {
       "title": "くら寿司で最大10％割引のau PAYクーポン、決済額ランキングでは最大10万Pontaポイント",
@@ -106,16 +133,7 @@
       "category": "coupon",
       "published_at": "2026-12-22T17:48:37+09:00",
       "deadline": null,
-      "score": 19.29
-    },
-    {
-      "title": "ソフトバンク、｢年末年始Apple Gift Cardキャンペーン｣を開催中——最大10％相当分をポイント還元",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSGJRT0d6Q0J5cUUyemtBTFJMcTY3XzhNQnoydGJqaEdfR2I2eGFNTUxwcWNreE9QdXMzZUtCMkk5eXhDTmZIZEVvYklDRU9QaVM0?oc=5",
-      "source": "気になる、記になる…",
-      "category": "point",
-      "published_at": "2026-12-23T16:09:23+09:00",
-      "deadline": null,
-      "score": 19.22
+      "score": 17.29
     },
     {
       "title": "「pixivコミック年末年始キャンペーン2026-2027」開催！部門別の年間ランキングの発表や、合計45作品3,500話以上の全話無料開放、最大90％OFFの初回クーポン配布など豪華企画を実施！",
@@ -124,7 +142,43 @@
       "category": "coupon",
       "published_at": "2026-12-17T14:01:04+09:00",
       "deadline": null,
-      "score": 19.14
+      "score": 17.14
+    },
+    {
+      "title": "d払い、1月から全国3地域で還元キャンペーン 最大100％抽選やスタンプ企画",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5va1BqQmZZU3RtSUFjUDVRdG85TzBvMUNJSkdtZFJnbDZnYlJCTU5sN2duUzdJalN5RVV4am1OZWIwUzkxWG83S2kzNmxMd1VBaUNtei1IY2NGbTZxQUpKczFYWGdPWWEwdDJ6OFN0NnNxbzDSAXhBVV95cUxQb1ZjOEtqWnExdVRDVlk3aTdOZUQ2aThFb0YwWHl2UU1YLTZWUXB2R3VoSzE3cUVOTGRtVHg5OTVBLV9pcXhrQk91NEJWUFRmQlRKemlaSXVLUmh6TGNDT3VvZnI3c2NxLUR3NDRIRU9nWnJWNi1YSko?oc=5",
+      "source": "ｄメニューニュース",
+      "category": "point",
+      "published_at": "2026-12-25T00:43:37+09:00",
+      "deadline": null,
+      "score": 16.58
+    },
+    {
+      "title": "【最新速報】全国の旅行支援クーポン発売日・配布状況一覧（予約再開・九州応援割も対応）",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HOTRyU1JnS0J1MmczWHJUUWtuNVNtZXMtMWxXa1RtMXdFQkhHQk56bDF2LTF4ejNEZmhtS0d2OHkxOE9yX2xTZGFmTjhUYWo1MmdXLTRkM2pDM0VO?oc=5",
+      "source": "トラベラーズナビ",
+      "category": "coupon",
+      "published_at": "2026-12-26T00:11:31+09:00",
+      "deadline": null,
+      "score": 16.56
+    },
+    {
+      "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5",
+      "source": "トラベラーズナビ",
+      "category": "coupon",
+      "published_at": "2026-12-26T00:10:16+09:00",
+      "deadline": null,
+      "score": 16.56
+    },
+    {
+      "title": "『Mastercard限定 海外利用ポイント2.2倍キャンペーン』を実施します！",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wUk5JeDZDSldOSWdOdTlfTFpMck1vUENheW8walg4Q24xQ28xVkdZRnY1MjA3bW8zYUJwS1JXX1NTREUzZ1ZscmF5UDlxSEhzRHJuOHZKM2pmRE1yaklXSTE0akdLeTVra0pBRzBPNzRLblF0bXc?oc=5",
+      "source": "ニコニコニュース",
+      "category": "point",
+      "published_at": "2026-12-26T00:00:34+09:00",
+      "deadline": null,
+      "score": 16.55
     },
     {
       "title": "[セブン‐イレブン] えらべるポイントが当たる POSAカード/スマホプリペイド/Appleアカウントチャージキャンペーン｜2027年1月5日(火)まで",
@@ -133,7 +187,7 @@
       "category": "point",
       "published_at": "2026-12-23T00:00:00+09:00",
       "deadline": "2027-01-05",
-      "score": 18.55
+      "score": 16.55
     },
     {
       "title": "「ビックカメラ・ドットコム」も対象！ ビックカメラでd払い＋5％還元キャンペーン",
@@ -142,7 +196,16 @@
       "category": "point",
       "published_at": "2026-12-23T17:30:00+09:00",
       "deadline": null,
-      "score": 18.28
+      "score": 16.28
+    },
+    {
+      "title": "楽天モバイル、紹介1名につき1,000ポイント、最大6,000ポイント進呈！楽天カード紹介キャンペーン達成者限定",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90bnotUllGTHNJdnlQSVczZ2tpMDlqYi1Lc2R1ajY2dnVMdTFtUVhCdmdBd3lDQXdKb083QkFUR2pRNWlGNlVyOF9oV1YwNy1UTlJ4WmR4RFZ6NEdWRVhfOC1wbTlnU0l6YWdZWHFkMklfdjQ?oc=5",
+      "source": "OREFOLDER",
+      "category": "point",
+      "published_at": "2026-12-25T16:11:57+09:00",
+      "deadline": null,
+      "score": 16.23
     },
     {
       "title": "Apple Gift Card、コンビニで10％還元開始 私なら25日まで待ってファミマで買う理由（しょうこちゃん） - エキスパート",
@@ -151,7 +214,7 @@
       "category": "point",
       "published_at": "2026-12-23T13:13:09+09:00",
       "deadline": null,
-      "score": 18.1
+      "score": 16.1
     },
     {
       "title": "「Apple Gift Card」の購入で10％ポイント還元、ソフトバンク・ワイモバイル・LINEMOで",
@@ -160,7 +223,16 @@
       "category": "point",
       "published_at": "2026-12-23T11:48:56+09:00",
       "deadline": null,
-      "score": 18.04
+      "score": 16.04
+    },
+    {
+      "title": "【楽天大感謝祭連動】瀬戸内海産100％の無添加バスソルト「EPSOPIA」楽天市場店にて「2個セットに＋1個プレゼント」＆10％OFFクーポン配布キャンペーンを実施！ | 株式会社ＨａｐｐｙＡｄｗｏｒｄｓ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mTmFITURkSXRZbUhRZC1ndy1YWmZTUDJPWHg1YmZJNVJPMDVWYTg2ZUZMMXN2d3V1U3Nid1JLU3ZaUDlmU0RVQkdzdWxtY1U?oc=5",
+      "source": "アットプレス",
+      "category": "coupon",
+      "published_at": "2026-12-21T10:05:00+09:00",
+      "deadline": null,
+      "score": 15.97
     },
     {
       "title": "「au PAY」12月のキャンペーンまとめ、スギ薬局で最大50％割引や最大10万ポイントの抽選など",
@@ -169,16 +241,34 @@
       "category": "point",
       "published_at": "2026-12-19T06:00:00+09:00",
       "deadline": null,
-      "score": 17.8
+      "score": 15.8
+    },
+    {
+      "title": "三井住友銀行・Oliveコンサルティング、「Olive資産運用サービスお申込み等で3,000円相当のVポイントプレゼン",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Mm9JYTcybXpKYm9kME1TVE0xZzRxSGI2b0dlOUNYMmd0Z3hmRDZxb2FaMlozWTdHOVh2RF9kSDVydHNmY0cyVU9kYV9mNVZsTENqMG1ldlZFYTQ4dEFuOV85WEJObjdTdmNuMW9OOFVGRTRDZlE?oc=5",
+      "source": "ニコニコニュース",
+      "category": "point",
+      "published_at": "2026-12-26T01:00:23+09:00",
+      "deadline": null,
+      "score": 15.59
+    },
+    {
+      "title": "「Vポイントを使って最大20%戻ってくる！金曜日はセブン‐イレブンでおトク！キャンペーン」を実施",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kT0UxcGhLMXRJOGhSU1JOOEhER2tDaFVDd3d6QWtwTXRpcV9OdHJVZVZ6SUIydkdReDZNckRleWRENW8yX2pSb2RZeGpyVXlDQUV4SUFVYm5oNS1DUjZJVFV6SXRGX3Z1ZUFJM01TT1BJelZESVhTVG5aNA?oc=5",
+      "source": "ニコニコニュース",
+      "category": "point",
+      "published_at": "2026-12-24T21:00:45+09:00",
+      "deadline": null,
+      "score": 15.43
     },
     {
       "title": "『coly ID』『ディズニー スパークリンク・スターズ』Spalik pointプレゼントキャンペーン｜抽選500名に1,000円分のポイント",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rWklsV0ZkUThrR25xV0VoMDdQdHBiQzNSTzZnT2hqeXE3b0hZZnFrdWxLWS1Ma1VaZUw5LVBwN1pCUEs2UUE?oc=5",
-      "source": "Dtimes",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UOVhQa0JXWmE3WEJTVmNtNVdLYjNDd1A2anR3dENQWl9KS29HZEVvUlRnbm93WEtwcTFCTUxYYmRkQlAwbWRpVGV3RTdJOVk?oc=5",
+      "source": "TRILL",
       "category": "point",
-      "published_at": "2026-12-21T17:06:47+09:00",
+      "published_at": "2026-12-21T17:19:15+09:00",
       "deadline": null,
-      "score": 17.26
+      "score": 15.27
     },
     {
       "title": "京王「小児運賃100％ポイント還元キャンペーン」を実施",
@@ -187,52 +277,52 @@
       "category": "point",
       "published_at": "2026-12-21T16:25:00+09:00",
       "deadline": null,
-      "score": 17.24
+      "score": 15.24
     },
     {
-      "title": "【最新速報】九州ふっこう応援割まとめ！予約開始日・クーポン配布状況・対象ホテル",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EN1p0MlF3SmFsQjQ3QWJYVkt5b0E5dEl3azRCdl9DSVh3akF0cmhuMF9oMWEwUldYaGlFdWo5Rl9WUFJXUi03dWxQZTIwYl9kd3gtNmMtV0ZBVUlW?oc=5",
-      "source": "トラベラーズナビ",
-      "category": "coupon",
-      "published_at": "2026-12-24T00:00:44+09:00",
-      "deadline": null,
-      "score": 16.55
-    },
-    {
-      "title": "【楽天大感謝祭連動】瀬戸内海産100％の無添加バスソルト「EPSOPIA」楽天市場店にて「2個セットに＋1個プレゼント」＆10％OFFクーポン配布キャンペーンを実施！ | 株式会社ＨａｐｐｙＡｄｗｏｒｄｓ",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mTmFITURkSXRZbUhRZC1ndy1YWmZTUDJPWHg1YmZJNVJPMDVWYTg2ZUZMMXN2d3V1U3Nid1JLU3ZaUDlmU0RVQkdzdWxtY1U?oc=5",
-      "source": "アットプレス",
-      "category": "coupon",
-      "published_at": "2026-12-19T20:00:00+09:00",
-      "deadline": null,
-      "score": 16.38
-    },
-    {
-      "title": "岡山・倉敷・福山エリアで最大7,000pt還元！JR西日本がICOCAキャンペーン第2弾、新設ビンゴ特典も",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rWVFFaG9Eanh0ZWxrcXJGLUQ0MmxOVHI0N01lMjlZWGx2d3o4eF9NSG9Uc3ZCQjlyRkpUZnVya0dMM3paLWtSVFZtZGVJdw?oc=5",
-      "source": "DXマガジン",
+      "title": "モバイルSushiCa新規発行orアプリへの登録のチャンス！皆さまへの「サンキュー」の気持ちを込めてSushiCa390ポイントプレゼントキャンペーン開催！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sQXZocnFkQWpxSFJVc21sMlA1cUZLc1hVOXpSLVZsOUgyYzBHeERWQjQ4RkFPQ19xWEF4NWZOYWhwckMxejZnaUZyTkFsM0IyNDRwTk1lUm5SYklZM0Y0Vk8zUUhEVy1hOExj?oc=5",
+      "source": "PR TIMES",
       "category": "point",
-      "published_at": "2026-12-22T18:50:33+09:00",
+      "published_at": "2026-12-23T13:14:10+09:00",
       "deadline": null,
-      "score": 16.34
+      "score": 15.1
     },
     {
-      "title": "【最新速報】全国の旅行支援クーポン発売日・配布状況一覧（予約再開・九州応援割も対応）",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HOTRyU1JnS0J1MmczWHJUUWtuNVNtZXMtMWxXa1RtMXdFQkhHQk56bDF2LTF4ejNEZmhtS0d2OHkxOE9yX2xTZGFmTjhUYWo1MmdXLTRkM2pDM0VO?oc=5",
-      "source": "トラベラーズナビ",
-      "category": "coupon",
-      "published_at": "2026-12-23T13:15:19+09:00",
-      "deadline": null,
-      "score": 16.1
-    },
-    {
-      "title": "サミットnews｜年始恒例の干支ぬいぐるみ｢ポイント交換キャンペーン｣実施",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwTE9uX1I2N2xCMEx4SDg5bDZGUjhwUmZxOG42ajJKMy1sNnhDR0dlbUI4MzlDNmwwS01QcE0xb2tjc3BTdVRRSnR3M1dQeVZMVUhuUG9SUlpzVTNIU0E?oc=5",
-      "source": "流通スーパーニュース",
+      "title": "1月開始の「d払い」エリアキャンペーン ～全国3地域の対象店舗で抽選/スタンプラリーによりdポイントを進呈～｜お知らせ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zY2h4TnhmbUlNQTd3a1AyMnMyaFBuWTBnNEFxRjcxOEpheDlyc3NWckpKNGhQV2owSEUxZ1VRbEZWQTdka2VjN25fc2ZUdzBmSks0VmZlU2E0VWZ6Qm5fakNzdzh4ZUs5enh4bnNn?oc=5",
+      "source": "https://www.docomo-fg.com/",
       "category": "point",
-      "published_at": "2026-12-23T10:55:20+09:00",
+      "published_at": "2026-12-24T11:07:49+09:00",
       "deadline": null,
-      "score": 16.01
+      "score": 15.02
+    },
+    {
+      "title": "松屋、『冬の大感謝祭』第2弾 松弁ネットのポイント2倍を終日・全期間で実施",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wY05wcEpLWklKOXlWel84NnpQLWthLXExd2RIaEx5azBhci1FbmlrcEl1NUpMdjhnYkZ2NWdrU2VaOVZwN2FvX2lrSVI?oc=5",
+      "source": "ギュメシー",
+      "category": "point",
+      "published_at": "2026-12-25T09:24:01+09:00",
+      "deadline": null,
+      "score": 14.94
+    },
+    {
+      "title": "「ほっともっと」お得な7日間！『HottoMotto WEEK』プレゼントキャンペーンや会員様限定キャンペーンを開催！",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBON2hiWTBVX0haYmkzelBucXpGZGdkVll1QkZIMUp0ZERWNS1GWmUwcmk2OFRqcDJ6TGFKblJGY3JLaEMzYlNMY2h0blFLQl9UN0UySXhkc3ZtWDhva1ViTVVsXzkyM3NZX1hMS2Rn?oc=5",
+      "source": "au Webポータル",
+      "category": "campaign",
+      "published_at": "2026-12-25T09:04:21+09:00",
+      "deadline": null,
+      "score": 14.93
+    },
+    {
+      "title": "ソニー「Xperia Lounge」新春キャンペーン開催！最大1万円分のgiftee Box抽選プレゼントや応募者への特典も",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxSlF4QWlGVEF4Z2VhWld5TU1UVE5BWjUtYjBqNjhhcjJMaTR6b0VtQkE2R241YWI1aGNRVS1MNVo0Mk9OUEhPSC00LWdHMTZVSVMxOFBnMWVWcFNvZ3YzakgtV2tDaVpYNXdEX09UUzJGVjFkRGFEVA?oc=5",
+      "source": "ソニーショップ テックスタッフ",
+      "category": "campaign",
+      "published_at": "2026-12-24T18:31:03+09:00",
+      "deadline": null,
+      "score": 14.32
     },
     {
       "title": "はじめてのdポイント運用でもれなく100ptもらえるキャンペーンを開催！｜お知らせ",
@@ -241,16 +331,16 @@
       "category": "point",
       "published_at": "2026-12-23T10:37:46+09:00",
       "deadline": null,
-      "score": 15.99
+      "score": 13.99
     },
     {
-      "title": "京王線・井の頭線の子ども運賃が実質無料に！12/24(木)から100％ポイント還元キャンペーン、GWまで対象期間を大幅拡大",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUUpPTlVSYk1lRU50UXRkTldMY0w1SHN0T05iTzh1Q0NPZzN4YlNueThoYU91bVR5eE5KWjFpQlJaZEtXZ0k1ZmhrQmlFc19MVmh5eFVOU3JYSFNJekY3b2VnN21iTjVqVThUbXZRZw?oc=5",
-      "source": "多摩ポン",
-      "category": "point",
-      "published_at": "2026-12-18T08:38:30+09:00",
+      "title": "【2026年12月】JP BANKカードのキャンペーン！新規入会特典やキャッシュバック条件を解説",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ibnZBWUdtSHdQYjVsNWdaNkRONzNVazlURHlNd0YzYzJpTUVEVEx2bEo5VkVlSzdhQk9QQVh2ZEJ5dXhMZGtkYw?oc=5",
+      "source": "マイベスト",
+      "category": "campaign",
+      "published_at": "2026-12-25T00:00:00+09:00",
       "deadline": null,
-      "score": 15.91
+      "score": 13.55
     },
     {
       "title": "【2026年12月】ライフカードのキャンペーン！入会特典やポイントの受け取り方法も紹介",
@@ -259,16 +349,16 @@
       "category": "point",
       "published_at": "2026-12-23T00:00:00+09:00",
       "deadline": null,
-      "score": 15.55
+      "score": 13.55
     },
     {
-      "title": "ふるさと納税新時代！ポイント還元禁止でも最大20％増量で初回限定2000円分がもらえる「ふるなびマネー」の爆益攻略法",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tVWhkNVpVSUYza1psaC00NTJBR21qcTlkaUZsUzl2QWg2eUpoZENQUkhaYzJCSDNDT0syRFQ4TkdBVmMzYkpzMWF4OE82SHdzYkY3RXhMNWhnN2tCYVU0YTZjUGMxWEVxMmMxZFlHVnhNVjdIS2lfWlQ4NDh4WFU?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "point",
-      "published_at": "2026-12-16T20:50:09+09:00",
+      "title": "【JR東日本ホテルズ】56施設で「teppay」キャンペーンを初開催",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqVnMtMHJGYllOa2gtV1E2eU9FNlA2Q3VkRldMV1E1U3NaS0FYZzktYVRrWTVwbWRwOWIzWnl4alNrQ1RjVGhKSEZ2Tm04S3RpT2MzS09HRDhpN1NZaTRvSUI5aEJXem1h?oc=5",
+      "source": "ニコニコニュース",
+      "category": "campaign",
+      "published_at": "2026-12-24T23:15:13+09:00",
       "deadline": null,
-      "score": 15.42
+      "score": 13.52
     },
     {
       "title": "【10%還元開始】三井住友カードとAmazonのダブルキャンペーンでVポイントを獲得する方法",
@@ -277,16 +367,25 @@
       "category": "point",
       "published_at": "2026-12-17T18:15:35+09:00",
       "deadline": null,
-      "score": 15.31
+      "score": 13.31
     },
     {
-      "title": "ビックカメラが「d払い」で＋5％還元キャンペーン開催　最大4000ポイント - ITmedia Mobile",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XdWc3ak43a1VTZ0p5MmR5RTNJREQ3eDVmTHE5VzgydmF2Z3Yxc3hxeDd1c1R3Yk9DbllsUTk4aDNWZU40NHVfcVNjd2FUOW9neFJrUzFjSEtTWW9weE9xcXZWSW1lb3lRSjNoeW1LSdIBaEFVX3lxTE01V0kzZW9FMTZkN1otSnJRdDNiejFBV0ZNNThHNzFJTlR1QnBjd19mNmY3ZFVMa2R0WUE2TThscHFBS2tSaW9DclFvZkpQT1Q2Z3FCeVJnMHNhQUNJcGo3Nnh6ZDR4U3Bi?oc=5",
-      "source": "ITmedia",
+      "title": "ビックカメラが「d払い」で＋5％還元キャンペーン開催 最大4000ポイント（ITmedia Mobile）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZlI1UmIzZEk2OTBBNjA1MWg4emljOFFzck1uT1lfdm13bWFGQktMRFdJVl9Fb0x3TE45dndZYjk1NU0tNXVZeGVVZlpaMEJQVnJXTERmMFdkRWJOUkZjN3VNdWlyYkY2eEplZHBpSnkxNFFfcHpadHZPU0ZJdWc?oc=5",
+      "source": "Yahoo!ニュース",
       "category": "point",
-      "published_at": "2026-12-18T17:22:00+09:00",
+      "published_at": "2026-12-18T17:56:06+09:00",
       "deadline": null,
-      "score": 15.27
+      "score": 13.3
+    },
+    {
+      "title": "取引数量・入金額に応じて最大300万円！大還元キャッシュバックキャンペーン｜2027年1月開始",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SG42Y21iRHJYQmN5eS1FZkEzeW5UVzlWRUowc2dzUjh6dDFPYjQxY28wb1dJTG9TQjhuZno4UWxrTE9Ib0tldGw1YWk4bXNFTk9N?oc=5",
+      "source": "外為どっとコム",
+      "category": "point",
+      "published_at": "2026-12-21T17:00:00+09:00",
+      "deadline": null,
+      "score": 13.26
     },
     {
       "title": "【最大3万ポイント還元】ノジマの歳末大感謝祭！",
@@ -295,7 +394,7 @@
       "category": "point",
       "published_at": "2026-12-20T16:08:41+09:00",
       "deadline": null,
-      "score": 15.22
+      "score": 13.22
     },
     {
       "title": "【U-NEXTカード】U-NEXTポイントプレゼント キャンペーン！｜ローソン公式サイト",
@@ -304,7 +403,7 @@
       "category": "point",
       "published_at": "2026-12-21T10:18:33+09:00",
       "deadline": null,
-      "score": 14.98
+      "score": 12.98
     },
     {
       "title": "三井住友カード、ENEOSご利用で総額550万円相当のVポイントをプレゼントするキャンペーンを開催",
@@ -313,7 +412,7 @@
       "category": "point",
       "published_at": "2026-12-21T10:00:02+09:00",
       "deadline": null,
-      "score": 14.97
+      "score": 12.97
     },
     {
       "title": "【東京オートサロン2027】CAMSHOP.JPが招待券プレゼントキャンペーンを開始。気になる商品をコメントすると当選確率2倍、応募者全員にクーポンも",
@@ -322,7 +421,7 @@
       "category": "coupon",
       "published_at": "2026-12-16T07:10:02+09:00",
       "deadline": null,
-      "score": 14.85
+      "score": 12.85
     },
     {
       "title": "【2026年12月】楽天トラベルのクーポン・キャンペーン情報まとめ！安い日・お得な日はいつ？",
@@ -331,7 +430,16 @@
       "category": "coupon",
       "published_at": "2026-12-21T00:00:00+09:00",
       "deadline": null,
-      "score": 14.55
+      "score": 12.55
+    },
+    {
+      "title": "たびらいレンタカーアプリ【お年玉キャンペーン2027】PayPayポイント 2,027円分を抽選でプレゼント！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QSW1oeWlDX0FEMUI1eTUwNUV3ZElZd1VqaVVWM0doTENxYWFyY0tFNTJYblhFS2tJWFJpNFVJaU40Tll5WkhpX2o4c2l6bWh6ejlENlJpdlNZR1lCRkltT2twX053RlVsODRj?oc=5",
+      "source": "PR TIMES",
+      "category": "point",
+      "published_at": "2026-12-16T17:00:00+09:00",
+      "deadline": null,
+      "score": 12.31
     },
     {
       "title": "街とネットの両方でau PAY決済、抽選で最大100,000Pontaポイントが当たる！",
@@ -340,7 +448,7 @@
       "category": "point",
       "published_at": "2026-12-22T18:03:41+09:00",
       "deadline": null,
-      "score": 14.3
+      "score": 12.3
     },
     {
       "title": "【期間限定】Kindle本まとめ買いでポイント還元100％以上も？電子書籍の超お得情報",
@@ -349,7 +457,7 @@
       "category": "point",
       "published_at": "2026-12-19T17:24:05+09:00",
       "deadline": null,
-      "score": 14.28
+      "score": 12.28
     },
     {
       "title": "「驚愕ギフトカード祭」キャンぺーン｜対象ギフトカード購入で最大80,000ポイントが当たるチャンス！｜ローソン公式サイト",
@@ -358,7 +466,7 @@
       "category": "point",
       "published_at": "2026-12-22T17:00:00+09:00",
       "deadline": null,
-      "score": 14.26
+      "score": 12.26
     },
     {
       "title": "ビックカメラで「d払い」を使うと最大4000ポイント還元、店舗もWebも対象のキャンペーン",
@@ -367,7 +475,7 @@
       "category": "point",
       "published_at": "2026-12-18T12:26:32+09:00",
       "deadline": null,
-      "score": 14.07
+      "score": 12.07
     },
     {
       "title": "12/24(木) 第12弾『CHUNITHM Mate』オリジナルグッズプレゼントキャンペーン 開催！｜ニュース",
@@ -376,7 +484,7 @@
       "category": "campaign",
       "published_at": "2026-12-22T12:01:19+09:00",
       "deadline": null,
-      "score": 14.05
+      "score": 12.05
     },
     {
       "title": "Vポイントが\"アマゾン\"でも利用可能に、対象カードの還元率は0.6％アップ 記念キャンペーンも",
@@ -385,16 +493,7 @@
       "category": "point",
       "published_at": "2026-12-18T00:00:00+09:00",
       "deadline": null,
-      "score": 13.55
-    },
-    {
-      "title": "「外貨積立スタート資金プレゼントキャンペーン」実施！",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iampNQTJoSVRITjlqdGQxMU9wZjhERHhzbG9xTGNIZWZBdnExVUkxc2dIV1ZJem84aGFON0pvT1gta2Y3azhfMTFvOWxVNlBnRkZ2dEhIakRRTUZKcUJmOE1yQnhPQ1pidFVrdFZpS3RSQQ?oc=5",
-      "source": "Infoseek",
-      "category": "campaign",
-      "published_at": "2026-12-21T23:10:00+09:00",
-      "deadline": null,
-      "score": 13.52
+      "score": 11.55
     },
     {
       "title": "「京王トレインポイント」特別施策 小児運賃１００％ポイント還元キャンペーンを１２月２４日（木）から実施します。",
@@ -403,25 +502,7 @@
       "category": "point",
       "published_at": "2026-12-17T17:08:36+09:00",
       "deadline": null,
-      "score": 13.27
-    },
-    {
-      "title": "松屋、発売初日の『100％ビーフハンバーグ』にアプリ限定で70ポイント上乗せ",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnT2xmbnRwd0x6S1J4cjc2Y2xidWRpcmQ2cjhVa050a2dhMTVWZFB3U0x0LWdaNGhzVW1zbDdTYnhsZks0Zm5oOHBoaks?oc=5",
-      "source": "ギュメシー",
-      "category": "point",
-      "published_at": "2026-12-21T12:28:18+09:00",
-      "deadline": null,
-      "score": 13.07
-    },
-    {
-      "title": "｢JCBカード｣でグアムの｢ショッピングモールシャトル｣が無料に！｢JCBプラザ ラウンジ・グアム｣でグッズがもらえるキャンペーンも2027年3月31日まで開催！",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPdXFMbXhpVHFxYlZTbG9XLUEwMGd2NklWWkVTQlVXQWRxdms0NXlpdWw4VnRhWVliN20tT0N2MEZLejdZd29qYlY5VUFhTU5aTUVn?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "category": "campaign",
-      "published_at": "2026-12-20T11:00:00+09:00",
-      "deadline": "2027-03-31",
-      "score": 13.01
+      "score": 11.27
     },
     {
       "title": "iPhoneユーザー必見！ Apple Payで50％キャッシュバックなど、お得すぎるキャンペーン4選（アスキー）",
@@ -430,7 +511,7 @@
       "category": "campaign",
       "published_at": "2026-12-22T07:00:00+09:00",
       "deadline": null,
-      "score": 12.84
+      "score": 10.84
     },
     {
       "title": "【年末限定】エコスタイル、宅配買取で10,000円以上の買取成立で2,000ポイントプレゼントキャンペーンを開催",
@@ -439,25 +520,7 @@
       "category": "point",
       "published_at": "2026-12-18T18:00:02+09:00",
       "deadline": null,
-      "score": 12.3
-    },
-    {
-      "title": "総額5億円還元 ICHICO 秋・冬キャンペーン",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVE5pYmE2S185MVExSlJLd3dubnlWcEswUkNleG9QMWV2RWd5RVZRZW1DbVFFWnpfSGMyd2t3X0Z3WlBQdlo5UWhFdGlLM2NwM2JzUVNfVzM2V2c?oc=5",
-      "source": "市川市",
-      "category": "point",
-      "published_at": "2026-12-18T17:00:00+09:00",
-      "deadline": null,
-      "score": 12.26
-    },
-    {
-      "title": "ビックカメラ限定！ 「teppay」で20％ポイント還元、12月25日まで（BCN）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WT0JqbDBXdWE3WlZnczROZWFydUEtMWI2aUJaM2tNYmxBRE5fS1p5LVpZOHNua0VGY01vY0N2TGpqZTExTzVVQlZOS18zZnk3R1VZaXM3dENzRHpIeVY1Zy04S1h0OTZ6Yk5mRFJoNEQxRHdoR250NUNuWG5nQ2c?oc=5",
-      "source": "Yahoo!ニュース",
-      "category": "point",
-      "published_at": "2026-12-14T17:00:00+09:00",
-      "deadline": "2026-12-25",
-      "score": 12.26
+      "score": 10.3
     },
     {
       "title": "通販サイト「eeo Store online」で【ポイント還元50％キャンペーン】を実施中！ 缶バッジなど対象アイテムを購入すると、通常の50倍のポイントが戻ってくる!!",
@@ -466,16 +529,34 @@
       "category": "point",
       "published_at": "2026-12-16T15:09:28+09:00",
       "deadline": null,
-      "score": 12.18
+      "score": 10.18
+    },
+    {
+      "title": "【Coincheckつみたて】auじぶん銀行からの引落設定でキャッシュバック！本日12月21日キャンペーン開始",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1LUlHbnlqQ09tQV9qMnN0SkJySUNRZ1NyMFpYUVV5T0FySnpGS0dIWWtPRk5KOURRd2lKdXk3N1dNWF9IQzlCWFFzdGpKQ0VTMFpIUEZfYUU?oc=5",
+      "source": "コインチェック株式会社",
+      "category": "campaign",
+      "published_at": "2026-12-21T14:31:23+09:00",
+      "deadline": null,
+      "score": 10.16
     },
     {
       "title": "お友だち紹介キャンペーン 第4弾開催！ 紹介者・入会者にFCポイントプレゼント＆抽選で「ペア観戦チケット」が当たる！",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdHJWcUMxTVdMYWc1V214SFRUdmYxcWg3djhpOTBaY3V2YzFOdXRhcDJrUkstQUNhSHRLMVFLU1NCRmRKdER1MGUxOHBrc1QydzNjTWJ2c3JRZw?oc=5",
       "source": "東京サンロッカーズ",
       "category": "point",
-      "published_at": "2026-12-18T14:20:35+09:00",
+      "published_at": "2026-12-18T13:08:49+09:00",
       "deadline": null,
-      "score": 12.15
+      "score": 10.1
+    },
+    {
+      "title": "ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBReHh5ZDBOOHg0MkxGME5SWF9fNVBrcDIwUnVpOFZGNnB3Z1hoNjdnRDMxbUhDcWJsZGtoWW9wRkticTJYSDNBU0M4ZEdScVNBdlJnMg?oc=5",
+      "source": "ASCII.jp",
+      "category": "point",
+      "published_at": "2026-12-23T12:00:00+09:00",
+      "deadline": "2026-12-25",
+      "score": 10.05
     },
     {
       "title": "【2026年12月】楽天ペイのキャンペーンまとめ！還元率アップの方法も紹介",
@@ -484,25 +565,7 @@
       "category": "point",
       "published_at": "2026-12-18T00:00:00+09:00",
       "deadline": null,
-      "score": 11.55
-    },
-    {
-      "title": "【JR東日本】想定以上の利用で20％還元キャンペーンが早期終了へ！でもまだ間に合う、最大5,000ポイントを獲得するには？",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3TEFoM0ViTnV6VC1FT1Y2U05IaFdNYmxyNk9rNVBxRGxEWi1PeEFKNUJQTzZDTkpfVEJYdXdPNnFFMzlGMHB2S3l2TTdENzJacmRwVw?oc=5",
-      "source": "DXマガジン",
-      "category": "point",
-      "published_at": "2026-12-11T17:00:00+09:00",
-      "deadline": null,
-      "score": 11.26
-    },
-    {
-      "title": "「超！めちゃトクSALE」クーポンキャンペーン第2弾は『呪術廻戦』など集英社作品に使える50％OFFクーポンを配布！年末はめちゃコミックでオトクにまとめ読み！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PSnRqaW8xUFRuWENpV01IcEpqcnp3WTlkNmtKTHhOS0E4S2lfTDhBVDRoWmtDRUxPX2lvREZTcmszdUpJYm5BVDNvREw3Z1dYQm1NWkZGendWOUFhQTRfSHVKWnhESHBfQ1FV?oc=5",
-      "source": "PR TIMES",
-      "category": "coupon",
-      "published_at": "2026-12-11T17:00:00+09:00",
-      "deadline": null,
-      "score": 11.26
+      "score": 9.55
     },
     {
       "title": "「年末年始ポイントバックキャンペーン」がスタート！この機会に、気になっていた有料記事を読んでみませんか",
@@ -510,69 +573,6 @@
       "source": "note",
       "category": "point",
       "published_at": "2026-12-18T11:00:00+09:00",
-      "deadline": null,
-      "score": 11.01
-    },
-    {
-      "title": "消費喚起第2弾は1月に還元率30% 秋田市、物価高で商店を応援 [秋田県]",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LVFpJQW0yNzNfbmZ6NC1TRFFReTAwZDlMZkxfcm9qRks4QXF1Wl9jazB5blQ0MkcyM0swN2UzZDFLblRrUFRsdnV6ZmpNLWNrcVFDUExGemdueWFOUXFxMkR6TVVOWTA?oc=5",
-      "source": "朝日新聞",
-      "category": "point",
-      "published_at": "2026-12-18T10:00:00+09:00",
-      "deadline": null,
-      "score": 10.97
-    },
-    {
-      "title": "【2026年12月】WAON・AEON Payのキャンペーン！ポイント10倍になるお得な日を紹介",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56ODhSQ1B3OXdESWViUURFOEZOeTdQNEVWNE9zUzVNOUlYeDVnczFMVy0xem5hU2kwRmdCN0VuMUZ4NEIzYTBfeg?oc=5",
-      "source": "マイベスト",
-      "category": "point",
-      "published_at": "2026-12-18T00:00:00+09:00",
-      "deadline": null,
-      "score": 10.55
-    },
-    {
-      "title": "｢ビューカード(Visa)｣を使うと、最大10万円相当のJRE POINTが当たるキャンペーンが開催！｢ビューカード ゴールド｣会員などは抽選口数が10倍にアップ！",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SbjFHNTFrYW1NVjBfSmRYZnBrQnI3cEYxX3JPZlZzQmRBckx2S1dPdnFTZDB2ZmFKTm1iNUZselNSWmZEOTBLNFlmN2dPTE45ZHFj?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "category": "campaign",
-      "published_at": "2026-12-19T11:00:00+09:00",
-      "deadline": null,
-      "score": 10.01
-    },
-    {
-      "title": "【みんなの介護×小田急ポイントカード】「小田急ポイントプレゼントキャンペーン」を12月16日（水）から27年3月31日（水）まで実施！沿線の施設見学で最大5,200円相当をプレゼント。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Sc0EwQ3Q0OHBPZnZ2ZVlxaUtLMTMxOExYLXlPSDJZeVhkblNiNWJkVmlVVEhuYkV0VnJkM3B6SEZoTzZxRklXMjc0SVhaSkxQeXB3b0l3dzZ1UQ?oc=5",
-      "source": "オリコンニュース",
-      "category": "point",
-      "published_at": "2026-12-16T10:16:00+09:00",
-      "deadline": null,
-      "score": 9.98
-    },
-    {
-      "title": "パナソニック、「黒のビエラ 冬のおトクキャンペーン」を開始 最大2万円分還元",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GYVNIaUtaU0JNMGV2M2FnTGxvdTZXOEp6cGNEY0FVZXpmWFk5LXdydlRjX2FzQ280OGJhdmZvRDFVZUZUNnMtUjF4RTJnc3JmZHZiY21xUXV2TFhQM3FrRmpUenJCRC1BV1lEQlBn?oc=5",
-      "source": "kakaku.com",
-      "category": "point",
-      "published_at": "2026-12-16T07:30:00+09:00",
-      "deadline": null,
-      "score": 9.86
-    },
-    {
-      "title": "早期終了｜【20%ポイント還元】teppay（テッペイ）キャンペーン実施中！ノジマで使える！",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KQ2JiTmxDZlV1LTgxRHNaZ19CNnpZTUZZRERNZW1qbmNOdTU5eDhYY3ozRU5IaTVNT0x5RDJ1d2lLaFljdExRZzRHVU9vUE5CcWc?oc=5",
-      "source": "株式会社ノジマ",
-      "category": "point",
-      "published_at": "2026-12-13T17:00:00+09:00",
-      "deadline": null,
-      "score": 9.26
-    },
-    {
-      "title": "【12月限定】配送料の半額をポイントでお返し！MOVIE WALKER STOREにて「配送料半額ポイントバックキャンペーン」実施中",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BQk1jd29YUExxM0E4RUp1endneEhiWXhLYUJtQkhlT0swazJ3NWFpbUdHcWRfNmZOc2Q1S0JfRUI0LTRRdGNpRk51U0NSdjRjYU13RmdjVWxuUUs4cm13bFM5M0UxeGdRam1V?oc=5",
-      "source": "PR TIMES",
-      "category": "point",
-      "published_at": "2026-12-16T11:00:02+09:00",
       "deadline": null,
       "score": 9.01
     }
