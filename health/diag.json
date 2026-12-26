@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T03:32:15.491186+09:00",
+  "updated_at": "2026-12-27T03:47:22.710831+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 51.0,
+  "temp_c": 51.6,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,14 +10,14 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 12972,
+  "uptime_sec": 13879,
   "load": [
-    0.24,
-    0.1,
-    0.09
+    0.0,
+    0.02,
+    0.05
   ],
   "mem": {
-    "used_mb": 393,
+    "used_mb": 385,
     "total_mb": 8062
   },
   "disk": {
@@ -49,8 +49,8 @@
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-27T03:30:39+09:00",
-      "next_run": "2026-12-27T03:45:00+09:00"
+      "last_run": "2026-12-27T03:45:12+09:00",
+      "next_run": "2026-12-27T04:00:59+09:00"
     },
     {
       "name": "backup",
@@ -61,7 +61,7 @@
     {
       "name": "intrusion-watch",
       "last_result": "ok",
-      "last_run": "2026-12-27T03:27:39+09:00",
+      "last_run": "2026-12-27T03:43:21+09:00",
       "next_run": null
     }
   ],
@@ -78,18 +78,18 @@
     },
     {
       "name": "ciel",
-      "connected": false,
-      "last_seen": null
+      "connected": true,
+      "last_seen": "2026-12-27T03:47:22.710831+09:00"
     }
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2026-12-27T03:27:39.508043+09:00",
+    "last_check": "2026-12-27T03:43:21.135874+09:00",
     "alerts_24h": 0,
     "last_alert_at": null,
     "last_alert_type": null,
     "recent_alert_types": [],
-    "ssh_logins_24h": 341,
+    "ssh_logins_24h": 386,
     "watched_files": 19
   }
 }
