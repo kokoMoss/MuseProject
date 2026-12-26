@@ -1,21 +1,21 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T07:30:33.884544+09:00",
+  "generated_at": "2026-12-26T18:32:03.695060+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 7,
-  "elapsed_sec": 824.3,
+  "elapsed_sec": 838.5,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 26
+      "kept": 27
     },
     {
       "name": "Google News (生成AI)",
       "ok": true,
-      "fetched": 102,
-      "kept": 85
+      "fetched": 103,
+      "kept": 86
     },
     {
       "name": "Impress Watch",
@@ -27,16 +27,66 @@
       "name": "Google News (初音ミク)",
       "ok": true,
       "fetched": 100,
-      "kept": 22
+      "kept": 25
     },
     {
       "name": "Google News (ボーカロイド)",
       "ok": true,
       "fetched": 100,
-      "kept": 11
+      "kept": 9
     }
   ],
   "items": [
+    {
+      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』「まるで二重振り子のセカイ！」をリズムゲーム楽曲として追加！",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3VVVnVFVZbjAxa1FReWZldmxRemdja0xuMWJBczhiYldseUJDOXJ4MHd4MzNxTXdMRmFhaGlNRkRZNU54TGhqczVSZjJYMkNQVWZ6ZGJEUFJTWkNEWUZmYWZBVUsxdTFOLUVpVThCaVZoSDd5VXVRQQ?oc=5",
+      "source": "RBB TODAY",
+      "genre": "vocaloid",
+      "published_at": "2026-12-26T17:16:31+09:00",
+      "age_days": 0,
+      "score": 10.0,
+      "summary": "『プロジェクトセカイ』に二重振り子のリズムゲーム楽曲が追加。"
+    },
+    {
+      "title": "OpenAIの実験AI、エージェント17体が仮想結婚式を企画 承認なしのネット接続も発覚",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16bHZfVHl4WnZFQnVTR2ZWcjlTTDUxZDhfVEtFc01hOVlIclVuVlBMVEl5VUszcUlKSHpQYXJxcEFvZjZjSFdNN0RualFMOEktRXdv?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-26T08:44:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "OpenAIの実験AI、承認なしのネット接続でエージェント17体が仮想結婚式を企画。"
+    },
+    {
+      "title": "聖飢魔Ⅱ楽曲『押忍-Os-』MVは全編生成AI制作！デーモン閣下「グアッハッハッハッハッハ～！」",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rYXAtZVBSN2VIX1dyWnVJb3lqOGRsS01BZXoxQWtYeF9UZ01EVHB4T1g1dTJMSlJodmFUdmxVdEFnMUhNRi1IMlQ0T0hFenZ5RTlQbmV1MW1uSzhzdTViRA?oc=5",
+      "source": "Edge Line",
+      "genre": "ai",
+      "published_at": "2026-12-26T18:00:17+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "聖飢魔ⅡのMVが全編生成AI制作で、デーモン閣下の声もAI合成。"
+    },
+    {
+      "title": "【渋谷エクセルホテル東急】初音ミクたちと過ごす、とっておきのティータイム『初音ミク/ピアプロキャラクターズ",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tWkRpU2ZPaUZSWnRGSUVMcnNmcXBzdjNSNlpGWGMtd2dVTHUtRmJNS1pXbTNaa29PVlVvN0hqVlhEal9MaWM5NzR0SlFUQ05WSV9yam1TMHc0UWQ0X2h2X0tPSzMyZUdvY19qa3phR2ZJXzJUaFRSd19idw?oc=5",
+      "source": "ニコニコニュース",
+      "genre": "vocaloid",
+      "published_at": "2026-12-26T00:15:22+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "渋谷エクセルホテル東急で初音ミクたちとの特別なティータイム開催"
+    },
+    {
+      "title": "初音ミクの“ロイツマ”が日清焼そばU.F.O.と出会い、39分のDJ MIXに！ ボカロP・なみぐるが語るプロデュースの舞台裏",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbkxpVE40RlQ5aUZGaERsMUI2N2ExRUJhU0xSNnFWMmVkcDVINlRxZG9NcnFRMnpOMmJGdGtCYVV6bkd0NlRZeVNieWJybHkxOFBFRQ?oc=5",
+      "source": "ニコニコニュース",
+      "genre": "vocaloid",
+      "published_at": "2026-12-26T01:19:52+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "ボカロPなみぐるが初音ミクとDJ MIXを披露する舞台裏を語る"
+    },
     {
       "title": "「鏡音リン・レン 19th Anniversary」にあわせて『鏡音リン』『鏡音レン』が歌う18作品を紹介！",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3eXZJZUZqOVdoZHpWSUFUQUlqazRQOXpBMzZmNnVSVXFoTXl0eFExQVdtOFc2ejdCelhxMkVhWWlHZk5NQkRyMFhYNnFUMHN1QVNibTJjZVZYS2p3Ni1SWnhBdmVBZE1CbmFHcGVDWFI3RE81U0N4cw?oc=5",
@@ -44,28 +94,48 @@
       "genre": "vocaloid",
       "published_at": "2026-12-26T06:30:22+09:00",
       "age_days": 0,
-      "score": 10.0,
-      "summary": "鏡音リンレン 19th アニバーサリー作品紹介。ボーカロイド・初音ミク界隈の核心記事。"
+      "score": 9.0,
+      "summary": "鏡音リン・レンの 19th アニバーサリーに合わせて、彼らが歌う 18 作品を紹介する記事。"
     },
     {
-      "title": "AIrkaiz、株式会社スギヤマ薬品でクリエイティブ特化型生成AI研修を実施。",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mTDlBMUhxWldxLTk4M1c0UWhmRUVHWG92N0ZGSVhCbGVBM1c0NTdNUVFFOVBpZS1ueV9taU1idG9pUV8zVjZnTnVobU4waGpmUnBLdVNNQXhLajF1TjVfYWU2WFlFS0Zv?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "ai",
-      "published_at": "2026-12-26T03:18:26+09:00",
+      "title": "『初音ミク』×『日清焼そばU.F.O.』公募作品をつないだDJMIX動画が公開。湯切りプレート付きセットはオンライン限定3,939セット・税込3,000円",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12OHcyTEZ1OFlTTm5HRjlDVW82b04wWjRaZXoxUXR4T2JoZEhMWUpwaWpaYzhpVWpEQXJYcmtoQjVWblQ3enF0aE0yUW9CckJYNGVhY21RYWF4ZWVYX1RQcUhzY0FUMW9uSWc?oc=5",
+      "source": "AppBank",
+      "genre": "vocaloid",
+      "published_at": "2026-12-26T11:10:00+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "AIrkaizとスギヤマ薬品がクリエイティブ特化型生成AI研修を実施。"
+      "summary": "『初音ミク』と『日清焼そばU.F.O.』のコラボ動画と限定セットが公開。"
     },
     {
-      "title": "『ヒロアカ』原画展、公式画像を無断で生成AI加工し謝罪 監修後にさらなる加工も…再監修受けずに投稿「決してあってはならない行為」（オリコン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnaGV3RHVCcDExVThtYklXTl9yek9IR3JMQ1JkRXo0ZTFadTZKYTM2QmVvYWxzZ0Q0N1lGcUtJbnBiVFVNdlR1ZUJqWVpteU5ZczVkYnpwRGZqSjNibEpfRjRES2g3WDVILUdDZnA5alo3NXdzV2lGVkxFdU96LUU?oc=5",
+      "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JaTd4Ym1BYU9zeUhvaHcwY1dzSDBPZFM0YUMyQUhYVFFHN1h5Rjc1RlV5QWR5SmJ0MWtQWS1zektQTzVmQkIyd0NzbVNMcHN4NFFsekJiQXJmQzFmSDZz?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "genre": "ai",
+      "published_at": "2026-12-26T09:18:21+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "生成AI使用を公表したゲームがSteamレビューで「手抜き」と烙印を押されるか。"
+    },
+    {
+      "title": "中国の7億人余りの生成AIユーザー、AIを何に使っているのか―中国メディア",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82TThfMGx6WEx3cXZTRWRJWXBMUVZYQjJ2OVcyUHUtMlFqSHgtSGh0SUNHaUhuY056VFMxX1c5bUdtVFd2TEJpNlBOODJZUDIwWEJzOE03dXhrdFZBWGRv?oc=5",
+      "source": "ライブドアニュース",
+      "genre": "ai",
+      "published_at": "2026-12-26T10:00:01+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "中国の7億人余りの生成AIユーザーが実際にAIをどう使っているか。"
+    },
+    {
+      "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ（Game Spark）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwT2FJZEVzbm5oU3JhMTlnbG5wdHRFeTRheFJPRGtiRFpWcjZ0RDY4TVRRNzJoVGgxZHVweUR2TmlOd0tZVVU0Z1JDNTlDbTF1dk1BM2VwUlNmeWd5Z0NSRTI3b29iM0pMTVpuZ3hSbHlxdlF2UUt4b3JteGhhVFk?oc=5",
       "source": "Yahoo!ニュース",
       "genre": "ai",
-      "published_at": "2026-12-26T06:40:02+09:00",
+      "published_at": "2026-12-26T17:45:03+09:00",
       "age_days": 0,
-      "score": 9.0,
-      "summary": "『ヒロアカ』原画の無断生成 AI 加工と謝罪。AI・テックおよび著作権問題に直結。"
+      "score": 8.0,
+      "summary": "ゲーム『CODEXIUM』が生成AI音楽使用を中止し、人間協働へ。"
     },
     {
       "title": "ネット最大のボカロイベント【The VOCALOID Collection～2027 Winter～】詳細発表～『プロセカ』とのコラボが実施決定、名曲24曲のStemデータを配布～",
@@ -74,38 +144,78 @@
       "genre": "vocaloid",
       "published_at": "2026-12-26T00:15:37+09:00",
       "age_days": 0,
-      "score": 9.0,
-      "summary": "ボカロイベント『The VOCALOID Collection』でプロセカコラボ決定、名曲24曲のStemデータ配布"
+      "score": 8.0,
+      "summary": "The VOCALOID Collection 2027 Winterの詳細発表とプロセカコラボ決定"
     },
     {
-      "title": "地方36県で50％が生成AIを週1回以上利用。勤務先が推奨している人では82％、推奨なしは48％【ノウンズ株式会社調べ】",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OeVdxOHRxSXFlZE1GM0dMRkZhbl9hLXU1ZEpxVkpfZm9JMS1oX2x5Vnh5UFZhVWgyZmw4ZWNLRnB2T01yXzhyMTJ5OFAwWkdEN0dPZWdtdm84RXJTdFk3UWNveDFuZTVvSDYzcGtQbURFZw?oc=5",
-      "source": "Infoseek",
-      "genre": "ai",
-      "published_at": "2026-12-26T04:10:00+09:00",
+      "title": "ニコニコ2026年エンドロール - 2026/12/31(木) 17:50開始 - ニコニコ生放送",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xSko0RGpEbUdCRDZOcVBnbUp2bk43bUJWZm8zX2VhbFdOWU1vbl9yVVJXNlZ3Ti1DUEpv?oc=5",
+      "source": "Howl.link",
+      "genre": "vocaloid",
+      "published_at": "2026-12-26T14:02:03+09:00",
       "age_days": 0,
       "score": 8.0,
-      "summary": "地方36県で50％が生成AIを週1回以上利用するとの調査結果。"
+      "summary": "ニコニコ生放送の2026年エンドロールが17時50分より開始される。"
     },
     {
-      "title": "【叡啓大学】生成AI・ゲノム編集時代、技術はどこまで進んでよいのか？SF思考と科学技術倫理から考える未来の社会",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43M0U2NmN0ZUx6cUI2X0NIV3N4MldwVlBWVzVyN1gyMFRJdXVQMGMycUV6ZWJFU01vLTNmNzg5Z2hTcDhjR080QUtUU0Z4YjFHeEd0bHdtUUZYRTNqUURmNkE5VkZ6TmtLRTl2Q2xRbzI3aW00YlE?oc=5",
-      "source": "ニコニコニュース",
+      "title": "国産の大規模言語モデル「tsuzumi 2」で行政業務のAIエージェント導入を実証 香川・三豊市",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpXzdZQmxLTm9XdnF5T19uZ0ZMb0R5LUc0TEdpWlEwNGN1aUw5R3VWd3hFcVJ4cTcyMXlmSnoxRHNBdXVnRTVuS3MwWDdfNVc3?oc=5",
+      "source": "KSBニュース",
       "genre": "ai",
-      "published_at": "2026-12-26T01:00:19+09:00",
+      "published_at": "2026-12-26T17:41:00+09:00",
       "age_days": 0,
       "score": 7.0,
-      "summary": "叡啓大学で生成AI・ゲノム編集時代のSF思考と倫理を議論。"
+      "summary": "香川三豊市、国産大規模言語モデル「tsuzumi 2」で行政実証。"
+    },
+    {
+      "title": "「PHP 8.2終了迫る」「最新モデルでも書くのが難しい言語」 生成AIが炙り出す開発・運用の従前課題",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/26/news004.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-26T08:00:00+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "生成 AI が PHP の従来課題を浮き彫りにし、開発・運用の難易度上昇が指摘された。"
+    },
+    {
+      "title": "【2027年1月開講】中小企業経営者のための「超実践型AI活用セミナー」を全国向けに開催！AIを経営の右腕に変える120分",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iSm94T2JsS3RXZ1E4NjB0WEpEVTREcGYtRW1IMko2Zi1YMVVHbGRJRjRCTDFjbGpPT04yajl6ZVlXVEItZEdCTFA1QW9ueXZVX1p6VVFIcVdER3RCaUFLdjVMMW14RDR1SHA0?oc=5",
+      "source": "PR TIMES",
+      "genre": "ai",
+      "published_at": "2026-12-26T09:34:59+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "中小企業経営者向けに、2027年1月に実践型AI活用セミナーが開かれる。"
+    },
+    {
+      "title": "中国、生成AIの普及率50・6％に＝CNNIC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIcFRhbDZMbEpucGJhQ0N5YkJqTm9tOW1Mck1PSFlWTkZLUGZ1Um50VzhJRGpiZGFDLTNoNGtVYjNzd3pvdTB3LUQ2R2pfVFdSbjlKcnZkOE9lSFd0eTVv?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "genre": "ai",
+      "published_at": "2026-12-26T16:36:22+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "中国の生成AI普及率が50.6％とCNNICが発表した。"
     },
     {
       "title": "鴻池運輸の佐藤執行役員、生成AI活用で受賞",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sT3VFMkFuR2tmMFE1RGFLLUNodS14dmRJcVBlbzRuMC1XdktzNUo1Zzg1VE0yLTN6NXVKX2xzcEczN3dfd0tXTWR3?oc=5",
       "source": "LOGISTICS TODAY",
       "genre": "ai",
-      "published_at": "2026-12-26T07:18:45+09:00",
+      "published_at": "2026-12-26T07:18:53+09:00",
       "age_days": 0,
-      "score": 6.0,
-      "summary": "物流業界の生成 AI 活用事例。AI・テック関連だがボーカロイドとは無関係。"
+      "score": 5.0,
+      "summary": "物流企業で生成 AI を活用した成果により、執行役員が受賞したというニュース。"
+    },
+    {
+      "title": "【静岡・映画のまち七間町】あなたの作品が映画館の大スクリーンに！生成AI・3DCG・XRで「映画のまち」静岡・七間町を彩る『しずおか国際映像クリエイティブチャレンジ2026』作品募集開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iR0Z5SEkyMVVMeEZfUGpyQWpHSWpYU0JDZXhDZVo2NDlKMkRNcmtEMXFwdXZmUWh5Q3FWR29pX2VPdUQ4MlY3RHF4cXZPZ29qN0xuZzZMQ1pUTV9WSlJaMmJCU2Y0SmNZMnBN?oc=5",
+      "source": "PR TIMES",
+      "genre": "ai",
+      "published_at": "2026-12-26T11:12:13+09:00",
+      "age_days": 0,
+      "score": 5.0,
+      "summary": "生成AIや3DCGで静岡・七間町を彩る映像作品が募集された。"
     },
     {
       "title": "「生成AI」長野県民は普段どのくらい使っている？ 県民意識調査で「不安」も判明",
@@ -114,128 +224,18 @@
       "genre": "ai",
       "published_at": "2026-12-26T06:02:00+09:00",
       "age_days": 0,
-      "score": 5.0,
-      "summary": "長野県民の生成 AI 利用と不安意識調査。AI・テック関連だがボーカロイドとは無関係。"
+      "score": 4.0,
+      "summary": "長野県民意識調査で生成 AI の利用状況と不安感が判明したというニュース。"
     },
     {
-      "title": "滋賀県南部の市議会が「生成AI」文字起こしを映す電子モニター設置 「賛成」「反対」も表示",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6T1JhNTlTSkNfdTFNalIzbDZPSzV3Tl9SbjRPOXF6MWdNQ3lwMThKSFM3cFA3VXJYbUE3dXhHdmhBb0NObUQ3UE0xMXFndmtweno2Rm9NNlg?oc=5",
-      "source": "京都新聞デジタル",
+      "title": "NAVITIME Travel、生成AIの会話から旅行プランを自動作成…「AI会話インポート」機能開始",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13dWxiU0NPZWZRR2t3TVNCOFI1NU5hRGpFVlVCcms5YlpndWRTcmlxSHlSRVN1emtNR21PQUs3SmNyMjE5c0ZPOThWakN3bHhjeUh2UW1fV2dBWlhrSEFyaGF3?oc=5",
+      "source": "CAR CARE PLUS",
       "genre": "ai",
-      "published_at": "2026-12-26T05:00:00+09:00",
+      "published_at": "2026-12-26T12:00:27+09:00",
       "age_days": 0,
       "score": 4.0,
-      "summary": "滋賀県市議会で生成AI文字起こしモニター設置、賛成反対表示も。"
-    },
-    {
-      "title": "マイナンバー9000人分漏えいか 「マイナポータル」電子申請に不正アクセス",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news096.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-26T07:00:00+09:00",
-      "age_days": 0,
-      "score": 4.0,
-      "summary": "マイナンバー不正アクセス事件。AI 技術が背景にある可能性あり。"
-    },
-    {
-      "title": "購入時に最も信頼する情報源として「生成AI」を選んだ人はわずか3.3%──「生成AIの活用と商品選びの情報源に関する調査」の結果を公開",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tOHhDYlBTNC0tcHBpSk9LOFZnRmNoWHJmYkRXMXFpaGVuZWNLWW0xTkV3RkVaaXRCMTBUQVd0cF9jRXVvRG1iVk5JNzhRY1pZWWJudmZKd0xWYnh0VTJUVFFaektmWEdTbFROWGprTFNHSUU?oc=5",
-      "source": "Excite エキサイト",
-      "genre": "ai",
-      "published_at": "2026-12-26T04:10:00+09:00",
-      "age_days": 0,
-      "score": 3.0,
-      "summary": "購入時情報源として生成AIを選んだ人はわずか3.3%という調査結果。"
-    },
-    {
-      "title": "いつでもミクと一緒にお出かけ！『ピアプロキャラクターズ』の「初音ミク」が、ワイヤーリング付きのちっちゃかわいいラバーマスコットになって登場!!",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyZGFDRnVIckdHZGxqN2ZYc1d5cjBvcXNKTnhwcUplcjN3TGZkNzNVMEZfdmpPa1pqckZteHhYRGFqSGk4cXNQQk52cWM3Vmh4?oc=5",
-      "source": "電撃ホビーウェブ",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T12:00:00+09:00",
-      "age_days": 1,
-      "score": 10.0,
-      "summary": "初音ミクがワイヤーリング付きラバーマスコットとして登場し、いつでも持ち運べる。"
-    },
-    {
-      "title": "井上和（from 乃木坂46）『命ばっかり』Studio Live Video（Nagi Inoue (Nogizaka46) meets VOCALOID MUSIC） - YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5EdGE0OXNWNVJQRXRVbTBSRHN0TjRKS3FFZVlrbktPNk9ncGxzSDBhbERFUGlNUU9MWWNF?oc=5",
-      "source": "Howl.link",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T12:00:17+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "乃木坂46の井上和がボーカロイド楽曲『命ばっかり』のスタジオライブ動画を公開。"
-    },
-    {
-      "title": "「planetarian」シリーズの「ほしのゆめみ」がボーカロイド化決定。2027年春に発売予定",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXBsNURtY2tEZFJ6TGJFSEdGZThRRzN2bXZITGlWM21aTmI2Y1g3ZXo3ZHBRX0Zfc3Izdk9tTXFsRUtjNldOZnhldG1FR0EtX2dOekVwbHBiTkUxN0ZMMzFLMnZTNUFpdWlXOGdmdUZyTElOOV9KZkJfRGFfR2NER2VwWlpMUlk?oc=5",
-      "source": "4Gamer.net",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T12:22:23+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "『planetarian』の「ほしのゆめみ」がボーカロイド化され、2027年春発売決定。"
-    },
-    {
-      "title": "ガバメントAI源内、エージェントの利用回数が対話型を初めて上回る 平日1日約4.7万回（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CY1FBY0xhVGZzUnp2eVVZT0Y5OTY3Z3NDdmJBdk9BSGE0b1U0bGFhaTdlelFPQzN6SG5BcE5FT3hiNGs5YVhMNFE3VG5CTzlGeFg5N0UxeUhuSjNZMkxiX2d1cmtPcDVDZGFGODM5dzcyV0lkc0ZHVS1TRno2cHM?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "ai",
-      "published_at": "2026-12-25T19:55:07+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "ガバメントAIの対話型エージェント利用回数が初めて対話型を上回る。"
-    },
-    {
-      "title": "映画『ガチャ-廻世界-』AI VFXメイキング",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DOU5LZ3N6Q0p3cnd2aHo2UUhWYkxKdjhnSzNmekJ5NDBaNTk3anVWMFVWM3Y5bVpKQWgxc0xJR2lpdlFQUk1vUlpDWHBfUQ?oc=5",
-      "source": "VIDEO SALON",
-      "genre": "ai",
-      "published_at": "2026-12-25T20:21:27+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "映画『ガチャ-廻世界-』のAI VFXメイキング動画が公開された。"
-    },
-    {
-      "title": "初音ミクの“ロイツマ”が日清焼そばU.F.O.と出会い、39分のDJ MIXに！ ボカロP・なみぐるが語るプロデュースの舞台裏",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GTUp2Q0ZzaWVaTTdsRWJ2VmRBVHFhSkl0U3ljZ1FDMTVVTERPT0lwelRZRWplTmhMQ244aHd3aExyMi14eGhkbUJnemVQc1E4SXdpRVdoc3E2ZEozWE9jdmdEV0dmeXNXa3Q1VjJUN0htd2t4cGZ3aVI3RQ?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T18:00:06+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "ボカロP・なみぐるが初音ミクと日清焼そばU.F.O.のDJ MIXを語る"
-    },
-    {
-      "title": "『初音ミク／ピアプロキャラクターズ～Sweet Cake & Tea Room～』開催決定！渋谷エクセルホテル東急で限定アフタヌーンティーとグッズを販売",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YYThmRXF5aVFOekRIUndvTDRpR3JYTUtPeDltVThFa1ZpdENKRzJOZHBNbnNCOTNIYkZJbHU3cm9XYldtYklDSjktN1pQX0VVQTlyaU90d0lXblV3YjcwcmxFMF9lSFM5?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T19:15:28+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "初音ミク限定アフタヌーンティーとグッズ販売が渋谷エクセルホテル東急で開催決定。"
-    },
-    {
-      "title": "「生成AI使用」を公表したゲームは嫌われる？Steamレビュー50万件超の分析から見えた“手抜き”の烙印と、受け入れられる条件",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LU3JHSW92NENtbDAyUk0xWnJMVHNEMEhWemx4MEEwYnduWENSN3V2aF9Ld3NIeVQzNmM1QkNvbzItZzU2Q1JPRHd5WnNTcGJ6a3ZjVklzUnhjcC1sT2I0U2pjNXFJZw?oc=5",
-      "source": "Game*Spark",
-      "genre": "ai",
-      "published_at": "2026-12-25T20:45:02+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "Steamレビュー分析で「生成AI使用」公表ゲームが嫌われる傾向と受け入れられる条件が見えた"
-    },
-    {
-      "title": "アニソンもボカロもVTuber曲もひとつに シンガポール『AFA 2026』で目撃した“ボカロPの凄み”",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uZDhEZ3VxYUwzbWVHTV9rNlh2VkVjLXFEUlFST2hjTV9MQVNTT3ZEak1MUWt4MmJJOG83cXBwbVZ0S1NkdFdlN2JybXBvQnpMc1BmLUZ0SVFnUkNYWGpEd9IBZkFVX3lxTFBtM2twRkdaaF9OZjF6SEpwUkk0cS1rVTRiUkJGQTBONTVTMzZtVVRjcE1uMFpxcW9sczlUaGdWbEU2d3JwUW1Ua1J0b3ZDNWRMVjNubHBiYUVULVEybzc3SXJrWmdkdw?oc=5",
-      "source": "リアルサウンド",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T12:00:21+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "シンガポールAFA 2026で、ボカロPのアニメソングやVTuber曲もこなす凄みが見られた。"
+      "summary": "生成AIの会話から旅行プランを自動作成する新機能が開始された。"
     }
   ]
 }
