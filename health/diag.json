@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T07:17:38.572693+09:00",
+  "updated_at": "2026-12-27T07:32:58.246985+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 54.9,
+  "temp_c": 72.5,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,23 +10,23 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 26495,
+  "uptime_sec": 27415,
   "load": [
-    0.04,
-    0.03,
-    0.05
+    2.23,
+    1.0,
+    0.43
   ],
   "mem": {
-    "used_mb": 466,
+    "used_mb": 4764,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 222.5
   },
-  "freq_mhz": 1500,
-  "governor": "powersave",
-  "power_mode": "eco",
+  "freq_mhz": 2000,
+  "governor": "schedutil",
+  "power_mode": "normal",
   "services": {
     "ssh": "active",
     "tailscaled": "active",
@@ -36,9 +36,9 @@
   "jobs": [
     {
       "name": "news",
-      "last_result": "ok",
+      "last_result": "running",
       "last_run": "2026-12-26T18:46:02.233777+09:00",
-      "next_run": "2026-12-27T07:30:25+09:00"
+      "next_run": null
     },
     {
       "name": "events",
@@ -49,8 +49,8 @@
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-27T07:15:30+09:00",
-      "next_run": "2026-12-27T07:30:56+09:00"
+      "last_run": "2026-12-27T07:30:57+09:00",
+      "next_run": "2026-12-27T07:45:37+09:00"
     },
     {
       "name": "backup",
@@ -61,7 +61,7 @@
     {
       "name": "intrusion-watch",
       "last_result": "ok",
-      "last_run": "2026-12-27T07:17:15+09:00",
+      "last_run": "2026-12-27T07:32:50+09:00",
       "next_run": null
     }
   ],
@@ -84,7 +84,7 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2026-12-27T07:17:15.483806+09:00",
+    "last_check": "2026-12-27T07:32:51.096120+09:00",
     "alerts_24h": 0,
     "last_alert_at": null,
     "last_alert_type": null,
