@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T02:33:05.066572+09:00",
+  "updated_at": "2026-12-27T02:48:00.530105+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 48.8,
+  "temp_c": 48.3,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,23 +10,23 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 9421,
+  "uptime_sec": 10317,
   "load": [
     0.0,
     0.0,
     0.0
   ],
   "mem": {
-    "used_mb": 343,
+    "used_mb": 348,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 5,
     "free_gb": 222.8
   },
-  "freq_mhz": 1500,
-  "governor": "powersave",
-  "power_mode": "eco",
+  "freq_mhz": 1600,
+  "governor": "schedutil",
+  "power_mode": "normal",
   "services": {
     "ssh": "active",
     "tailscaled": "active",
@@ -38,30 +38,30 @@
       "name": "news",
       "last_result": "ok",
       "last_run": "2026-12-26T18:46:02.233777+09:00",
-      "next_run": "2026-12-27T07:30:20+09:00"
+      "next_run": "2026-12-27T07:30:14+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2026-12-26T07:51:05.624822+09:00",
-      "next_run": "2026-12-27T07:51:44+09:00"
+      "next_run": "2026-12-27T07:50:31+09:00"
     },
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-27T02:30:54+09:00",
-      "next_run": "2026-12-27T02:45:28+09:00"
+      "last_run": "2026-12-27T02:45:22+09:00",
+      "next_run": "2026-12-27T03:00:30+09:00"
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2026-12-27T04:31:22+09:00"
+      "next_run": "2026-12-27T04:32:15+09:00"
     },
     {
       "name": "intrusion-watch",
       "last_result": "ok",
-      "last_run": "2026-12-27T02:28:30+09:00",
+      "last_run": "2026-12-27T02:44:24+09:00",
       "next_run": null
     }
   ],
@@ -84,12 +84,12 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2026-12-27T02:28:30.554455+09:00",
+    "last_check": "2026-12-27T02:44:24.947032+09:00",
     "alerts_24h": 0,
     "last_alert_at": null,
     "last_alert_type": null,
     "recent_alert_types": [],
-    "ssh_logins_24h": 187,
+    "ssh_logins_24h": 217,
     "watched_files": 19
   }
 }
