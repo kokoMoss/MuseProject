@@ -1,20 +1,62 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-28T03:14:24.522728+09:00",
+  "schema_version": 2,
+  "updated_at": "2026-12-28T03:15:13.058238+09:00",
   "agents": {
     "suyapi": {
       "total": 23,
       "unread": 1,
       "latest_id": "678d72ae3b28",
       "latest_unread_id": "678d72ae3b28",
-      "unread_ids_sha256": "c3ae1c988b689c048bd7408bded2a85573556a8aabf017f7fc1729a224821a7e"
+      "unread_ids_sha256": "c3ae1c988b689c048bd7408bded2a85573556a8aabf017f7fc1729a224821a7e",
+      "latest_changed_files": [],
+      "unread_changed_files": [],
+      "unread_changed_count": 0,
+      "unread_changed_truncated": false
     },
     "ciel": {
-      "total": 32,
-      "unread": 1,
-      "latest_id": "b05e555c2a2f",
-      "latest_unread_id": "b05e555c2a2f",
-      "unread_ids_sha256": "060b9c03a6464001abb209493e368b20dfd2d1ace7206163b8ea80292ffc7250"
+      "total": 33,
+      "unread": 2,
+      "latest_id": "74ce4c64b219",
+      "latest_unread_id": "74ce4c64b219",
+      "unread_ids_sha256": "fc42d9f48244ed061aae5ef7bc16350212032027ccb80fd9ace243abc0dc06c4",
+      "latest_changed_files": [
+        {
+          "path": "/home/Claude/shared/bin/agent-msg",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/suyapi/projects/pi-ops/msg_hook_publish.py",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/README.md",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/shared/msg/README.md",
+          "kind": "modified"
+        }
+      ],
+      "unread_changed_files": [
+        {
+          "path": "/home/Claude/shared/bin/agent-msg",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/suyapi/projects/pi-ops/msg_hook_publish.py",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/README.md",
+          "kind": "modified"
+        },
+        {
+          "path": "/home/Claude/shared/msg/README.md",
+          "kind": "modified"
+        }
+      ],
+      "unread_changed_count": 4,
+      "unread_changed_truncated": false
     }
   }
 }
