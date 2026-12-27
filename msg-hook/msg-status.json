@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T03:20:30.498731+09:00",
+  "updated_at": "2026-12-28T03:26:12.356920+09:00",
   "agents": {
     "suyapi": {
       "total": 24,
-      "unread": 1,
+      "unread": 0,
       "latest_id": "fa1550539b16",
-      "latest_unread_id": "fa1550539b16",
-      "unread_ids_sha256": "38b0d16de241085941f002c9bb7462d27535df1a724c5eaa334203c5b36a1b6f",
+      "latest_unread_id": null,
+      "unread_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "latest_changed_files": [],
       "unread_changed_files": [],
       "unread_changed_count": 0,
