@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T03:12:12.362584+09:00",
+  "updated_at": "2026-12-28T03:14:24.522728+09:00",
   "agents": {
     "suyapi": {
-      "total": 22,
-      "unread": 0,
-      "latest_id": "3c202014b017",
-      "latest_unread_id": null,
-      "unread_ids_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "total": 23,
+      "unread": 1,
+      "latest_id": "678d72ae3b28",
+      "latest_unread_id": "678d72ae3b28",
+      "unread_ids_sha256": "c3ae1c988b689c048bd7408bded2a85573556a8aabf017f7fc1729a224821a7e"
     },
     "ciel": {
-      "total": 31,
+      "total": 32,
       "unread": 1,
-      "latest_id": "e43a3d764308",
-      "latest_unread_id": "e43a3d764308",
-      "unread_ids_sha256": "644fc334098e3fe71d843c5a248e1f31e0c9f1ea685f0b759c62b1d95feb5190"
+      "latest_id": "b05e555c2a2f",
+      "latest_unread_id": "b05e555c2a2f",
+      "unread_ids_sha256": "060b9c03a6464001abb209493e368b20dfd2d1ace7206163b8ea80292ffc7250"
     }
   }
 }
