@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T18:30:30.859631+09:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:31:26.656715+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 5,
-  "elapsed_sec": 645.9,
+  "elapsed_sec": 653.3,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 17
+      "kept": 4
     },
     {
       "name": "Google News (生成AI)",
       "ok": true,
-      "fetched": 102,
-      "kept": 62
+      "fetched": 100,
+      "kept": 40
     },
     {
       "name": "Impress Watch",
@@ -27,115 +27,135 @@
       "name": "Google News (初音ミク)",
       "ok": true,
       "fetched": 100,
-      "kept": 13
+      "kept": 4
     },
     {
       "name": "Google News (ボーカロイド)",
       "ok": true,
       "fetched": 100,
-      "kept": 10
+      "kept": 0
     }
   ],
   "items": [
     {
-      "title": "GPT-Adaで動く200体のAIエージェント、1億パラメータの言語モデルを「手書き」 学習なしで73時間、Vals AIが実験",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BXzZlVHA4WDRZOWxKY2N1WnkyREJ0Z2pDS3pOeFdrNnRrWVBHSG00Q0lWU1BVSVBCOHRjb1l4c2R3S0xDa3dqdXp3U0Rld01tRzRwSlpnZTB4RHh3NmVTS1plcnQ3ZjJHTm1IMTJfRHc3RzhJTkp6VTd3?oc=5",
-      "source": "Ledge.ai",
+      "title": "音声を字幕化＆リアルタイム翻訳するAIツール「OverlaySubs」【生成AIストリーム】",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yNndxRXF6cnQ0aElZdERqaUJtMHNkMk5La0p6WklXS3gzcFVRV1Vzb0xubVNOV19SZXp2NVVIMXdqc1hhWlZPdGtIZmNzdElPa0stdWlQRFZiZjM2NWE0dFhuQ09xSTBSbFF1bG1kaWtVR2dqc1BZ?oc=5",
+      "source": "窓の杜",
       "genre": "ai",
-      "published_at": "2026-12-27T09:05:36+09:00",
+      "published_at": "2026-12-28T06:55:00+09:00",
       "age_days": 0,
       "score": 9.0,
-      "summary": "Vals AIが学習なしで200体のAIエージェントと大規模モデルを「手書き」する実験。"
+      "summary": "音声を字幕化・翻訳する AI ツール「OverlaySubs」の最新機能紹介"
     },
     {
-      "title": "【今日の話題のゲームニュース】期待の新作ゲームが生成AI音楽の使用を取りやめ！現役ゲームディレクター&プロデューサーが読み解く注目ニュースTOP3｜梅田慎介@AKIBA LOST ディレクター兼プロデューサー | IzanagiGames CEO",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51cEJfazB0NWpNUHVoZDlKdTRVRC1jRW16U1pWUk9RSlBSakNWTEZGbGZPc3JYOVR0Q1Bya1JBbWdhOC1LV0prczJsSXZlVjlYM3NhOFB3?oc=5",
-      "source": "note",
+      "title": "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSmRFVExaTFBKbXlpLWtmclNqdktDR0wyRXAtYVFWQmstWjZsdjdNZVJNalZCUHF0Yng3eTA2RHRNYkQzQWl4b01pZENYVWs?oc=5",
+      "source": "ビジネス+IT",
       "genre": "ai",
-      "published_at": "2026-12-27T14:01:20+09:00",
+      "published_at": "2026-12-28T06:30:00+09:00",
       "age_days": 0,
-      "score": 9.0,
-      "summary": "ゲーム業界で生成 AI 音楽使用を中止する動きが広がっている。"
+      "score": 8.0,
+      "summary": "2027年のAIエージェント革命が教育に与える影響とホワイトカラーへの衝撃について。"
+    },
+    {
+      "title": "AI×想像⼒でオリジナルキャラクターを創造「U25 AIイマジネーショ ンコンテスト」初開催〜⽇本⼯学院",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LQ1pocmIwcWlfRi10SFBNTG4zM294MzNLUXRkcHEyN3dTeTNpQm1hWDhIaG9IS3ZYZ1ZoYjlPcEY3OEFRamIzaTNjQmNZNDQxZ3BF?oc=5",
+      "source": "教育家庭新聞社",
+      "genre": "ai",
+      "published_at": "2026-12-28T07:10:40+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "日本工学院がAIと想像力でオリジナルキャラクターを創造するコンテストを開催"
+    },
+    {
+      "title": "AIが書き、直す時代に「人が手放してはいけないもの」――なぜ“ループの上”に立つのか",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news006.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T05:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "AIがコードを書き直す時代において、人が手放してはいけない3つの役割と企業対策。"
+    },
+    {
+      "title": "生成AIに慣れた今だからこそ確認したい活用の基本ルール （横須賀輝尚 経営コンサルタント） : シェアーズカフェ・オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vMzNmZmk5VVdIQk5yM0NtOGF3RUxXdlEySFQ5VkZtT1NBeXo4ZmdseE45SVRrcXFFekln?oc=5",
+      "source": "Howl.link",
+      "genre": "ai",
+      "published_at": "2026-12-28T06:30:24+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "経営コンサルタントによる、慣れた今こそ確認すべき生成AI活用基本ルールの解説記事。"
+    },
+    {
+      "title": "「AIが、AIを育てる」当たり前になった生成AIとの未来 有識者「活用法を誤れば、誰でも悪用できる」問われる生成AIとの「向き合い方」（テレビ高知）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01dDllMWs0dEpVUWtrXy11MHhGaDJHTGMzXzVYTEdPM0dNTExXejFDdWN0djhrRjZhcVR3RXYtdkltVWZ5NTJwVE5yM1B0WkQzbWRUODhaQTB4Z1FYWnc0ZEtFMjl3VkdHa0lvd2pESUtpSmFRaERXQ3BCYW95WHc?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-28T06:07:16+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "有識者が指摘する、誤った活用の危険性と生成AIとの正しい向き合い方について。"
+    },
+    {
+      "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記（こどもとIT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VWpLZURmV2tlYWJaR3dNLTNFVkloR1FRc1FoNEk4RGJJUzNhdzZEbndqeDN6ZVVqd2pnNWZkX2RuR2NLeXhQTVg2dmtfVklDZzhtU2EyRFdOUGFHRzF3QS1YdXgtV1FUZXo4R0NrR2tfMkdZU1NXT2Z4b21Lelk?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-28T06:39:38+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "文部科学省が生成AIガイドライン改定素案を公表し、事業者や教科別の留意点を明記。"
+    },
+    {
+      "title": "“原画展”告知で公式版権を生成AI加工、未監修でSNS投稿→描写の崩壊指摘 ヒロアカ展で中京テレビ謝罪（オタク総研）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdk1BMS1yR3dWWWRGc19YLVQ2c2Z2QzMxOF9mMWhDaVlnWXI4WTFKRDZrLWNleEF1QjltN2FhRzVQbXJqM19PSU1jbkx4cm1WcUxXbGVUa0dLNi1palM3Rm5YOWYtdGlxVFZvN3gyeWxLanJ4Vm4wWGpJaXBIb2c?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-28T07:20:00+09:00",
+      "age_days": 0,
+      "score": 6.0,
+      "summary": "中京テレビ、公式版権原画を未監修で生成AI加工しSNS投稿した問題で謝罪"
+    },
+    {
+      "title": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaG5OQjVfTGlmZm13VVhXMFNvUkNzbHNWUWRsd2kwMUtwVFgtOEV3cGxWUGxiSTFZX1ZpQUJKMjNyd2tXWFVFSEhqTlFuTnBlZHU3NmJFNC15ZGhnaW9rTmx2ek1BUTJUNmZuX3dQaEowZl9RUTgwUmttOGxwVkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-28T07:01:55+09:00",
+      "age_days": 0,
+      "score": 5.0,
+      "summary": "Google、Gemini 4 の暗号解読リスク対策を強化し AI 進歩に対応"
+    },
+    {
+      "title": "「結局、人がやるの？」AI導入後も忙しいコーポレート部門、“3つの壁”の突破口",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xYUZDbFJ0Y1JHbnRWU21mc2NBRlB2WWp4c1piZWRmaWh2b1NGdUtnYm5BNDIxb3ZHSGJ2XzVTNEFmUzNOcW40dGJ5UFZGNnM?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "age_days": 0,
+      "score": 4.0,
+      "summary": "AI 導入後も忙しいコーポレート部門が直面する課題と解決策について考察"
     },
     {
       "title": "マック「ティロリミックス2026」が950万回再生突破！FRUITS ZIPPER×BABYMETAL×初音ミク×清春の豪華コラボに「神すぎる」「鳥肌」と大反響（東京バーゲンマニア）",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWdJMU01RWIyUUk2SGhwbW1ZUEhaQXVFQ1FUVUpKT2N4cHRsbWhVT1dHaEt2UTAyQXM2cEZwQ21mRi1uQS16b3J5Qm9hcjYtUk1YUXc4T2EzX2ctRlhLa2hWMjlpYmU4U05YakI2cU9WbzFJMXc4MHhmLWpqM2VOQ083TjFYQ0ZYbE43UlN1TkVQSkpHczRJdU5WU0pDanhSOU1MOGdNUkdGRFlVYXhQenZQVUF4SGFnM3c4ZkdyWlFmOFBFUXZxbkxyQko?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzb3NRV1dMRzA0QmV5OXd5bjhHMVRISl92YjQ2VmdoQWtLemdBVURmNVpTaFg5ZktaT1VrMjlZOW1EMDRJeHlYSHVMZXg4SFdLTUtPaFNYWVo5TGxLaWM3ZllDWnl3dXBrN3NqWXVYOXJWdTZ5eFBj?oc=5",
       "source": "ｄメニューニュース",
       "genre": "vocaloid",
       "published_at": "2026-12-27T17:03:00+09:00",
-      "age_days": 0,
+      "age_days": 1,
       "score": 9.0,
-      "summary": "初音ミクを含む豪華コラボ曲が再生回数を950万回突破し大反響"
+      "summary": "マックの「ティロリミックス2026」が初音ミクらとコラボし、再生回数が950万回を突破した。"
     },
     {
-      "title": "回答だけのAIは卒業…資料もWebサイトも即完成、Google「Antigravity」活用術5選",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ONTlxSUdwZXVtV2RfR001djl3THBxT1ZqQUtBbGZoZDVkV1pZQTJtbGhpMFhrcWcxR2VPbDJtRks3Rk1vOHNQVXNScWFiQVhIRF9n?oc=5",
-      "source": "ビジネス+IT",
+      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔Ⅱ『押忍-Os-』の全編生成AI活用MVを制作",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tWkh3R013QmE3NU5LamhWVmdFVUxzWTJ2R1ROWmtyMGtzb0R3TldkVTRIYXhBRUhyWjJ3aDhtbkNaSnNtQnJHNUxsRUdlSFRfT2RCXzhtSFEwV0lnNmhOOXlUMA?oc=5",
+      "source": "東京報道新聞",
       "genre": "ai",
-      "published_at": "2026-12-27T06:10:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "Google「Antigravity」を活用し、資料やWebサイトなどを即座に完成させる術。"
-    },
-    {
-      "title": "生成AIを使ったゲームは嫌われるのか｜Steamのレビュー50万件超を分析した研究",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qMy02cl9UV2NSTmhWazllQW5mU1hKV0E4N3NtQWl3aGY5NUNVZUdBMGZWdzJlckVwVXI2TVExcFZVMFlUWXMtVDVBdXhUcnlVOFc0?oc=5",
-      "source": "innovaTopia",
-      "genre": "ai",
-      "published_at": "2026-12-27T14:04:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "Steam 調査で生成 AI ゲームが評価されにくい傾向にあることが判明。"
-    },
-    {
-      "title": "AI生成の多段階攻撃、「PaperCut」を修正版の公開前から標的に ネット遮断を要請",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03WTlCSzQ0NUVob01oWjFiQ2lOSjBVWDcwQWdkLW1Vb1NPNmxJLUVzWjd1WE5DeEhZMHJvcXI1dzk0OG13c29uN0dhOWhIUlJ4Uzgw?oc=5",
-      "source": "ビジネス+IT",
-      "genre": "ai",
-      "published_at": "2026-12-27T15:45:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "AI生成技術を用いた多段階攻撃により、セキュリティ対策が要請される"
-    },
-    {
-      "title": "中国のAI利用量、3年で1万倍に急増",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0WXNtaURDQ2ptaEh2VXNVcmxpUWNid0xSRlFqS0thcVlBME9sNXdvVGNRZDc4U0lTUmkxRERFYWxndE1LMHhuSnJqSlA4TTA?oc=5",
-      "source": "매일경제",
-      "genre": "ai",
-      "published_at": "2026-12-27T17:12:27+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "中国のAI利用量が3年で驚異的に1万倍に急増したと報じられる"
-    },
-    {
-      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-27T08:00:00+09:00",
-      "age_days": 0,
-      "score": 7.0,
-      "summary": "AI時代において、インフラエンジニアに求められる技術力や役割について考察。"
-    },
-    {
-      "title": "蔚山大学校の学部生、世界3大AI学会で論文発表へ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KaG1PNFlqZHp6TUR3c2c2ZVMxYmo2dEthb2E4bkx3aE5hTHFGOVRsSDNRMGRGdHB1d1ZxQVJPNHV0Vml4ZEd3Z25aQQ?oc=5",
-      "source": "매일경제",
-      "genre": "ai",
-      "published_at": "2026-12-27T16:33:57+09:00",
-      "age_days": 0,
-      "score": 7.0,
-      "summary": "韓国蔚山大学校の学部生が世界3大AI学会で論文を発表へ"
-    },
-    {
-      "title": "地方36県で50％が生成AIを週1回以上利用。勤務先が推奨している人では82％、推奨なしは48％【ノウンズ株式会社調べ】",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6LUJLNHBxcUJ6Sjc3bXJYc2lIWmZHNlB0SUZKcV9RRXlJZEtxMEluXzg5OFVWaDQybVdfOExWRkRheVgzNmdEZVR2UGRHTHJwVG14MVlhcldjeklNR192ZUpTenFsWkRVd0lVS3NiOUplamwx?oc=5",
-      "source": "Excite エキサイト",
-      "genre": "ai",
-      "published_at": "2026-12-27T04:10:00+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "地方36県で生成AI利用が週1回以上、勤務先推奨影響も大きい調査結果"
+      "published_at": "2026-12-27T18:00:11+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "聖飢魔ⅡのMVが全編生成AIで制作される。"
     },
     {
       "title": "「氷まで緑色」「ゼリーのようなツヤ」ケンタッキーが商品画像に生成AIを使用→「不自然すぎる」とSNSで波紋が広がったワケ",
@@ -143,9 +163,9 @@
       "source": "Yahoo!ニュース",
       "genre": "ai",
       "published_at": "2026-12-27T05:50:28+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "ケンタッキーが生成AIで不自然な商品画像を作成しSNSで波紋を呼んだ。"
+      "age_days": 1,
+      "score": 8.0,
+      "summary": "ケンタッキーが生成AIで不自然な画像を作成しSNSで批判された事件です。"
     },
     {
       "title": "【閲覧注意】「輪」の冷やしうどん、怪物パフェ…狂気のVRChatワールド「生成AIフードコート」レビュー",
@@ -153,49 +173,49 @@
       "source": "メタカル最前線",
       "genre": "ai",
       "published_at": "2026-12-27T18:00:00+09:00",
-      "age_days": 0,
+      "age_days": 1,
+      "score": 8.0,
+      "summary": "VRChat内で生成AIフードコートが話題に。"
+    },
+    {
+      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-27T08:00:00+09:00",
+      "age_days": 1,
       "score": 6.0,
-      "summary": "VRChat内で生成AIで作られた怪奇料理が話題のフードコートレビュー"
+      "summary": "AI時代においてインフラエンジニアに求められる役割について解説します。"
     },
     {
-      "title": "CU、生成AIで商品推薦や在庫照会 外部基盤と連携",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93aEc3ZTRjOXU5aGRpUjB0VzBTczBoalBSOEVYRl8taGUyOEF1dkpWV1JiWnN2MWZwSFdNVHlGVWlIZU01QktobzFIZTVlY1JHTlJhaUE5cHJyN0lFZngyZW1GNTlOdjB3S2VaZVdVOC1rbVdQRS1HNzFuaFl6TWPSAZMBQVVfeXFMUENzbVBnQW9fQnhnS3JxQmtCMEQxQ1IwLUtrbzBEVm1Ha0lncTQ1NVNub2MtU005NWNLMTlPOWcyaFZtc3dVTEZTZVExM3VGZGdPSmgtNEc3UlFHVzJWSnViaW1lY0t5Yk00aU9SeEpIR2Q1YlIwVjRSUS1VNGludlFDUTQyLTZaSWxhUEt3NVRSZlFB?oc=5",
-      "source": "Chosunbiz",
+      "title": "生成AIを使ったゲームは嫌われるのか｜Steamのレビュー50万件超を分析した研究",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qMy02cl9UV2NSTmhWazllQW5mU1hKV0E4N3NtQWl3aGY5NUNVZUdBMGZWdzJlckVwVXI2TVExcFZVMFlUWXMtVDVBdXhUcnlVOFc0?oc=5",
+      "source": "innovaTopia",
       "genre": "ai",
-      "published_at": "2026-12-27T13:32:00+09:00",
-      "age_days": 0,
-      "score": 5.0,
-      "summary": "CU が生成 AI を活用し、商品推薦や在庫照会機能を強化した。"
+      "published_at": "2026-12-27T14:04:00+09:00",
+      "age_days": 1,
+      "score": 6.0,
+      "summary": "Steamレビュー50万件超を分析し、生成AIを使ったゲームが嫌われる傾向があるか調査した。"
     },
     {
-      "title": "北朝鮮ハッカー 生成AIで知人装い暗号資産を奪取 (2026年12月27日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mU3ZYSFJVM1RZTGdFTkhXVzgyVHRFdWYzSjBLLTk3NFl0aU5rS3Z6QkJKYlFSM195eGQxTXJnaDFONndYQkxESGpKY1ZtNzZSSjZvbnFFazNyZHg5Y0E?oc=5",
-      "source": "ライブドアニュース",
+      "title": "生成AIと暮らしに関する道民意識調査 主な質問と回答",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yM0hPQXlkeW9MNFJOVlJ5alRiUzExNEFFcjl0UTlyRlZQMFg2c3lXem42Q1l6U0F0amU4X2Rnd1A0UnR3dkxMMFVGcFhLV0Fna2paektZaHdDZw?oc=5",
+      "source": "北海道新聞デジタル",
       "genre": "ai",
-      "published_at": "2026-12-27T09:25:28+09:00",
-      "age_days": 0,
+      "published_at": "2026-12-27T11:00:00+09:00",
+      "age_days": 1,
       "score": 4.0,
-      "summary": "北朝鮮ハッカーが生成AIで偽装し、暗号資産を奪取した事件について。"
+      "summary": "生成AIと暮らしに関する道民意識調査の結果をまとめた記事です。"
     },
     {
-      "title": "試験のカンニングや欠席届偽造でAI悪用が急増 米韓が管理強化",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFMWlva0xrWnZtMUhGRENDT1ZQSVVJRVlUZmlyNURlOF94V0xrWkhZUGc1V2s0aGItVzZVZTdwTi15Rm04Z0tSRlo3QmRKRmdqWFHSAVRBVV95cUxNQUEyVmRpMjhmdm9CSlF6d3VvU2ZjcXV5OHNrTWYtcWxFM01iM2NGT2NQUGN5YmFqajE3M2ljRlhlMFg1QUhhTTU3dWdYQjN2OElhc3M?oc=5",
-      "source": "AFPBB News",
+      "title": "生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始｜嗣江建栄",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Dc05EaTYxemdRUnlDMFA1Nm1aaFlfVHQxSjdCSkZuVDZsa2I4ZWJETU95UkRoemptNEZWamtzYXhxWUt4cmN4Y0R4ZE1VeHB0Q0NtMFhkWldmS2hPbmluMkpJRXdFZVk?oc=5",
+      "source": "JIJICO",
       "genre": "ai",
-      "published_at": "2026-12-27T15:11:55+09:00",
-      "age_days": 0,
+      "published_at": "2026-12-27T17:55:09+09:00",
+      "age_days": 1,
       "score": 4.0,
-      "summary": "米韓が試験カンニング防止のため、AI悪用対策を強化する方針を発表。"
-    },
-    {
-      "title": "中国の届け出済み生成AIサービスが10月時点で1245件に",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oRWJXcExHNXRQSlUyN3c5SWVzT0hTTnhkc0dCMnF1bEdFNDhQaVJ2S08wQnpidlMxcVgxcjM3cjBFWEhIQ0lKdkZlZUVqNVRuYmfSAVRBVV95cUxNVGZINFdxM24tem4xUkZjWVNVWFppOHJFMVdMdmEzRDB0djN1NEpjdklhd1lEMTFqc3BJa21Uek9sQXZIMTF2MWN6S0tzU1Q1OXVmUjI?oc=5",
-      "source": "AFPBB News",
-      "genre": "ai",
-      "published_at": "2026-12-27T14:21:51+09:00",
-      "age_days": 0,
-      "score": 3.0,
-      "summary": "中国の生成 AI サービス登録数が 10 月時点で 1245 件に達した。"
+      "summary": "牛久愛和総合病院で生成AIによる画像診断報告書作成支援の実証実験が開始された。"
     },
     {
       "title": "初音ミクの“ロイツマ”が日清焼そばU.F.O.と出会い、39分のDJ MIXに！ ボカロP・なみぐるが語るプロデュースの舞台裏",
@@ -203,9 +223,9 @@
       "source": "ニコニコニュース",
       "genre": "vocaloid",
       "published_at": "2026-12-26T01:19:52+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "ボカロPなみぐるが語る初音ミク×日清焼そばU.F.O.プロデュース舞台裏"
+      "age_days": 2,
+      "score": 10.0,
+      "summary": "ボカロP・なみぐるが語る、ロイツマと日清焼そばU.F.O.のDJ MIX制作秘話です。"
     },
     {
       "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』「まるで二重振り子のセカイ！」をリズムゲーム楽曲として追加！",
@@ -213,29 +233,9 @@
       "source": "PR TIMES",
       "genre": "vocaloid",
       "published_at": "2026-12-26T16:48:19+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "プロジェクトセカイに二重振り子のリズムゲーム楽曲として初音ミク追加"
-    },
-    {
-      "title": "『初音ミク』×『日清焼そばU.F.O.』公募作品をつないだDJMIX動画が公開。湯切りプレート付きセットはオンライン限定3,939セット・税込3,000円",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12OHcyTEZ1OFlTTm5HRjlDVW82b04wWjRaZXoxUXR4T2JoZEhMWUpwaWpaYzhpVWpEQXJYcmtoQjVWblQ3enF0aE0yUW9CckJYNGVhY21RYWF4ZWVYX1RQcUhzY0FUMW9uSWc?oc=5",
-      "source": "AppBank",
-      "genre": "vocaloid",
-      "published_at": "2026-12-26T11:10:00+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "初音ミクと日清焼そばU.F.O.コラボDJMIX動画公開、限定セット販売も"
-    },
-    {
-      "title": "ネット最大のボカロイベント【The VOCALOID Collection～2027 Winter～】詳細発表～『プロセカ』とのコラボが実施決定、名曲24曲のStemデータを配布～",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDc2F4WW9xQTNjMXZLN0l1Q1J1WUt3a1RDYllhb0Jyc2k0Z1hha0xFTFVFWms4RFJnM21fa3V4WUtER3lUcDNBOGRBZVNGd3cwM0c2MjA0WGR2aDVfNE9qN281WjloZGdwdS1r?oc=5",
-      "source": "PR TIMES",
-      "genre": "vocaloid",
-      "published_at": "2026-12-25T12:00:02+09:00",
       "age_days": 2,
       "score": 9.0,
-      "summary": "ボカロイベント『The VOCALOID Collection～2027 Winter～』詳細発表。"
+      "summary": "『プロジェクトセカイ』に初音ミクによる新楽曲「二重振り子のセカイ」が追加されました。"
     }
   ]
 }
