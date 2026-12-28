@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T22:47:24.904857+09:00",
+  "updated_at": "2026-12-28T23:02:15.475660+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 53.2,
+  "temp_c": 55.4,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,21 +10,21 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 168681,
+  "uptime_sec": 169572,
   "load": [
-    0.03,
-    0.12,
-    0.25
+    0.65,
+    0.88,
+    0.62
   ],
   "mem": {
-    "used_mb": 524,
+    "used_mb": 547,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.7
   },
-  "freq_mhz": 1600,
+  "freq_mhz": 2000,
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
@@ -49,8 +49,8 @@
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-28T22:45:39+09:00",
-      "next_run": "2026-12-28T23:00:48+09:00"
+      "last_run": "2026-12-28T23:00:55+09:00",
+      "next_run": "2026-12-28T23:15:57+09:00"
     },
     {
       "name": "backup",
@@ -61,7 +61,7 @@
     {
       "name": "intrusion-watch",
       "last_result": "ok",
-      "last_run": "2026-12-28T22:44:15+09:00",
+      "last_run": "2026-12-28T23:00:40+09:00",
       "next_run": null
     }
   ],
@@ -90,14 +90,14 @@
   ],
   "intrusion_watch": {
     "status": "alert",
-    "last_check": "2026-12-28T22:44:15.486544+09:00",
+    "last_check": "2026-12-28T23:00:41.023510+09:00",
     "alerts_24h": 1,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
     "recent_alert_types": [
       "auth-config-changed"
     ],
-    "ssh_logins_24h": 500,
+    "ssh_logins_24h": 497,
     "watched_files": 19
   }
 }
