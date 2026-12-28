@@ -1,72 +1,43 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T07:31:26.656715+09:00",
+  "generated_at": "2026-12-28T18:31:30.837214+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 5,
-  "elapsed_sec": 653.3,
+  "elapsed_sec": 695.2,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 4
+      "kept": 16
     },
     {
       "name": "Google News (生成AI)",
       "ok": true,
-      "fetched": 100,
-      "kept": 40
+      "fetched": 102,
+      "kept": 85
     },
     {
       "name": "Impress Watch",
       "ok": true,
       "fetched": 20,
-      "kept": 0
+      "kept": 1
     },
     {
       "name": "Google News (初音ミク)",
       "ok": true,
       "fetched": 100,
-      "kept": 4
+      "kept": 3
     },
     {
       "name": "Google News (ボーカロイド)",
-      "ok": true,
-      "fetched": 100,
-      "kept": 0
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AD%E3%82%A4%E3%83%89&hl=ja&gl=JP&ceid=JP:ja'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
     }
   ],
   "items": [
-    {
-      "title": "音声を字幕化＆リアルタイム翻訳するAIツール「OverlaySubs」【生成AIストリーム】",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yNndxRXF6cnQ0aElZdERqaUJtMHNkMk5La0p6WklXS3gzcFVRV1Vzb0xubVNOV19SZXp2NVVIMXdqc1hhWlZPdGtIZmNzdElPa0stdWlQRFZiZjM2NWE0dFhuQ09xSTBSbFF1bG1kaWtVR2dqc1BZ?oc=5",
-      "source": "窓の杜",
-      "genre": "ai",
-      "published_at": "2026-12-28T06:55:00+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "音声を字幕化・翻訳する AI ツール「OverlaySubs」の最新機能紹介"
-    },
-    {
-      "title": "2027年、ホワイトカラーに迫る「次の衝撃」…AIエージェント革命で教育はどう変わる？",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MSmRFVExaTFBKbXlpLWtmclNqdktDR0wyRXAtYVFWQmstWjZsdjdNZVJNalZCUHF0Yng3eTA2RHRNYkQzQWl4b01pZENYVWs?oc=5",
-      "source": "ビジネス+IT",
-      "genre": "ai",
-      "published_at": "2026-12-28T06:30:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "2027年のAIエージェント革命が教育に与える影響とホワイトカラーへの衝撃について。"
-    },
-    {
-      "title": "AI×想像⼒でオリジナルキャラクターを創造「U25 AIイマジネーショ ンコンテスト」初開催〜⽇本⼯学院",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LQ1pocmIwcWlfRi10SFBNTG4zM294MzNLUXRkcHEyN3dTeTNpQm1hWDhIaG9IS3ZYZ1ZoYjlPcEY3OEFRamIzaTNjQmNZNDQxZ3BF?oc=5",
-      "source": "教育家庭新聞社",
-      "genre": "ai",
-      "published_at": "2026-12-28T07:10:40+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "日本工学院がAIと想像力でオリジナルキャラクターを創造するコンテストを開催"
-    },
     {
       "title": "AIが書き、直す時代に「人が手放してはいけないもの」――なぜ“ループの上”に立つのか",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news006.html",
@@ -74,158 +45,188 @@
       "genre": "ai",
       "published_at": "2026-12-28T05:00:00+09:00",
       "age_days": 0,
-      "score": 7.0,
-      "summary": "AIがコードを書き直す時代において、人が手放してはいけない3つの役割と企業対策。"
+      "score": 9.0,
+      "summary": "AIがコードを書き直す時代、人が手放してはいけない3つの役割とは？"
     },
     {
-      "title": "生成AIに慣れた今だからこそ確認したい活用の基本ルール （横須賀輝尚 経営コンサルタント） : シェアーズカフェ・オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vMzNmZmk5VVdIQk5yM0NtOGF3RUxXdlEySFQ5VkZtT1NBeXo4ZmdseE45SVRrcXFFekln?oc=5",
+      "title": "なぜ「Linux」は世界を変えられたのか？ 誕生から35年、その進化と未来",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news028.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T08:30:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "Linuxの35年間の進化と、AI時代における変革や未来について解説。"
+    },
+    {
+      "title": "初代スーパーマリオを56.8秒でクリア判定。Claudeで開発のエミュレーター「ratnes」が理論上の限界タイムを数学的に証明？（生成AIクローズアップ）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UUlvVWh5c0E5RXNRNEMzYlM0cEE2Wm1tekJLVUpQOWNTamRrOE14Q0MyNFhEbzMzakkxTGh4R0xudlJKakNlV2FjME05dThxLVdHLV9ZZW5pVVNNakZVV2RQTTV1WDA?oc=5",
+      "source": "テクノエッジ TechnoEdge",
+      "genre": "ai",
+      "published_at": "2026-12-28T11:30:32+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "Claudeで開発の「ratnes」が初代スーパーマリオを56.8秒でクリア。"
+    },
+    {
+      "title": "「今や私の主治医はドクター・チャット」…健康情報を探す人の3人に1人が生成AIを利用",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90NHFCY21qTXQ5a1lLZkU2TGZ2WVRqZ3RxOUlwQnU3b2ZsajJJS0pIWHdxY3pEcEt4RjgxUFIxMzdnRmNBUmR1eVdxMWhIMnpOZEE?oc=5",
+      "source": "매일경제",
+      "genre": "ai",
+      "published_at": "2026-12-28T16:48:01+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "健康情報検索で生成AIを利用する人の割合を示す記事。"
+    },
+    {
+      "title": "対話型生成AIへの依存傾向 「道具的依存」「関係的依存」の2側面から測定する心理尺度の日本語版を開発 関西大学と北海学園大学",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yRkFsWHRRVHlYandSeUxVVHhGbVNyS2h4N1B5UnF2U1FJeEN2bktETGxVMWd3LXJFcjBDcjVnTlN1Wld0cGRN?oc=5",
+      "source": "大学ジャーナルオンライン",
+      "genre": "ai",
+      "published_at": "2026-12-28T17:05:54+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "対話型生成AIへの依存傾向を測る心理尺度の開発。"
+    },
+    {
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "AIがエンジニアの仕事をどう変えるか、注目すべき10本の記事をランキングで紹介。"
+    },
+    {
+      "title": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news027.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T08:15:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "Linuxのroot権限を偽の返事で奪える脆弱性「FakeReply」の解説。"
+    },
+    {
+      "title": "「70代でも働いて」――AI時代にあえて「40代以上のエンジニア」を欲しがる企業の狙い",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news034.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T09:00:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "AI時代、40代以上のエンジニアを求めている企業の狙いについて解説する記事。"
+    },
+    {
+      "title": "「形式手法を知らない」エンジニアでもAI生成コードに数学的証明――証明駆動開発ツールキット「PDD Kit」公開",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news033.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T09:45:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "Microsoft Researchの「PDD Kit」で形式手法知らずでも数学的証明可能。"
+    },
+    {
+      "title": "iCADで有機的な曲面は作れるのか？ 生成AI-Claudeと挑戦してみた！｜小原 照記（テルえもん）",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GaDZZc2VEUEtRdHpNZnBMMVdaTW1zYmZpS0hPenBpNTNUOGZMMjBuR2M2Uy1uZ1BLZ2tN?oc=5",
       "source": "Howl.link",
       "genre": "ai",
-      "published_at": "2026-12-28T06:30:24+09:00",
+      "published_at": "2026-12-28T13:32:25+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "テルえもんが生成AI Claudeを使ってiCADの有機的な曲面作成を試みた。"
+    },
+    {
+      "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査（ケータイ Watch）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5seTlWVjdEbUNzZWpBd0YwR0tBcUU4Y1hqWXBzZUp2bUxobGZNS0xsYTMzNjZ6VjU4SGRWTGJaNlMyR1lVMGp4aFdseVNOS0hhZ2NGT2phelNaUkVNOWJ4QTh5bFRfcHZrZGEyenhaSUpvbE5pRmo3Y1E0QjRINTg?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-28T17:22:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "生成AIの有料版利用状況を示すドコモの調査結果。"
+    },
+    {
+      "title": "OSSの「AIペンテストツール」6選を徹底比較 実運用で直面する限界も紹介",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news024.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T07:45:00+09:00",
       "age_days": 0,
       "score": 7.0,
-      "summary": "経営コンサルタントによる、慣れた今こそ確認すべき生成AI活用基本ルールの解説記事。"
+      "summary": "OSSのAIペネトレーションテストツール6選を実運用の限界まで徹底比較。"
     },
     {
-      "title": "「AIが、AIを育てる」当たり前になった生成AIとの未来 有識者「活用法を誤れば、誰でも悪用できる」問われる生成AIとの「向き合い方」（テレビ高知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01dDllMWs0dEpVUWtrXy11MHhGaDJHTGMzXzVYTEdPM0dNTExXejFDdWN0djhrRjZhcVR3RXYtdkltVWZ5NTJwVE5yM1B0WkQzbWRUODhaQTB4Z1FYWnc0ZEtFMjl3VkdHa0lvd2pESUtpSmFRaERXQ3BCYW95WHc?oc=5",
-      "source": "Yahoo!ニュース",
+      "title": "お名前.com デスクトップクラウド再開断念でサービス終了 データは“原則返却不可”",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news025.html",
+      "source": "ITmedia AI+",
       "genre": "ai",
-      "published_at": "2026-12-28T06:07:16+09:00",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "不正アクセスによりお名前.comのクラウドサービスが終了したニュース。"
+    },
+    {
+      "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "政府職員向け国会答弁作成支援AIアプリが2027年本格提供開始。"
+    },
+    {
+      "title": "Claude、GPT-6 Luna、Starlink――2026年インターネットの「勝者」は？ Cloudflare通信量分析レポート",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news039.html",
+      "source": "ITmedia AI+",
+      "genre": "ai",
+      "published_at": "2026-12-28T17:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "2026年のインターネット動向とAIエージェントの台頭分析。"
+    },
+    {
+      "title": "日経225企業のAI活用、生成AIの本番運用は149社。AIエージェントの本番運用は18社",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44c3FxNmY2U1pCb0Fldy1IOTRZYV81cUNSaHZsR0lsdDBQcmNRSGxTWE1RYk1zXzhyMGRNWk01RFBseTlXWGRDa0UyMDd6bUxpdDU1bjZtRVVERi1lZGt1Y1lrZExmUFg1?oc=5",
+      "source": "AIsmiley",
+      "genre": "ai",
+      "published_at": "2026-12-28T12:02:30+09:00",
       "age_days": 0,
       "score": 6.0,
-      "summary": "有識者が指摘する、誤った活用の危険性と生成AIとの正しい向き合い方について。"
+      "summary": "日経225企業の生成AI本番運用が149社に達し、AIエージェントは18社。"
     },
     {
-      "title": "文部科学省、生成AIガイドライン（改定素案）を公表 事業者向けや教科ごとの留意点も明記（こどもとIT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VWpLZURmV2tlYWJaR3dNLTNFVkloR1FRc1FoNEk4RGJJUzNhdzZEbndqeDN6ZVVqd2pnNWZkX2RuR2NLeXhQTVg2dmtfVklDZzhtU2EyRFdOUGFHRzF3QS1YdXgtV1FUZXo4R0NrR2tfMkdZU1NXT2Z4b21Lelk?oc=5",
-      "source": "Yahoo!ニュース",
+      "title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTUHk0dndSalVwc3ZKSFduaDVhdzNtR2pBTUgyUks4aTV0RGtFcHY3b2FOOXF6VzRYUk9nMEx2MWpRWDdKZmRDM2VWd0habzFFMWw4YWhzUUJVc2o4VVV2MTN6ZGtyaktJT2VpUlZPdk40MjdsZUhWSA?oc=5",
+      "source": "窓の杜",
       "genre": "ai",
-      "published_at": "2026-12-28T06:39:38+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "文部科学省が生成AIガイドライン改定素案を公表し、事業者や教科別の留意点を明記。"
-    },
-    {
-      "title": "“原画展”告知で公式版権を生成AI加工、未監修でSNS投稿→描写の崩壊指摘 ヒロアカ展で中京テレビ謝罪（オタク総研）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdk1BMS1yR3dWWWRGc19YLVQ2c2Z2QzMxOF9mMWhDaVlnWXI4WTFKRDZrLWNleEF1QjltN2FhRzVQbXJqM19PSU1jbkx4cm1WcUxXbGVUa0dLNi1palM3Rm5YOWYtdGlxVFZvN3gyeWxLanJ4Vm4wWGpJaXBIb2c?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "ai",
-      "published_at": "2026-12-28T07:20:00+09:00",
-      "age_days": 0,
-      "score": 6.0,
-      "summary": "中京テレビ、公式版権原画を未監修で生成AI加工しSNS投稿した問題で謝罪"
-    },
-    {
-      "title": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaG5OQjVfTGlmZm13VVhXMFNvUkNzbHNWUWRsd2kwMUtwVFgtOEV3cGxWUGxiSTFZX1ZpQUJKMjNyd2tXWFVFSEhqTlFuTnBlZHU3NmJFNC15ZGhnaW9rTmx2ek1BUTJUNmZuX3dQaEowZl9RUTgwUmttOGxwVkU?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "ai",
-      "published_at": "2026-12-28T07:01:55+09:00",
+      "published_at": "2026-12-28T09:03:00+09:00",
       "age_days": 0,
       "score": 5.0,
-      "summary": "Google、Gemini 4 の暗号解読リスク対策を強化し AI 進歩に対応"
+      "summary": "GoogleがGemini活用法を大学生と合同で無償公開した電子書籍。"
     },
     {
-      "title": "「結局、人がやるの？」AI導入後も忙しいコーポレート部門、“3つの壁”の突破口",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xYUZDbFJ0Y1JHbnRWU21mc2NBRlB2WWp4c1piZWRmaWh2b1NGdUtnYm5BNDIxb3ZHSGJ2XzVTNEFmUzNOcW40dGJ5UFZGNnM?oc=5",
-      "source": "ビジネス+IT",
-      "genre": "ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
+      "title": "【コスプレ】まるで実写版な「薬屋」猫猫が可愛すぎ！クールな美脚の『崩スタ』カフカなど「アコスタ池袋」美女レイヤー10選【写真45枚】 4枚目の写真・画像",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iV3I1bHkyVzlOaWJjYWhNQVIzd0phZURqQmxwRVFkSlFab3gwdi1fUXNOYU1WNTBWOUhCTmRodXZkcFIwQk16Y2ZSeVd3YjIzd1l2eVN5Q2pBaENlLUFOa1VZQlc0dWhWOGktU3hUWGlkbHZGZENV?oc=5",
+      "source": "インサイド",
+      "genre": "vocaloid",
+      "published_at": "2026-12-28T08:00:03+09:00",
       "age_days": 0,
-      "score": 4.0,
-      "summary": "AI 導入後も忙しいコーポレート部門が直面する課題と解決策について考察"
+      "score": 2.0,
+      "summary": "ボーカロイドや初音ミクとは直接関係のないコスプレ写真集記事。"
     },
     {
-      "title": "マック「ティロリミックス2026」が950万回再生突破！FRUITS ZIPPER×BABYMETAL×初音ミク×清春の豪華コラボに「神すぎる」「鳥肌」と大反響（東京バーゲンマニア）",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzb3NRV1dMRzA0QmV5OXd5bjhHMVRISl92YjQ2VmdoQWtLemdBVURmNVpTaFg5ZktaT1VrMjlZOW1EMDRJeHlYSHVMZXg4SFdLTUtPaFNYWVo5TGxLaWM3ZllDWnl3dXBrN3NqWXVYOXJWdTZ5eFBj?oc=5",
-      "source": "ｄメニューニュース",
+      "title": "マック「ティロリミックス2026」が950万回再生突破！FRUITS ZIPPER×BABYMETAL×初音ミク×清春の豪華コラボに「神すぎる」「鳥肌」と大反響",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01N25xbTZUa2p6MmVyZ2FrbWdWYmZ1V2lxQV9kNldiVVl1YzYtOE4za1JIeE5BTXk0NzFkYmZSdE44bVhWZHBvbTk4M19oNEtGVXI0?oc=5",
+      "source": "東京バーゲンマニア",
       "genre": "vocaloid",
       "published_at": "2026-12-27T17:03:00+09:00",
       "age_days": 1,
-      "score": 9.0,
-      "summary": "マックの「ティロリミックス2026」が初音ミクらとコラボし、再生回数が950万回を突破した。"
-    },
-    {
-      "title": "日本コロムビアグループ、魔暦28（2026）年12月17日（木）配信シングル聖飢魔Ⅱ『押忍-Os-』の全編生成AI活用MVを制作",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tWkh3R013QmE3NU5LamhWVmdFVUxzWTJ2R1ROWmtyMGtzb0R3TldkVTRIYXhBRUhyWjJ3aDhtbkNaSnNtQnJHNUxsRUdlSFRfT2RCXzhtSFEwV0lnNmhOOXlUMA?oc=5",
-      "source": "東京報道新聞",
-      "genre": "ai",
-      "published_at": "2026-12-27T18:00:11+09:00",
-      "age_days": 1,
-      "score": 9.0,
-      "summary": "聖飢魔ⅡのMVが全編生成AIで制作される。"
-    },
-    {
-      "title": "「氷まで緑色」「ゼリーのようなツヤ」ケンタッキーが商品画像に生成AIを使用→「不自然すぎる」とSNSで波紋が広がったワケ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTFiS2pfejN2Y01CV0J1RnVaTENlSnVsdklPMnotY2JMQW8yV1RJWHhsUHFqWUVFNzJKRlk2MC1IRFdTaUVsQkJfbUJuZmgwQkNHd1FZVk40VDIxaUZad21yN19oakVOVlZrbWNfZVY2V01keG80WkphVEExQ2tnUEVlWDUyR0JN?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "ai",
-      "published_at": "2026-12-27T05:50:28+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "ケンタッキーが生成AIで不自然な画像を作成しSNSで批判された事件です。"
-    },
-    {
-      "title": "【閲覧注意】「輪」の冷やしうどん、怪物パフェ…狂気のVRChatワールド「生成AIフードコート」レビュー",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5ejdiWFR4bDlReEUtQmhHa1hmVkFtTEJycXdSQnp2Zm5ZS1ZsT3BVOTNGcGxvRlVvQTluQ09acmZLUHJoY2RRTHo0Q0VhZw?oc=5",
-      "source": "メタカル最前線",
-      "genre": "ai",
-      "published_at": "2026-12-27T18:00:00+09:00",
-      "age_days": 1,
-      "score": 8.0,
-      "summary": "VRChat内で生成AIフードコートが話題に。"
-    },
-    {
-      "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/27/news004.html",
-      "source": "ITmedia AI+",
-      "genre": "ai",
-      "published_at": "2026-12-27T08:00:00+09:00",
-      "age_days": 1,
-      "score": 6.0,
-      "summary": "AI時代においてインフラエンジニアに求められる役割について解説します。"
-    },
-    {
-      "title": "生成AIを使ったゲームは嫌われるのか｜Steamのレビュー50万件超を分析した研究",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qMy02cl9UV2NSTmhWazllQW5mU1hKV0E4N3NtQWl3aGY5NUNVZUdBMGZWdzJlckVwVXI2TVExcFZVMFlUWXMtVDVBdXhUcnlVOFc0?oc=5",
-      "source": "innovaTopia",
-      "genre": "ai",
-      "published_at": "2026-12-27T14:04:00+09:00",
-      "age_days": 1,
-      "score": 6.0,
-      "summary": "Steamレビュー50万件超を分析し、生成AIを使ったゲームが嫌われる傾向があるか調査した。"
-    },
-    {
-      "title": "生成AIと暮らしに関する道民意識調査 主な質問と回答",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yM0hPQXlkeW9MNFJOVlJ5alRiUzExNEFFcjl0UTlyRlZQMFg2c3lXem42Q1l6U0F0amU4X2Rnd1A0UnR3dkxMMFVGcFhLV0Fna2paektZaHdDZw?oc=5",
-      "source": "北海道新聞デジタル",
-      "genre": "ai",
-      "published_at": "2026-12-27T11:00:00+09:00",
-      "age_days": 1,
-      "score": 4.0,
-      "summary": "生成AIと暮らしに関する道民意識調査の結果をまとめた記事です。"
-    },
-    {
-      "title": "生成AIで画像診断報告書の作成を支援牛久愛和総合病院で実証実験開始｜嗣江建栄",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Dc05EaTYxemdRUnlDMFA1Nm1aaFlfVHQxSjdCSkZuVDZsa2I4ZWJETU95UkRoemptNEZWamtzYXhxWUt4cmN4Y0R4ZE1VeHB0Q0NtMFhkWldmS2hPbmluMkpJRXdFZVk?oc=5",
-      "source": "JIJICO",
-      "genre": "ai",
-      "published_at": "2026-12-27T17:55:09+09:00",
-      "age_days": 1,
-      "score": 4.0,
-      "summary": "牛久愛和総合病院で生成AIによる画像診断報告書作成支援の実証実験が開始された。"
-    },
-    {
-      "title": "初音ミクの“ロイツマ”が日清焼そばU.F.O.と出会い、39分のDJ MIXに！ ボカロP・なみぐるが語るプロデュースの舞台裏",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbkxpVE40RlQ5aUZGaERsMUI2N2ExRUJhU0xSNnFWMmVkcDVINlRxZG9NcnFRMnpOMmJGdGtCYVV6bkd0NlRZeVNieWJybHkxOFBFRQ?oc=5",
-      "source": "ニコニコニュース",
-      "genre": "vocaloid",
-      "published_at": "2026-12-26T01:19:52+09:00",
-      "age_days": 2,
       "score": 10.0,
-      "summary": "ボカロP・なみぐるが語る、ロイツマと日清焼そばU.F.O.のDJ MIX制作秘話です。"
+      "summary": "初音ミク×清春コラボの「ティロリミックス2026」が950万回再生を突破。"
     },
     {
       "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』「まるで二重振り子のセカイ！」をリズムゲーム楽曲として追加！",
@@ -235,7 +236,7 @@
       "published_at": "2026-12-26T16:48:19+09:00",
       "age_days": 2,
       "score": 9.0,
-      "summary": "『プロジェクトセカイ』に初音ミクによる新楽曲「二重振り子のセカイ」が追加されました。"
+      "summary": "『プロジェクトセカイ』に初音ミク参加楽曲「二重振り子のセカイ」追加。"
     }
   ]
 }
