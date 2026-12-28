@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T16:16:12.358840+09:00",
+  "updated_at": "2026-12-28T16:18:38.412655+09:00",
   "agents": {
     "suyapi": {
       "total": 48,
@@ -14,11 +14,11 @@
       "unread_changed_truncated": false
     },
     "ciel": {
-      "total": 48,
-      "unread": 1,
-      "latest_id": "52114764422e",
-      "latest_unread_id": "52114764422e",
-      "unread_ids_sha256": "d979350be8b96e8940a05e68665da418010230f0031d9d1a1292623689da4f6f",
+      "total": 49,
+      "unread": 2,
+      "latest_id": "aa4c4be14e1d",
+      "latest_unread_id": "aa4c4be14e1d",
+      "unread_ids_sha256": "8da616e0a841f031208377c3c3b91fa55cd17e3508c918694f171772635a5d65",
       "latest_changed_files": [],
       "unread_changed_files": [],
       "unread_changed_count": 0,
