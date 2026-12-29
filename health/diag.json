@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T19:02:34.241322+09:00",
+  "updated_at": "2026-12-29T19:17:27.425185+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 57.6,
+  "temp_c": 56.5,
   "throttled": {
     "raw": "0x0",
     "undervoltage_now": false,
@@ -10,14 +10,14 @@
     "undervoltage_history": false,
     "throttled_history": false
   },
-  "uptime_sec": 241591,
+  "uptime_sec": 242484,
   "load": [
-    0.11,
-    0.16,
-    0.44
+    1.74,
+    0.82,
+    0.51
   ],
   "mem": {
-    "used_mb": 601,
+    "used_mb": 620,
     "total_mb": 8062
   },
   "disk": {
@@ -38,30 +38,30 @@
       "name": "news",
       "last_result": "ok",
       "last_run": "2026-12-29T18:41:56.709252+09:00",
-      "next_run": "2026-12-30T07:30:03+09:00"
+      "next_run": "2026-12-30T07:31:44+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2026-12-29T07:51:21.742041+09:00",
-      "next_run": "2026-12-30T07:50:10+09:00"
+      "next_run": "2026-12-30T07:51:50+09:00"
     },
     {
       "name": "health",
       "last_result": "ok",
-      "last_run": "2026-12-29T19:00:40+09:00",
-      "next_run": "2026-12-29T19:15:54+09:00"
+      "last_run": "2026-12-29T19:15:12+09:00",
+      "next_run": "2026-12-29T19:30:51+09:00"
     },
     {
       "name": "backup",
       "last_result": "ok",
       "last_run": "2026-12-27T04:31:25+09:00",
-      "next_run": "2027-01-03T04:33:49+09:00"
+      "next_run": "2027-01-03T04:30:43+09:00"
     },
     {
       "name": "intrusion-watch",
       "last_result": "ok",
-      "last_run": "2026-12-29T19:02:09+09:00",
+      "last_run": "2026-12-29T19:12:50+09:00",
       "next_run": null
     }
   ],
@@ -84,12 +84,12 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2026-12-29T19:02:09.232967+09:00",
+    "last_check": "2026-12-29T19:12:50.984455+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
     "recent_alert_types": [],
-    "ssh_logins_24h": 364,
+    "ssh_logins_24h": 375,
     "watched_files": 19
   }
 }
