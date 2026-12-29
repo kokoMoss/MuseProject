@@ -1,161 +1,181 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T18:30:54.239248+09:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:30:22.472191+09:00",
   "model": "qwen3.5:4b",
   "llm_calls": 5,
-  "elapsed_sec": 662.5,
+  "elapsed_sec": 642.0,
   "sources": [
     {
       "name": "ITmedia AI+",
       "ok": true,
       "fetched": 30,
-      "kept": 15
+      "kept": 14
     },
     {
       "name": "Google News (生成AI)",
       "ok": true,
       "fetched": 102,
-      "kept": 82
+      "kept": 84
     },
     {
       "name": "Impress Watch",
       "ok": true,
       "fetched": 20,
-      "kept": 2
+      "kept": 3
     },
     {
       "name": "Google News (初音ミク)",
       "ok": true,
       "fetched": 100,
-      "kept": 12
+      "kept": 10
     },
     {
       "name": "Google News (ボーカロイド)",
       "ok": true,
       "fetched": 100,
-      "kept": 3
+      "kept": 4
     }
   ],
   "items": [
+    {
+      "title": "アンソロピック、Claude Desktopの端末検査は10％未満で実施 期間と収集項目を公表",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WUnk4SzVGYlJuMEV2UDI2NW5BX2gwRV9RWldtUC1fa3htRTF1MTZUbnl2U2dNSlVVZ2FzMklZa2p5TWFENklwbjkyc1ljNjFQSC1Z?oc=5",
+      "source": "ビジネス+IT",
+      "genre": "ai",
+      "published_at": "2026-12-30T02:43:00+09:00",
+      "age_days": 0,
+      "score": 10.0,
+      "summary": "Claude Desktopの端末検査が極端に低率で実施され、収集項目も公表された最新動向。"
+    },
+    {
+      "title": "北朝鮮、今年の仮想資産窃取額が過去最高の69.5億ドル 生成AIがハッカーを高度化",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00TTVTeEtURFhZY3RERTU3QTNZTW0xVlJYQmk2SVlMS01IUHcxLUpHQzVEV0NqOHdGMjJoSGktMFdaOXJVWXIwbEFVczE5LTJtbXhadEttUmpNcG9ETHp5WVVRdTk2amZPd0thMEtldFhsREwx?oc=5",
+      "source": "BigGo ファイナンス",
+      "genre": "ai",
+      "published_at": "2026-12-30T03:15:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "生成AIがハッカーの能力を高度化し、北朝鮮による仮想資産窃取額を過去最高に押し上げている。"
+    },
+    {
+      "title": "VRChatがAI生成アバター販売を12月11日に禁止、1ヶ月半前はラベル導入を見送っていた",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10WGhNbjFDOTJHTFBtdEpBU2JMNW12QkhSVDlNZFJyeFhEWUZ5YXZIS21UUThCUl9UUUprVVZ6V0ptZw?oc=5",
+      "source": "shiritomo",
+      "genre": "ai",
+      "published_at": "2026-12-30T07:21:09+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "VRChatが12月11日にAI生成アバターの販売を禁止する方針を発表した。"
+    },
+    {
+      "title": "「4Gamer歌謡祭 2026」が開幕。アーティスト80組・約470名によるステージと一部出演者からのコメントをお届け",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NdXlyY01BQ2xxaFNnOV92alhNOEVlbEdBa3B6Zkx1MWFDOS0tVFBFNTlpc1hySU9ZYVhtVmN3SHJxSmlxZDNTSkNtd1JUbWF2ZHdQSDJXcXNIcmltNC1sU2dOVDNtdUlOLTNsS1NJWHBlVFU?oc=5",
+      "source": "4Gamer.net",
+      "genre": "vocaloid",
+      "published_at": "2026-12-30T00:00:00+09:00",
+      "age_days": 0,
+      "score": 9.0,
+      "summary": "4Gamer歌謡祭 2026」開幕。80組のアーティストによるステージとコメントをお届けします。"
+    },
+    {
+      "title": "《ニュース2026》急速に進む生成AI 買い物の決め手に、企業利用に差",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
+      "source": "繊研新聞",
+      "genre": "ai",
+      "published_at": "2026-12-30T06:30:00+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "生成AIが個人消費と企業利用において決定的な違いを生み出し加速している現状。"
+    },
+    {
+      "title": "生成AIジェミニのコード盗難 グーグルのシステムに攻撃（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02RHhKMUUzVklNaGIzcFZKbUZYVEhtYUFEU2VIalMtSEF0czNyUjdEY2p4cjdPWUdtY29qaVBIRDVLQmRmM2FJNUc1Y1pOM1JDelZxYVN4VHVJX3FTXzBLT2dCUTZsRUcxV2JBeGx5cXBOdnltVGYtTmRBLUZZbzQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-30T06:37:32+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "GoogleのGeminiにコード盗難攻撃があり、システムが攻め込まれたと報じられた。"
+    },
+    {
+      "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5",
+      "source": "美術手帖",
+      "genre": "ai",
+      "published_at": "2026-12-30T07:04:17+09:00",
+      "age_days": 0,
+      "score": 8.0,
+      "summary": "弁護士が生成AI時代におけるアーティストの権利と創作・模倣の境界線について解説。"
+    },
+    {
+      "title": "AI競争、メディアも飲み込む 26年読まれた連載企画",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFhua2NYZkxCWWZxRm81dkUzZERYbnZTMWtrWXlOYUZ5UFpNVGdPSEtGV3htenRJUE5OeTNTYnpMbkJzZW1JTEpncEl0a2lJcmJxUDByOGw4TFJFc1lDTURIWFhTeEJVY0tWamJmZnpJUlhKT2swdG42WGF5NGVraDhnZDc1ZklYcWFMZg?oc=5",
+      "source": "日本経済新聞",
+      "genre": "ai",
+      "published_at": "2026-12-30T05:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "メディア業界もAI競争に巻き込まれ、2026年読まれた連載企画でその影響を分析。"
+    },
+    {
+      "title": "2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xU2JEcldBTVkzTXJmRjB3U2VDQVlrUXh5dlRuMjQ1MWJFaEoteXEzZ2EyM3FXMkRjU045QXpXSDlFVThEX01yeEs4aEY5azU4c3dLS3YzREwzOVd1TnF5RjM5YWh1dURfN0hYU3NYa1Yydw?oc=5",
+      "source": "ITmedia",
+      "genre": "ai",
+      "published_at": "2026-12-30T07:00:00+09:00",
+      "age_days": 0,
+      "score": 7.0,
+      "summary": "2026年の生成AI進化を予測し、押さえておきたいポイントをまとめた記事。"
+    },
+    {
+      "title": "Entrust、企業向けAIエージェントにリアルタイムの制限を設けるためPlainIDを買収",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFd6X0tFaWYzV3FoVVdHNVlxdFdHd1JPMlBUNkpKaVo4YVlZdnViQkJtVElmZjROUjk1OWYxWHVXLU1mbE9ZUDNuZ1FQS1FGLXl4a2dwQmdpQ2x5alUzenk3TGtvUDNpRzVJNm5rR0FDWVR5LXhyYmJOY2NPRU95dnQweUlqVmQtWlpiVFRDT2FoUUhMdFBYcg?oc=5",
+      "source": "Unite.AI",
+      "genre": "ai",
+      "published_at": "2026-12-30T00:29:05+09:00",
+      "age_days": 0,
+      "score": 5.0,
+      "summary": "企業向けAIエージェントの制限強化のため、EntrustがPlainIDを買収しました。"
+    },
+    {
+      "title": "Sony Interactive Entertainment、AI学習に関する規約をユーザーに通知",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXlFVVBuQUFydUY5dW1IWDk0ektyajNmeGQ3Rmg2RDNDckNjRUJmb1NLNUVKdDRKRFh1S2RGU3FlQmpMNTBJSzFqSGpxaVc2VGZDV05fbUhTdWdWenAtejVnMjVTV01tdXR4ZkllYmZ4aWhaMGdSUW1CQXdyM3UxT3N3RDdRTV95aFNUR1p4OVRFU0VLM0E?oc=5",
+      "source": "Unite.AI",
+      "genre": "ai",
+      "published_at": "2026-12-30T01:52:04+09:00",
+      "age_days": 0,
+      "score": 4.0,
+      "summary": "ソニーインタラクティブエンタテインメントがAI学習に関する規約をユーザーに通知しました。"
+    },
+    {
+      "title": "AIに仕事を奪われる士業たち。税理士、行政書士、社労士が「お金の専門家」になるという新たな選択肢（横須賀輝尚 経営コンサルタント）（シェアーズカフェ・オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mbzJfVkxZWFE3dFV0aGlTQkJCeURMLVFSa2pGdF8tYUFrbUZLMUdkVjlLRFRTNnQtSHY0WnY4aXlzb3FqRUlCUUhtUVlqZVhrbFFiM2YtWjZHU2U2NjlrNmxEb2xPNzczV19VSjJvakx2WkV3c3BWOWl1M1Vnb0U?oc=5",
+      "source": "Yahoo!ニュース",
+      "genre": "ai",
+      "published_at": "2026-12-30T06:36:19+09:00",
+      "age_days": 0,
+      "score": 4.0,
+      "summary": "AIが士業の業務を変え、税理士らが「お金の専門家」として再定義されるという議論。"
+    },
+    {
+      "title": "AI時代のゾッとした話(2) 【漫画】「これはハズレな店かも…」昼休みに入った定食屋、メニューに感じた違和感",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rRnFWb05nLUlVRWlTR0VlUGxSYWdpVWdsQzNiSnZFdFB4Tm9HV2FWVTBJZHZ0YTdydjc2eUJtM09wbUdVMTVKa0VzeDVuWU4yM1o4?oc=5",
+      "source": "マイナビニュース",
+      "genre": "ai",
+      "published_at": "2026-12-30T07:03:15+09:00",
+      "age_days": 0,
+      "score": 3.0,
+      "summary": "漫画でAI時代の違和感を描いた作品だが、ボーカロイド関連は薄い。"
+    },
     {
       "title": "重音テトの根強い人気、海外ボカロPの台頭、商業化を巡る議論……2026年VOCALOIDシーンの多様化と課題",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5INHYzZnpOZ2wxcTJKbkwyd0IxY3lsZERtbXBQdlF2cnowSWprZWZ6NTdwNFd0OVljRi1LS095YlBOaHpGdkZxQ2RaWWk2WVRiSzUzZGZiT2tWQdIBX0FVX3lxTFBxOW12aUhyRUQ3V3l6TnlhM2NJOGxTSjJKREp3QzlzRWczWVZEN192Vk9HSWotZWg0cmR0djAydkhMc2VPTy1lVmZROVB4Y0RsaHZQMmZuNE9QWllfNHRN?oc=5",
       "source": "リアルサウンド",
       "genre": "vocaloid",
       "published_at": "2026-12-29T08:00:25+09:00",
-      "age_days": 0,
-      "score": 10.0,
-      "summary": "重音テトの人気と2026年のVOCALOIDシーン多様化、課題について議論。"
-    },
-    {
-      "title": "初音ミク",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DamR3S1pNc1FINUJIbWdzdjI2azduV0E0UDVnUU5HRmpfWkllMjRwbkpJOTIzdjZOVFNXX0o0dlQ1cUMwSURKVHZMNVR0SmVYZUFGbGo4OUhBdzcz?oc=5",
-      "source": "rockinon.com",
-      "genre": "vocaloid",
-      "published_at": "2026-12-29T12:05:00+09:00",
-      "age_days": 0,
-      "score": 10.0,
-      "summary": "初音ミクの最新ニュース。ボーカロイドファン必見！"
-    },
-    {
-      "title": "「千本桜展 -15th Anniversary Exhibition-」有楽町マルイで開催中！15年の軌跡をたどる会場の一部様子を写真で公開。当日券は会場窓口で購入可能（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLNVVzUWY4YXd5aDI2MDdNVFRwQWtYdW1aa2pTc191UGNwOWtuQWpBY3cxRUZoQVE3ZTFwWjFMYkZJM0dXbmJrZjRPZXFlVkN6ZkVRNi1tT3BfQ1pKaGlSbEYzSE80SHF5?oc=5",
-      "source": "毎日新聞",
-      "genre": "vocaloid",
-      "published_at": "2026-12-29T14:52:47+09:00",
-      "age_days": 0,
-      "score": 10.0,
-      "summary": "初音ミクの代表曲「千本桜」をテーマにした展覧会が有楽町で開催中。"
-    },
-    {
-      "title": "TEAM UKYO×レーシングミク「KUOTA K-A1」コラボロードバイク登場！ 2026Ver.を描いた限定39台が受注開始",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbzdScTNORjRUV3pXY0lFaUdON3Uyb1hJMmd5MUR5SXN3YW51NzBaQWp4Ml9EZFRSc0JnNGR4b3h4WURMSmFRa0E3SHBmREVu?oc=5",
-      "source": "玩具人 TOY PEOPLE",
-      "genre": "vocaloid",
-      "published_at": "2026-12-29T17:06:36+09:00",
-      "age_days": 0,
-      "score": 10.0,
-      "summary": "TEAM UKYO と初音ミクのコラボロードバイク「KUOTA K-A1」2026Ver.受注開始。"
-    },
-    {
-      "title": "若年層のAI利用は「仕事・学び」が首位、用途で世代・性別差も サイバーエージェント調査",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTVGhIM0FScTFmdXQwZVRDbUN2MUVhN1BFeVNRcVU3THhFWk4zTWJSc0xPNGw4SjQwVkdsWTlCbFNIemtFZEhkSFczN0dRblNnMGUzcDZQaTVOTEE?oc=5",
-      "source": "Agenda note (アジェンダノート)",
-      "genre": "ai",
-      "published_at": "2026-12-29T08:02:38+09:00",
-      "age_days": 0,
+      "age_days": 1,
       "score": 9.0,
-      "summary": "サイバーエージェント調査で若年層のAI利用傾向や世代・性別差が明らか。"
-    },
-    {
-      "title": "【2027年1月開催】プログラミング知識ゼロから自社専用のAIエージェントを構築！「AI時代のエージェント構築ワークショップ」を全国向けに開催",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iaG9oTGxYLWtBeXNjeVBDSEM0eVV4X0tlOUdIODNxT3VOQTc2N1A0VllKT3dfb0pQRHRsUmVvb0RZbURVMnNCM3o0eThnalhUNDZ0Yk13?oc=5",
-      "source": "西日本新聞me",
-      "genre": "ai",
-      "published_at": "2026-12-29T09:00:02+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "プログラミング未経験者向けに自社専用AIエージェント構築ワークショップ開催。"
-    },
-    {
-      "title": "【年末年始まとめ読み】2026年の「生成AI」を振り返る…問われる「どう学ぶか」",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1obHpfMnVwUDh5cDd4WTZ0QjFXMEFNb1Y4TDI5QTJqOHM0d2NFMVNCcy0zYmtJWnRsMVFHemJXOTFxZGhQb1E5UHZFajAxZnhzNUNoYVYwc0pSbjAwaXROcGY4ZWVTVU5CQWNfWFln?oc=5",
-      "source": "au Webポータル",
-      "genre": "ai",
-      "published_at": "2026-12-29T10:42:04+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "2026 年の生成 AI 動向を振り返り、教育への影響に迫る。"
-    },
-    {
-      "title": "生成AIはなぜ東国原氏の圧勝を予測できなかったのか――GPTに「反省文」を書かせてみた（萩原雅之） - エキスパート",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3VYVGJWRlRiOUxmNExBbHp3TVY1RDZkakE1RzVDd1UwRGNSdnRXOFkzdm82NXBwMDNZdEVsRHBxRUZUR0N2ZDNYR3gwa3U2OG55dXh6TTVDbW5MbTBhSUxPQU5TUVAxR1g3ZWZkWEJENzVaV2RBbldlR191Tk1zX3YzM3dKM3Np?oc=5",
-      "source": "Yahoo!ニュース",
-      "genre": "ai",
-      "published_at": "2026-12-29T11:43:56+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "生成 AI が東国原秀之氏の選挙結果を予測しなかった理由解説。"
-    },
-    {
-      "title": "Kakao、KakaoTalkでHearts AIエージェントのクローズドベータを開始",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY1NuTWp0cXgzcnlac1pMNEM5RVVSVHZnQUFiNXFZd3owalUwcU96bnRBYlNOaWhtcW5kenVUeFp4M2VUc0xMdkJ1WWtPQm82RVlVT3U4SHNvN0VELU52VnBkeTBTWnVhU0g0d0tnQVpoS0JORUc4MnNtR0hELXhqWE1tWXp4eUdpYXc?oc=5",
-      "source": "Unite.AI",
-      "genre": "ai",
-      "published_at": "2026-12-29T12:42:10+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "KakaoTalkでHearts AIエージェントのクローズドベータテストを開始。"
-    },
-    {
-      "title": "ヤマハ、「THE CREATE feat. VOCALOID」の告知動画巡り謝罪「動画の編集が適切でなかった」公開動画＆告知投稿を削除",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNbTdTZjhjZ2xuS25sdzJwVGFXWmJ5aWZ5XzNpUUk0SVp3WDltUmY0aGVOckNmaDk2V1ZBTGxnR3NHQ1BTeXRKUFpwNk9NUjNwNGdURUlKVjhzaDZSUHRLSGY3OHZQelFCbWMyNkxWU2hncWxZWTR1VnF1NUp5RnVFWUhWNkdyN3M1MWFxMFU4c2pmSEdJSjBWRTYzX3RHTlA3aU9RT2dqMkF5TWxoTGZWcjY3aWlhWkJyNmVxcmIwZC1PRXc5MHRBWmgwWHBfcDM1TmlFeml3SEtsMkZmOGZ5R2VnNEg2dU1nWmllaWhQUzBFMnNNbEJHbG5qWDZPYzFnSXh3NHNLQVltTHpia2FONXhOUVVPRFlhRlVFRlVWcFBWYkVWbXNqZnhQUTVZYzlOaWFZVUNaYktZdDVFQmNxdW5qM0ktTHp5dlVWSHJELXlyT0h4U2RKU29lWG0tSFBhLXB0MGQwVkU1eXdKdzRF?oc=5",
-      "source": "山陽新聞",
-      "genre": "vocaloid",
-      "published_at": "2026-12-29T02:55:16+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "ボカロ曲「THE CREATE」の謝罪動画削除は初音ミクファンに衝撃。"
-    },
-    {
-      "title": "グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MTnlJTDVxcEF4bUJHNmkwVm93cFRmenpuSE1KUUU3bTVmNGZwWVFZTVBSc284d2ktcUJnbGdkYjhqUkdBLThj?oc=5",
-      "source": "MEDIAMIXI",
-      "genre": "ai",
-      "published_at": "2026-12-29T17:37:30+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "Google が音楽生成 AI「Lyria 4」をリリースし、IT×エンタメ最前線に。"
-    },
-    {
-      "title": "“雪ミク”が札幌の水族館「アオアオ サッポロ」に、水色フロートや雪ミク＆ペンギングッズ",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFQ3NGSXMxdnpSQ0tobS1neFRfMnR2RThsN1BYVWp4MnE2VTBXc2lXbC1ESm11a3RaS05ac0MxUFNWUW5fdHZ5LWxXWklHYk5jeVJJ?oc=5",
-      "source": "ファッションプレス",
-      "genre": "vocaloid",
-      "published_at": "2026-12-29T13:20:00+09:00",
-      "age_days": 0,
-      "score": 9.0,
-      "summary": "ボイラーソフトのキャラクター「雪ミク」が札幌水族館で展示される。"
+      "summary": "重音テト人気と海外ボカロP台頭が示す2026年VOCALOIDシーンの多様化と課題"
     },
     {
       "title": "「プロセカ」行く年来る年毎日楽曲追加キャンペーンが開催！「BOSS」（作詞・作曲：NIL）などの楽曲が8日間連続で登場",
@@ -163,29 +183,39 @@
       "source": "Gamer",
       "genre": "vocaloid",
       "published_at": "2026-12-29T15:00:00+09:00",
-      "age_days": 0,
+      "age_days": 1,
       "score": 9.0,
-      "summary": "プロセカで毎日楽曲追加キャンペーン開催され、新作が連続登場します。"
+      "summary": "プロセカ、毎日楽曲追加キャンペーン開催で新作 BOSS が登場"
     },
     {
-      "title": "KDDIアイレット、新卒AI研修の資料を公開 生成AIに任せきりにせず思考力とコミュニケーションを鍛える",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTjkteVdFR25xS0M5MWtldFJZMno0dXdJaDhxUnAwRlBZUmpIN01nRnlUSExJQTNDc1Q0elNsaU5xX2FSOWpRdFJ1T1YtREtEcEhSUm1hbWlFYTcxNFhFLTBtc3o1TmJMQnJVcw?oc=5",
-      "source": "Ledge.ai",
-      "genre": "ai",
-      "published_at": "2026-12-29T08:50:26+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "KDDIアイレットが新卒研修で思考力とコミュニケーションを重視した資料公開。"
+      "title": "「千本桜展」会場写真が公開！桜と和傘に彩られたミクたち6人のパネルが華やか 有楽町マルイで1月11日まで",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zazkzWHVUMF9LQzQ4dGRmbWxURWxTS293WnVpS21kLVVXWk4xYUszTWxGX1ZYVTBUVi0zelpxVWw2TUMxdTVycVhfUmtFZ2hRb09SdEEtMVlQS1BxbjNPd3ZWdXRqNEZRTTZWVE9Rcw?oc=5",
+      "source": "Excite エキサイト",
+      "genre": "vocaloid",
+      "published_at": "2026-12-29T19:59:00+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "千本桜展」会場写真公開。ミクたち6人のパネルが和傘と桜で華やかに彩られました。"
     },
     {
-      "title": "第941回 生成AIの力を借りてらくらくUbuntuアップグレード",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tQVJjSWZ3NzhpRTBPNGNidHNOYXFJc2EwTXowS3BxbFBfNHJuQ3ZlaVcwMFhna2NSYzZRODlnZS1IUTZNWGdxZGFWVHZlWGtfYzV1RFZFNVJVQ3l6dTlYOA?oc=5",
-      "source": "gihyo.jp",
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除",
+      "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
+      "source": "Impress Watch",
       "genre": "ai",
-      "published_at": "2026-12-29T09:05:54+09:00",
-      "age_days": 0,
+      "published_at": "2026-12-29T18:47:37+09:00",
+      "age_days": 1,
+      "score": 9.0,
+      "summary": "Claude デスクトップアプリ、同意なしシステム情報収集で批判されデータ削除へ"
+    },
+    {
+      "title": "ヤマハ、「THE CREATE feat. VOCALOID」の告知動画巡り謝罪「動画の編集が適切でなかった」公開動画＆告知投稿を削除",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbldoUUNpSWxpelFKWE1ramxOdmxwWXlXVEExNGNYN3Bka2dkTmlESjZZb21KQXpBMlRRcVhGTWZ2T0pQRklRMFAyWE5oekFhWHZ1RUxleU84dmNvRVlfUUNyRWJzQklNZ0ZGZ25mekdKc3htdDRjdExqMndwTmtHWnFkaEVtVlpfaXRKOUZib3lOanI2YTM4Y3pHN0FsVDI5SWVxTE9CTWFMZ0htSmJxcS1yRnVlQ0tRZGpUZzM5VENBdGM?oc=5",
+      "source": "山陽新聞",
+      "genre": "vocaloid",
+      "published_at": "2026-12-29T04:41:15+09:00",
+      "age_days": 1,
       "score": 8.0,
-      "summary": "生成AIを活用したUbuntuの簡単アップグレード方法が解説されています。"
+      "summary": "ヤマハがVOCALOID出演動画編集不適切を謝罪・削除した事件"
     },
     {
       "title": "【生成AI関連の雑誌記事4,941件を集計】題名に「生成AI」などを含む記事は2026年1〜11月で1,452件、前年1年分を超える。「ChatGPT」は2023年の386件から2025年は118件に",
@@ -193,49 +223,19 @@
       "source": "PR TIMES",
       "genre": "ai",
       "published_at": "2026-12-29T11:00:02+09:00",
-      "age_days": 0,
+      "age_days": 1,
       "score": 8.0,
-      "summary": "生成 AI 関連記事数が急増し、ChatGPT は減少傾向にある。"
+      "summary": "生成 AI 関連記事数増減と ChatGPT の検索トレンド推移が分析された"
     },
     {
-      "title": "学校でChatGPTは使っていいのか？文部科学省の生成AIガイドライン改定と子どもたちの学びの未来",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6eE1LNUtBTEJ4UE5tcjVvZjRPQjNoc2o5dTdjZmVQR1FmRHZrRF9wSF9MV1VkcTlyaHdKdU5yTUhPeTJMLVYyWHlacVhRZVVJX1cxamZOdWgzb3ozZlo4?oc=5",
-      "source": "選挙ドットコム",
-      "genre": "ai",
-      "published_at": "2026-12-29T11:44:53+09:00",
-      "age_days": 0,
+      "title": "TEAM UKYO×レーシングミク「KUOTA K-A1」コラボロードバイク登場！ 2026Ver.を描いた限定39台が受注開始",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbzdScTNORjRUV3pXY0lFaUdON3Uyb1hJMmd5MUR5SXN3YW51NzBaQWp4Ml9EZFRSc0JnNGR4b3h4WURMSmFRa0E3SHBmREVu?oc=5",
+      "source": "玩具人 TOY PEOPLE",
+      "genre": "vocaloid",
+      "published_at": "2026-12-29T17:06:36+09:00",
+      "age_days": 1,
       "score": 8.0,
-      "summary": "文部科学省が学校での ChatGPT 使用を認める方針変更。"
-    },
-    {
-      "title": "科学技術情報通信部と教育部、学校向け生成AI活用ガイドを配布",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkJ6ZFNGeHNLOWhpWHpCREpQSXp4Mk1ucnR5b3ZfSzRVUXRrMFN1Z3EzZldVQWdzUVdIaC1Zal9qVHNJZVpVMWRPVEtKakd2S1B1UmhQOXJxWTVOMHdPaWRzYUlIRU52X3g3NUdHRWJ1LXhxRnA1NHdUeUdwWU9oMnprc3pETmRGNmtZUDYzendpSWZQbzl2QzB5bGlkX01MNUxDVVBHZkhEY0xIT0VYbk56dDJSajZB?oc=5",
-      "source": "디지털투데이",
-      "genre": "ai",
-      "published_at": "2026-12-29T12:18:56+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "政府が学校向けの生成AI活用ガイドを配布し、教育現場へ向ける。"
-    },
-    {
-      "title": "徳島県内企業の生成AI活用率27・6％、34都道府県中29位 四国の中小企業は全国平均下回る",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZLWNCTW5jUzIydGhqdEZFZE9zWmpCRnZKc3dsdWtuWC1XeFk4QTk0c3hQTmZlcnd4T3pibnVJTVV1Vl9qRkhDdjc5MUhmSExZVmFfLWdR?oc=5",
-      "source": "徳島新聞デジタル",
-      "genre": "ai",
-      "published_at": "2026-12-29T13:00:00+09:00",
-      "age_days": 0,
-      "score": 8.0,
-      "summary": "徳島県の中小企業における生成AI活用率が全国平均を下回る結果。"
-    },
-    {
-      "title": "スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUm8teEE3enU0YnhQdG1oMnVnUDBBX1pCWkJzZy01UVpDbHB6R0lzZjdqcUhkWENZemNHX2o3Ylg5NFA3VzQ2WUV0b1NLa0F3TTJHX1kzOVJfNFdUWFZhWDBJMEZwVTJ4X2JjOVh0TG1vWmt5RUpMSjhGSGRVR1E4T1dn?oc=5",
-      "source": "南日本新聞",
-      "genre": "ai",
-      "published_at": "2026-12-29T17:34:50+09:00",
-      "age_days": 0,
-      "score": 5.0,
-      "summary": "パワポ内の図表再利用を強化するスライド生成 AI「ChatSense」が発表されました。"
+      "summary": "TEAM UKYO と初音ミクのコラボロードバイク「KUOTA K-A1」2026Ver.受注開始"
     }
   ]
 }
