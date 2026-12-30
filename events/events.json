@@ -1,60 +1,78 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T07:50:21.094944+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:51:16.469437+09:00",
   "model": null,
-  "elapsed_sec": 3.9,
+  "elapsed_sec": 3.7,
   "sources": [
     {
       "name": "Google News (初音ミク イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 23
+      "kept": 26
     },
     {
       "name": "Google News (初音ミク ライブ)",
       "ok": true,
       "fetched": 100,
-      "kept": 14
+      "kept": 17
     },
     {
       "name": "Google News (ボーカロイド イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 4
+      "kept": 3
     },
     {
       "name": "Google News (マジカルミライ)",
       "ok": true,
       "fetched": 100,
-      "kept": 15
+      "kept": 11
     },
     {
       "name": "Google News (初音ミク 展覧会)",
       "ok": true,
       "fetched": 100,
-      "kept": 11
+      "kept": 13
     },
     {
       "name": "Google News (初音ミク コラボ)",
       "ok": true,
       "fetched": 100,
-      "kept": 6
+      "kept": 5
     },
     {
       "name": "Google News (雪ミク イベント)",
       "ok": true,
       "fetched": 100,
-      "kept": 4
+      "kept": 5
     }
   ],
   "items": [
+    {
+      "title": "AOAO SAPPOROで雪ミクとのコラボイベント、2027年1月9日から開催",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14QzZDa0ppam85QngzSnhEM3lNUTZrS0VDLUF0QlI4OE9hTHR6eUh2cS1KeXlpY1FXSzM5c1pkUVdHbHpfeURJ?oc=5",
+      "source": "Dellows News",
+      "published_at": "2026-12-28T05:10:38+09:00",
+      "age_days": 3,
+      "date_range": "2027-01-09",
+      "location": null
+    },
     {
       "title": "2026年11月3日(火・祝)よりSHIBUYA TSUTAYA 6階 IP書店にて、『初音ミク「マジカルミライ 2026」』のPOP UP SHOPが開催決定！ 夕暮れの光に包まれた初音ミクが新規描き下ろしイラストにて登場！ 「湖のソナーレ」をテーマとした幻想的な世界とともに、初音ミクの新たな魅",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOdkNxajFkNGNkVXl6a1VEamtjaXlCMG5TRWNPVzRpZE1QMGpSbEhTN1JIRWFmRDRRN1FHNTB5d3B3UDdFR0NOR0QyaFd5SExnTTJFN0ZBN3Y3ZzJ6WEE?oc=5",
       "source": "SHIBUYA TSUTAYA",
       "published_at": "2026-12-18T17:00:00+09:00",
-      "age_days": 12,
+      "age_days": 13,
       "date_range": "2026-11-03",
+      "location": null
+    },
+    {
+      "title": "ボカロ楽曲「千本桜」リリース１５周年記念展は楽曲と小説の世界を体感する展示 小林幸子が１５年紅白で歌唱（スポーツ報知）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xSG1kNnhPR3JncVdaY0E5X1BFcTlBOFNJclV0TkZrNkRhQkRJTDRZTHFwUmE2VFp2TUFYX0FfdU5UNWRfQW9YMFlEZG1qNXUwbERKVmNRNWRWWks2OVlkVmNwN2JaMEtGV3pHU28xa0E4cDBybFlPdkZYaUpXX3M?oc=5",
+      "source": "Yahoo!ニュース",
+      "published_at": "2026-12-30T12:27:45+09:00",
+      "age_days": 1,
+      "date_range": null,
       "location": null
     },
     {
@@ -62,16 +80,16 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mLXpmWGZMZDBtd181aGZqVGliazl2SkFzbmVLZ2lNS0FiRmJUMXRhTWtPYTRrcUFVb0hWODVKTGhQT2ZjVG4xa0JLemFPVXVHWEVMQQ?oc=5",
       "source": "財経新聞",
       "published_at": "2026-12-29T18:53:46+09:00",
-      "age_days": 1,
+      "age_days": 2,
       "date_range": null,
       "location": null
     },
     {
-      "title": "初音ミクの“ロイツマ”が日清焼そばU.F.O.と出会い、39分のDJ MIXに！ ボカロP・なみぐるが語るプロデュースの舞台裏",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZbkxpVE40RlQ5aUZGaERsMUI2N2ExRUJhU0xSNnFWMmVkcDVINlRxZG9NcnFRMnpOMmJGdGtCYVV6bkd0NlRZeVNieWJybHkxOFBFRQ?oc=5",
-      "source": "ニコニコニュース",
-      "published_at": "2026-12-25T18:00:06+09:00",
-      "age_days": 5,
+      "title": "札幌市交，「地下鉄謎解きスタンプラリー『雪ミクの元気のまほう大作戦』」を開催",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IaXUyWl9Oby14OFJzRy0tY0hoVENJbmd6UjUyd1JhdGdIUlNFX2hMc2pSRzdLMEVRd1VsMjBxeVAxeEd6dWVWbXRxaUQtZEE3WFl4VTFqNWk?oc=5",
+      "source": "鉄道ファン・railf.jp",
+      "published_at": "2026-12-28T17:15:00+09:00",
+      "age_days": 3,
       "date_range": null,
       "location": null
     },
@@ -80,7 +98,7 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yUDRjUWxOem03V3Z5ZFlOM0J3b3VHNWhtcENYeDFLLVFEclpPRl91LUw3eEZMSFBMLU5UWThETUxVRFRCNXkzbTNISjM2ZC0xZ2c?oc=5",
       "source": "山陽新聞",
       "published_at": "2026-12-25T17:00:00+09:00",
-      "age_days": 5,
+      "age_days": 6,
       "date_range": null,
       "location": null
     },
@@ -89,7 +107,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDc2F4WW9xQTNjMXZLN0l1Q1J1WUt3a1RDYllhb0Jyc2k0Z1hha0xFTFVFWms4RFJnM21fa3V4WUtER3lUcDNBOGRBZVNGd3cwM0c2MjA0WGR2aDVfNE9qN281WjloZGdwdS1r?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-25T12:00:02+09:00",
-      "age_days": 5,
+      "age_days": 6,
       "date_range": null,
       "location": null
     },
@@ -98,7 +116,7 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fdGJydU9Pd1J3S2RpWFNKdXlKd0hDLW9STy1rXzhXZUMzX2FqOHBvTUR3NVFoZUszdktsRmx4bGhjSkhDc21Mek5mSWxVV0Zxc2JVM3NGMmZTaGY4U2VOU1dtOTFkb1ow?oc=5",
       "source": "ニコニコニュース",
       "published_at": "2026-12-24T18:51:11+09:00",
-      "age_days": 6,
+      "age_days": 7,
       "date_range": null,
       "location": null
     },
@@ -107,16 +125,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nZkxzUlp6eENKQmExZ3VyNTc4OTdsVzdFeU5rY2hNRFFtQldBenFwa0MzMkpUSTdTTUgzSXB6RlNISldXdTJtMTc1cGNHaDlqLTNkamJhRXhSdTVXSHRtUkFkcjlkSTVHbjVGTFFaOA?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-24T12:54:07+09:00",
-      "age_days": 6,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "雪ミクがAOAO SAPPOROの「特別ナビゲーター」に期間限定就任「SNOW MIKU×AOAO SAPPORO 2027」を開催",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByb0FsZmplcTEyLWtYYnM2Z0ZXSmFJaFh3VjQtd2VMcVNBVTZhTm1paVJuWVFLRnZsZ05IeXFEdEZZNDQ0QzFvZHhJdU1GOFJpd0lGZENmdHlrb0ZfRENaejh2Zk5HVmlNSFZ3?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-12-24T11:00:02+09:00",
-      "age_days": 6,
+      "age_days": 7,
       "date_range": null,
       "location": null
     },
@@ -125,16 +134,25 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HaVZNWmVweENoWTJNcC1qNkFrTjB1MXdLZTNKS0c0SUpTdXM5cEdzN0t0UDBxVndnMzN3bS1WXzZENUkydFNxNWFIc1FiNHo1cHB5U1JqNA?oc=5",
       "source": "ファミ通",
       "published_at": "2026-12-23T19:01:00+09:00",
-      "age_days": 7,
+      "age_days": 8,
       "date_range": null,
       "location": null
     },
     {
-      "title": "鼓童×初音ミク！ “ボカロ音楽”を和楽器で!! SPライブ「響演」5千人超！ 写真特集!!!",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9naWhqYzVVWG1nMG1uZ2JHQ3o1REQxMmdtdURfMkpkdnJyUHRwajlVaXNPQ1BJRGJtRGVjeHhGRjdKSV9uWnFhQVhwVDBiTm9DZUxQdGZ2TTYzZGVnN2xUSXRldlNjNEVETXcxOV9B?oc=5",
-      "source": "au Webポータル",
-      "published_at": "2026-12-21T21:21:27+09:00",
-      "age_days": 9,
+      "title": "「ニコニコ動画と初音ミクのキセキ」8/31(木)より展示追加＆オリジナルグッズ追加販売決定！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ROVNITS1HS2I1dDFoRHJIcjZ1S1N5RG5RbVNYaDg4ME5TOG55MVdnZnZqUTA4d1E1T19UNElNMHBTQklwNzY2ZDRKX1NzRHZ2b1dCUnpDS1FBQTFIYWV2Z3duS2hBWXdfY21F?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-21T17:12:07+09:00",
+      "age_days": 10,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "鼓童×初音ミク！ “ボカロ音楽”を和楽器で表現するスペシャルライブ「響演」が5千人超を動員！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UYVF2TUtVTVp1QzRPWDM5QXJXNXNab1R1d1FfSUhwUUlvOGZFNVJtaFVXWGZfLXNFSHVKRnotX280VnFCeDNOcUxFMEtsZ0ExN0JuMGhXUVJPNHdFNHVNNTlxUkdrLUV0dE1Z?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-21T17:00:00+09:00",
+      "age_days": 10,
       "date_range": null,
       "location": null
     },
@@ -143,7 +161,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zdy1ERVJxalFKX0t6R2dEbS1QbmlXdlhzMmYzWnMxamI1dUc3cmFTdVpteXdPWEpIS2ZsaGFoMndCLXJzYVoyRXNlTjNMMnJlVnVaeHVDYU1ZUFRTUThr?oc=5",
       "source": "TBS NEWS DIG",
       "published_at": "2026-12-21T15:34:00+09:00",
-      "age_days": 9,
+      "age_days": 10,
       "date_range": null,
       "location": null
     },
@@ -152,7 +170,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qRXAzVFR0Mm10bjZLbjVZcVRTNzlIbkVkQzFfaC1RNnRWVE5sdWhJeG5fTUNjcGNXX3paaDhWSU5rcjFKSTFxeWhSX0pCeGdqM2FQd0JhNnZNUC1VOTVWT0xvam0yakpLekdB?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-20T20:35:25+09:00",
-      "age_days": 10,
+      "age_days": 11,
       "date_range": null,
       "location": null
     },
@@ -161,7 +179,16 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxNlpqaHRTOEpxSkhzSGlBQURCay1jaUp0MmxBZy1tVTJKZVdxLU4xQXZMZ3FFdXUxVzVNMHBfX1dhTnROMkZyYXlNcWcxR0JPNXgtYlZvYy1qQmpsTjhndGVrSXlzckk0RE0w?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-20T09:42:55+09:00",
-      "age_days": 10,
+      "age_days": 11,
+      "date_range": null,
+      "location": null
+    },
+    {
+      "title": "「初音ミク×TOUCH！WOWOW2014 スペシャルライブ」オリジナル 初音ミク メインビジュアル完成！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SVG9hM2UwczJmREpFNnVyQXdaYTBQQlpfVVctSFhRQk5ROXIyTTVqY3dQZmxxeVhqNEhuX2haZE0yUlRjWUpvRGxoa0p2X0Y3WVo0b1RiQkFqdlUtZFd6RUQtRVk2TV93S3ZZ?oc=5",
+      "source": "PR TIMES",
+      "published_at": "2026-12-20T03:17:44+09:00",
+      "age_days": 11,
       "date_range": null,
       "location": null
     },
@@ -170,7 +197,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mRG5GS1F3TDE5T1B5TVRZRnNJUVc5ZTBZV2d3UXdnTTFXWUpsczI2eF9wOVljeDBYeDJ2Q2poMzhaYXM1M3Z0djJmZHYwc0R3bTQzSWNlM0QwUFgxYTB6ZWZIUWppZTB0TFd3?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-19T20:00:58+09:00",
-      "age_days": 11,
+      "age_days": 12,
       "date_range": null,
       "location": null
     },
@@ -179,15 +206,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40SnJRUnVWaXRDUTZMOXpDT01vbkdRSXd4ODZFZjlaYVAtWjBiVFdqS1B2X2lmSzR4UU9jRHQ4UXh3MG5QSGE0RERsX0pvbV94cngtOWdQQm5XUEtsQzFDNk11eTFPaGxDTVFv?oc=5",
       "source": "PR TIMES",
       "published_at": "2026-12-19T00:22:55+09:00",
-      "age_days": 11,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』バーチャル・シンガーのワールドリンクイベント「キミと、セカイの始まりで」、「Melody of Wishesガチャ」を開催！ | 株式会社セガのプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNmZBM254NnZhUEhmOTJPV1V5VEV2OEZLU2NPcW9XNm1YUTA5Q2tVMGNyeTJUcTJtWndPVWFsQ2gtN1AyV3RZSmtpdFJuVHlKVnNhNE5CS1VGbXh5bzdDeUdXeTBrNUlZRFpr?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-12-18T11:42:38+09:00",
       "age_days": 12,
       "date_range": null,
       "location": null
@@ -197,7 +215,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYXZCS2hzcFZyTHY0ZkdwaUg5VGptQmV0aTFCWi1PaGhseUxLQnpROGFLOEsxdlVjN0tPYTdveDV0Sk15UnhCMEp1VU1nNlpYVlpXQklGaVZVUG4yTWh2djNxeWhqYzFhV3ZtS1kzdWlQdEo3WWptUnRmeXRvTDctNW5WVWJ5ZXU5RUhVMEdITzA1Zw?oc=5",
       "source": "コラボカフェ",
       "published_at": "2026-12-17T17:00:00+09:00",
-      "age_days": 13,
+      "age_days": 14,
       "date_range": null,
       "location": null
     },
@@ -206,24 +224,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsUktSZ2VYMjJlTi1DeW44eFVRZUowN3RGNlRaUG1jOE95RnpGZFptVlpRbkQydm5NeUZOOThyV2dEN1R3aVI3WjV6T2lSV0hieTNPdQ?oc=5",
       "source": "Gamer",
       "published_at": "2026-12-11T17:00:00+09:00",
-      "age_days": 19,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "バーチャルライブ空間で初音ミクと「千本桜」を演奏 Gugenkaが初音ミク「マジカルミライ 2026」ヤマハブースのバーチャルライブ空間・演出を制作",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14RXM1OUVlS1lwVTZCVDd5dlFxWWhQNW12Ylc1M21OWjB4eWNwSUxBclZzNWNYVzlNNDlCbVJId3B4SE5DYVFkcFBiN3FENG9vb0VSOGJ3bHZ3cGlLSWRGdExCek5oeUE?oc=5",
-      "source": "福島民報デジタル",
-      "published_at": "2026-12-10T17:00:00+09:00",
-      "age_days": 20,
-      "date_range": null,
-      "location": null
-    },
-    {
-      "title": "開催中！まだ間に合う【奏の森リゾート×初音ミク】コラボ第3弾",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rTl91aHBVQXhwV3RFY3NNd3lRdzlCOHBXbnI5RlRza25CWlNKb1lJWExGc1VVRklwZk1JQWZUSTRlNXBqY3VJc3c5b1p0MDRjM2trQU02MTFHdkhlZTJtT2RxQzgyYzdmQk9j?oc=5",
-      "source": "PR TIMES",
-      "published_at": "2026-12-10T17:00:00+09:00",
       "age_days": 20,
       "date_range": null,
       "location": null
