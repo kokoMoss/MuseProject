@@ -1,23 +1,23 @@
 {
-  "updated_at": "2027-01-01T05:02:26.727099+09:00",
+  "updated_at": "2027-01-01T06:35:57.627226+09:00",
   "hostname": "suyapi-pi",
-  "status": "ok",
+  "status": "crit",
   "temp_c": 49.4,
   "throttled": {
-    "raw": "0x50000",
-    "undervoltage_now": false,
-    "throttled_now": false,
+    "raw": "0x50005",
+    "undervoltage_now": true,
+    "throttled_now": true,
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 2538,
+  "uptime_sec": 25,
   "load": [
-    0.15,
-    0.1,
-    0.04
+    0.06,
+    0.01,
+    0.0
   ],
   "mem": {
-    "used_mb": 477,
+    "used_mb": 464,
     "total_mb": 8062
   },
   "disk": {
@@ -38,36 +38,46 @@
       "name": "news",
       "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": "2027-01-01T07:30:57+09:00"
+      "next_run": "2027-01-01T07:30:08+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2026-12-31T07:51:20.169489+09:00",
-      "next_run": "2027-01-01T07:50:25+09:00"
+      "next_run": "2027-01-01T07:50:15+09:00"
     },
     {
       "name": "health",
-      "last_result": "ok",
-      "last_run": "2027-01-01T05:00:16+09:00",
-      "next_run": "2027-01-01T05:15:30+09:00"
+      "last_result": null,
+      "last_run": null,
+      "next_run": "2027-01-01T06:36:19+09:00"
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2027-01-03T04:34:44+09:00"
+      "next_run": "2027-01-03T04:32:59+09:00"
     },
     {
       "name": "intrusion-watch",
-      "last_result": "ok",
-      "last_run": "2027-01-01T05:00:16+09:00",
+      "last_result": null,
+      "last_run": null,
       "next_run": null
     }
   ],
   "alerts": [
     {
-      "ts": "2027-01-01T04:21:09+09:00",
+      "ts": "2027-01-01T06:35:57.627226+09:00",
+      "level": "crit",
+      "message": "undervoltage now"
+    },
+    {
+      "ts": "2027-01-01T06:35:57.627226+09:00",
+      "level": "warn",
+      "message": "throttling now"
+    },
+    {
+      "ts": "2027-01-01T05:16:00+09:00",
       "level": "warn",
       "message": "throttled-history=0x50000 temp=49.9C"
     }
@@ -90,7 +100,7 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-01T05:00:16.676881+09:00",
+    "last_check": "2027-01-01T05:37:55.453026+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
