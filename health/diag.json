@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T04:02:14.315811+09:00",
+  "updated_at": "2027-01-01T04:20:41.437194+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 48.3,
+  "temp_c": 47.7,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,23 +10,23 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 12606,
+  "uptime_sec": 33,
   "load": [
-    0.13,
-    0.09,
-    0.07
+    0.05,
+    0.01,
+    0.0
   ],
   "mem": {
-    "used_mb": 509,
+    "used_mb": 456,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.0
   },
-  "freq_mhz": 1500,
-  "governor": "powersave",
-  "power_mode": "eco",
+  "freq_mhz": 2000,
+  "governor": "schedutil",
+  "power_mode": "normal",
   "services": {
     "ssh": "active",
     "tailscaled": "active",
@@ -38,30 +38,30 @@
       "name": "news",
       "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": "2027-01-01T07:31:33+09:00"
+      "next_run": "2027-01-01T07:30:57+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2026-12-31T07:51:20.169489+09:00",
-      "next_run": "2027-01-01T07:51:39+09:00"
+      "next_run": "2027-01-01T07:50:25+09:00"
     },
     {
       "name": "health",
-      "last_result": "ok",
-      "last_run": "2027-01-01T04:00:46+09:00",
-      "next_run": "2027-01-01T04:15:50+09:00"
+      "last_result": "running",
+      "last_run": "2027-01-01T04:15:27+09:00",
+      "next_run": null
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2027-01-03T04:30:18+09:00"
+      "next_run": "2027-01-03T04:34:44+09:00"
     },
     {
       "name": "intrusion-watch",
-      "last_result": "ok",
-      "last_run": "2027-01-01T03:58:00+09:00",
+      "last_result": null,
+      "last_run": null,
       "next_run": null
     }
   ],
@@ -90,7 +90,7 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-01T03:58:00.319167+09:00",
+    "last_check": "2027-01-01T04:09:01.360356+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
