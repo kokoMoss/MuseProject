@@ -1,7 +1,12 @@
 {
   "status": "abnormal",
-  "at": "2027-01-01T00:00:14.407952+09:00",
+  "at": "2027-01-01T04:15:27.785654+09:00",
   "problems": [
+    {
+      "type": "throttled",
+      "detail": "0x50005",
+      "temp_c": 45.5
+    },
     {
       "type": "news-pipeline-failed",
       "detail": "no candidates",
