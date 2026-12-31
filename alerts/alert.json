@@ -1,10 +1,11 @@
 {
   "status": "abnormal",
-  "at": "2026-12-30T23:13:48.288482+09:00",
+  "at": "2026-12-31T18:45:04.386592+09:00",
   "problems": [
     {
-      "type": "service-down",
-      "detail": "ssh"
+      "type": "news-pipeline-failed",
+      "detail": "no candidates",
+      "at": "2026-12-31T18:31:29.809651+09:00"
     }
   ]
 }
