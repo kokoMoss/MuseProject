@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T20:54:36.744323+09:00",
+  "updated_at": "2027-01-01T21:02:13.216257+09:00",
   "hostname": "suyapi-pi",
   "status": "ok",
-  "temp_c": 30.7,
+  "temp_c": 42.8,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,21 +10,21 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 34,
+  "uptime_sec": 490,
   "load": [
-    0.37,
-    0.11,
-    0.04
+    0.21,
+    0.13,
+    0.06
   ],
   "mem": {
-    "used_mb": 445,
+    "used_mb": 456,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.0
   },
-  "freq_mhz": 1600,
+  "freq_mhz": 2000,
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
@@ -38,7 +38,7 @@
       "name": "news",
       "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": "2027-01-02T07:30:59+09:00"
+      "next_run": "2027-01-02T07:31:23+09:00"
     },
     {
       "name": "events",
@@ -48,9 +48,9 @@
     },
     {
       "name": "health",
-      "last_result": null,
-      "last_run": null,
-      "next_run": "2027-01-01T20:54:48+09:00"
+      "last_result": "ok",
+      "last_run": "2027-01-01T21:00:58+09:00",
+      "next_run": "2027-01-01T21:15:43+09:00"
     },
     {
       "name": "backup",
@@ -60,14 +60,14 @@
     },
     {
       "name": "intrusion-watch",
-      "last_result": null,
-      "last_run": null,
+      "last_result": "ok",
+      "last_run": "2027-01-01T21:01:58+09:00",
       "next_run": null
     }
   ],
   "alerts": [
     {
-      "ts": "2027-01-01T15:04:46+09:00",
+      "ts": "2027-01-01T20:55:07+09:00",
       "level": "warn",
       "message": "throttled-history=0x50000 temp=49.9C"
     }
@@ -90,12 +90,12 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-01T18:40:02.664299+09:00",
+    "last_check": "2027-01-01T21:01:58.212563+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
     "recent_alert_types": [],
-    "ssh_logins_24h": 9,
+    "ssh_logins_24h": 8,
     "watched_files": 19
   }
 }
