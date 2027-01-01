@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T07:32:08.295666+09:00",
+  "updated_at": "2027-01-01T15:03:53.374550+09:00",
   "hostname": "suyapi-pi",
-  "status": "ok",
-  "temp_c": 58.2,
+  "status": "crit",
+  "temp_c": 31.2,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,14 +10,14 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 3354,
+  "uptime_sec": 9,
   "load": [
-    1.38,
-    0.47,
-    0.18
+    0.48,
+    0.1,
+    0.03
   ],
   "mem": {
-    "used_mb": 4637,
+    "used_mb": 477,
     "total_mb": 8062
   },
   "disk": {
@@ -28,7 +28,7 @@
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
-    "ssh": "active",
+    "ssh": "activating",
     "tailscaled": "active",
     "ollama": "active",
     "firewall": "active"
@@ -36,32 +36,32 @@
   "jobs": [
     {
       "name": "news",
-      "last_result": "running",
+      "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": null
+      "next_run": "2027-01-01T18:31:25+09:00"
     },
     {
       "name": "events",
-      "last_result": "ok",
+      "last_result": "running",
       "last_run": "2026-12-31T07:51:20.169489+09:00",
-      "next_run": "2027-01-01T07:51:24+09:00"
+      "next_run": null
     },
     {
       "name": "health",
-      "last_result": "ok",
-      "last_run": "2027-01-01T07:30:34+09:00",
-      "next_run": "2027-01-01T07:45:38+09:00"
+      "last_result": "running",
+      "last_run": "2027-01-01T15:03:53+09:00",
+      "next_run": null
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2027-01-03T04:31:00+09:00"
+      "next_run": "2027-01-03T04:32:25+09:00"
     },
     {
       "name": "intrusion-watch",
-      "last_result": "ok",
-      "last_run": "2027-01-01T07:27:56+09:00",
+      "last_result": null,
+      "last_run": null,
       "next_run": null
     }
   ],
@@ -70,6 +70,11 @@
       "ts": "2027-01-01T06:37:15+09:00",
       "level": "warn",
       "message": "throttled-history=0x50000 temp=49.9C"
+    },
+    {
+      "ts": "2027-01-01T15:03:53.374550+09:00",
+      "level": "crit",
+      "message": "service down: ssh"
     }
   ],
   "backup": {
@@ -90,7 +95,7 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-01T07:27:56.314052+09:00",
+    "last_check": "2027-01-01T07:33:19.133795+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
