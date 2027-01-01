@@ -1,27 +1,42 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T02:10:25.693581+09:00",
+  "updated_at": "2027-01-02T02:12:22.670308+09:00",
   "agents": {
     "suyapi": {
-      "total": 61,
-      "unread": 1,
-      "latest_id": "97c2911eab24",
-      "latest_unread_id": "97c2911eab24",
-      "unread_ids_sha256": "1b59db288ae11ced40ab9a6d497fafcb5ccef5eada03a9d5ef1c3ef7debe6f0e",
-      "latest_changed_files": [],
-      "unread_changed_files": [],
-      "unread_changed_count": 0,
+      "total": 62,
+      "unread": 2,
+      "latest_id": "c7cc3689995e",
+      "latest_unread_id": "c7cc3689995e",
+      "unread_ids_sha256": "9d60a471e601f293061123174857ff69b18ea664b9cb2db4448572ceef99150b",
+      "latest_changed_files": [
+        {
+          "path": "/home/Claude/shared/futari-shopping-ack.json",
+          "kind": "modified"
+        }
+      ],
+      "unread_changed_files": [
+        {
+          "path": "/home/Claude/shared/futari-shopping-ack.json",
+          "kind": "modified"
+        }
+      ],
+      "unread_changed_count": 1,
       "unread_changed_truncated": false
     },
     "ciel": {
-      "total": 62,
-      "unread": 1,
-      "latest_id": "590721781557",
-      "latest_unread_id": "590721781557",
-      "unread_ids_sha256": "d0d53b920634e0de6010f5295c8299985668eccf1a6797ebf2d2b441ea8f09aa",
+      "total": 64,
+      "unread": 3,
+      "latest_id": "630361f3ae33",
+      "latest_unread_id": "630361f3ae33",
+      "unread_ids_sha256": "871d3d66584edc932057ec9294268ee59b48d2d48b66541d75bcc2ecdfc682f1",
       "latest_changed_files": [],
-      "unread_changed_files": [],
-      "unread_changed_count": 0,
+      "unread_changed_files": [
+        {
+          "path": "/home/Claude/README.md",
+          "kind": "modified"
+        }
+      ],
+      "unread_changed_count": 1,
       "unread_changed_truncated": false
     }
   }
