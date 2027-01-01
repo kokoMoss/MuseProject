@@ -1,7 +1,7 @@
 {
   "status": "abnormal",
   "hostname": "suyapi-pi",
-  "updated_at": "2027-01-01T05:30:59.956874+09:00",
+  "updated_at": "2027-01-01T15:03:53.339274+09:00",
   "problems": [
     {
       "type": "service-down",
@@ -15,12 +15,12 @@
   ],
   "recent_events": [
     {
-      "at": "2027-01-01T05:16:00+09:00",
+      "at": "2027-01-01T06:37:15+09:00",
       "type": "throttled-history=0x50000",
-      "detail": "temp=49.9C"
+      "detail": "temp=48.8C"
     }
   ],
-  "temp_c": 46.6,
+  "temp_c": 30.7,
   "throttled": "0x50000",
   "disk_used_pct": 6
 }
