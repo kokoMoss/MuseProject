@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T15:03:53.374550+09:00",
+  "updated_at": "2027-01-01T15:17:17.668019+09:00",
   "hostname": "suyapi-pi",
-  "status": "crit",
-  "temp_c": 31.2,
+  "status": "ok",
+  "temp_c": 47.7,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,25 +10,25 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 9,
+  "uptime_sec": 813,
   "load": [
-    0.48,
-    0.1,
-    0.03
+    0.24,
+    0.26,
+    0.13
   ],
   "mem": {
-    "used_mb": 477,
+    "used_mb": 464,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.0
   },
-  "freq_mhz": 2000,
+  "freq_mhz": 1600,
   "governor": "schedutil",
   "power_mode": "normal",
   "services": {
-    "ssh": "activating",
+    "ssh": "active",
     "tailscaled": "active",
     "ollama": "active",
     "firewall": "active"
@@ -42,15 +42,15 @@
     },
     {
       "name": "events",
-      "last_result": "running",
-      "last_run": "2026-12-31T07:51:20.169489+09:00",
-      "next_run": null
+      "last_result": "ok",
+      "last_run": "2027-01-01T15:03:57.764887+09:00",
+      "next_run": "2027-01-02T07:50:16+09:00"
     },
     {
       "name": "health",
-      "last_result": "running",
-      "last_run": "2027-01-01T15:03:53+09:00",
-      "next_run": null
+      "last_result": "ok",
+      "last_run": "2027-01-01T15:15:39+09:00",
+      "next_run": "2027-01-01T15:30:25+09:00"
     },
     {
       "name": "backup",
@@ -60,21 +60,16 @@
     },
     {
       "name": "intrusion-watch",
-      "last_result": null,
-      "last_run": null,
+      "last_result": "ok",
+      "last_run": "2027-01-01T15:16:24+09:00",
       "next_run": null
     }
   ],
   "alerts": [
     {
-      "ts": "2027-01-01T06:37:15+09:00",
+      "ts": "2027-01-01T15:04:46+09:00",
       "level": "warn",
       "message": "throttled-history=0x50000 temp=49.9C"
-    },
-    {
-      "ts": "2027-01-01T15:03:53.374550+09:00",
-      "level": "crit",
-      "message": "service down: ssh"
     }
   ],
   "backup": {
@@ -95,12 +90,12 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-01T07:33:19.133795+09:00",
+    "last_check": "2027-01-01T15:16:25.062039+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
     "recent_alert_types": [],
-    "ssh_logins_24h": 69,
+    "ssh_logins_24h": 20,
     "watched_files": 19
   }
 }
