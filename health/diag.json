@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T17:02:00.517743+09:00",
+  "updated_at": "2027-01-02T17:02:54.266345+09:00",
   "hostname": "suyapi-pi",
-  "status": "crit",
-  "temp_c": 31.2,
+  "status": "ok",
+  "temp_c": 32.3,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,25 +10,25 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 9,
+  "uptime_sec": 62,
   "load": [
-    0.08,
-    0.02,
+    0.14,
+    0.04,
     0.01
   ],
   "mem": {
-    "used_mb": 451,
+    "used_mb": 460,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.1
   },
-  "freq_mhz": 2400,
-  "governor": "ondemand",
+  "freq_mhz": 2000,
+  "governor": "schedutil",
   "power_mode": "normal",
   "services": {
-    "ssh": "activating",
+    "ssh": "active",
     "tailscaled": "active",
     "ollama": "active",
     "firewall": "active"
@@ -38,25 +38,25 @@
       "name": "news",
       "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": "2027-01-02T18:31:20+09:00"
+      "next_run": "2027-01-02T18:30:24+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2027-01-01T15:03:57.764887+09:00",
-      "next_run": "2027-01-02T17:02:37+09:00"
+      "next_run": "2027-01-02T17:03:31+09:00"
     },
     {
       "name": "health",
-      "last_result": null,
-      "last_run": null,
-      "next_run": "2027-01-02T17:02:08+09:00"
+      "last_result": "ok",
+      "last_run": "2027-01-02T17:02:17+09:00",
+      "next_run": "2027-01-02T17:15:07+09:00"
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2027-01-03T04:34:32+09:00"
+      "next_run": "2027-01-03T04:31:08+09:00"
     },
     {
       "name": "intrusion-watch",
@@ -67,9 +67,9 @@
   ],
   "alerts": [
     {
-      "ts": "2027-01-02T17:02:00.517743+09:00",
-      "level": "crit",
-      "message": "service down: ssh"
+      "ts": "2027-01-02T17:02:54+09:00",
+      "level": "warn",
+      "message": "throttled-history=0x50000 temp=32.9C"
     }
   ],
   "backup": {
