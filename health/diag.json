@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T07:32:29.051170+09:00",
+  "updated_at": "2027-01-02T17:02:00.517743+09:00",
   "hostname": "suyapi-pi",
-  "status": "ok",
-  "temp_c": 58.2,
+  "status": "crit",
+  "temp_c": 31.2,
   "throttled": {
     "raw": "0x50000",
     "undervoltage_now": false,
@@ -10,25 +10,25 @@
     "undervoltage_history": true,
     "throttled_history": true
   },
-  "uptime_sec": 38306,
+  "uptime_sec": 9,
   "load": [
-    1.3,
-    0.41,
-    0.14
+    0.08,
+    0.02,
+    0.01
   ],
   "mem": {
-    "used_mb": 4749,
+    "used_mb": 451,
     "total_mb": 8062
   },
   "disk": {
     "used_pct": 6,
     "free_gb": 220.1
   },
-  "freq_mhz": 2000,
-  "governor": "schedutil",
+  "freq_mhz": 2400,
+  "governor": "ondemand",
   "power_mode": "normal",
   "services": {
-    "ssh": "active",
+    "ssh": "activating",
     "tailscaled": "active",
     "ollama": "active",
     "firewall": "active"
@@ -36,36 +36,42 @@
   "jobs": [
     {
       "name": "news",
-      "last_result": "running",
+      "last_result": "failed",
       "last_run": "2026-12-31T18:31:29.809651+09:00",
-      "next_run": null
+      "next_run": "2027-01-02T18:31:20+09:00"
     },
     {
       "name": "events",
       "last_result": "ok",
       "last_run": "2027-01-01T15:03:57.764887+09:00",
-      "next_run": "2027-01-02T07:51:52+09:00"
+      "next_run": "2027-01-02T17:02:37+09:00"
     },
     {
       "name": "health",
-      "last_result": "ok",
-      "last_run": "2027-01-02T07:30:40+09:00",
-      "next_run": "2027-01-02T07:45:39+09:00"
+      "last_result": null,
+      "last_run": null,
+      "next_run": "2027-01-02T17:02:08+09:00"
     },
     {
       "name": "backup",
       "last_result": null,
       "last_run": null,
-      "next_run": "2027-01-03T04:32:25+09:00"
+      "next_run": "2027-01-03T04:34:32+09:00"
     },
     {
       "name": "intrusion-watch",
-      "last_result": "ok",
-      "last_run": "2027-01-02T07:31:30+09:00",
+      "last_result": null,
+      "last_run": null,
       "next_run": null
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "ts": "2027-01-02T17:02:00.517743+09:00",
+      "level": "crit",
+      "message": "service down: ssh"
+    }
+  ],
   "backup": {
     "last_run": null,
     "result": null
@@ -84,7 +90,7 @@
   ],
   "intrusion_watch": {
     "status": "ok",
-    "last_check": "2027-01-02T07:31:30.197967+09:00",
+    "last_check": "2027-01-02T07:36:37.059444+09:00",
     "alerts_24h": 0,
     "last_alert_at": "2026-12-27T23:59:30.493607+09:00",
     "last_alert_type": "auth-config-changed",
