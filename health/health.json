@@ -1,8 +1,12 @@
 {
   "status": "abnormal",
   "hostname": "suyapi-pi",
-  "updated_at": "2027-01-02T00:00:10.456423+09:00",
+  "updated_at": "2027-01-02T19:45:28.946551+09:00",
   "problems": [
+    {
+      "type": "service-down",
+      "detail": "ssh"
+    },
     {
       "type": "news-pipeline-failed",
       "detail": "no candidates",
@@ -11,12 +15,22 @@
   ],
   "recent_events": [
     {
-      "at": "2027-01-01T20:55:07+09:00",
+      "at": "2027-01-02T17:02:54+09:00",
       "type": "throttled-history=0x50000",
-      "detail": "temp=30.7C"
+      "detail": "temp=32.9C"
+    },
+    {
+      "at": "2027-01-02T18:30:54+09:00",
+      "type": "throttled=0x50005",
+      "detail": "temp=54.9C"
+    },
+    {
+      "at": "2027-01-02T18:31:54+09:00",
+      "type": "throttled-history=0x50000",
+      "detail": "temp=61.5C"
     }
   ],
-  "temp_c": 48.8,
-  "throttled": "0x50000",
+  "temp_c": 49.4,
+  "throttled": "0x0",
   "disk_used_pct": 6
 }
